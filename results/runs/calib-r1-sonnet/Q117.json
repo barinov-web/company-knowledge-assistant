@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Your basic PPK contribution is 2% of your pay, and the company adds 1.5% of your pay [S1]. If your monthly income from all sources is not more than 1.2 times the minimum wage, you can submit a declaration to lower your basic contribution to 0.5% [S1]. You can also pay extra voluntarily: up to 2% from you and up to 2.5% from the company [S1]. The documents do not give an amount in zloty. For that, ask the Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wpłata podstawowa pracownika wynosi 2% wynagrodzenia. Wpłata podstawowa spółki wynosi 1,5% wynagrodzenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5%"
+   },
+   {
+    "source_id": "S1",
+    "quote": "wpłata dodatkowa pracownika do 2%, wpłata dodatkowa spółki do 2,5%"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The exact amount in zloty depends on personal pay data, which is not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12350,
+  "output_tokens": 543,
+  "cost_usd": 0.046296699999999996,
+  "latency_s": 5.452100165945012
+ },
+ "response": {
+  "question_id": "Q117",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Your basic PPK contribution is 2% of your pay, and the company adds 1.5% of your pay [S1]. If your monthly income from all sources is not more than 1.2 times the minimum wage, you can submit a declaration to lower your basic contribution to 0.5% [S1]. You can also pay extra voluntarily: up to 2% from you and up to 2.5% from the company [S1]. The documents do not give an amount in zloty. For that, ask the Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "Wpłata podstawowa pracownika wynosi 2% wynagrodzenia. Wpłata podstawowa spółki wynosi 1,5% wynagrodzenia.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5%",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "wpłata dodatkowa pracownika do 2%, wpłata dodatkowa spółki do 2,5%",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The exact amount in zloty depends on personal pay data, which is not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "dense": 0.6722
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "dense": 0.5875
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "dense": 0.5454
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5319
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "dense": 0.5268
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12350,
+   "output_tokens": 543,
+   "cost_usd": 0.046296699999999996,
+   "model_latency_s": 5.452
+  },
+  "latency_s": 5.454,
+  "model_action": "answer"
+ }
+}

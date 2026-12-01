@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o paczkomacie ani bankomacie na terenie zakładu. To pytanie można przekazać do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a parcel locker or ATM is available at the plant."
+ },
+ "usage": {
+  "input_tokens": 24009,
+  "output_tokens": 536,
+  "cost_usd": 0.04653840000000001,
+  "latency_s": 5.325749333016574
+ },
+ "response": {
+  "question_id": "Q136",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o paczkomacie ani bankomacie na terenie zakładu. To pytanie można przekazać do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether a parcel locker or ATM is available at the plant.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a parcel locker or ATM is available at the plant.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5475
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5229
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.5184
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.5137
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.5059
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 24009,
+   "output_tokens": 536,
+   "cost_usd": 0.04653840000000001,
+   "model_latency_s": 5.326
+  },
+  "latency_s": 5.327,
+  "model_action": "abstain"
+ }
+}

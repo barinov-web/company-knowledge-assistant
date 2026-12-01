@@ -1,0 +1,14 @@
+{
+ "run": "calib-r1-sonnet",
+ "brain": "claude-code-cli",
+ "model": "claude-sonnet-5-5",
+ "prompt": "answer-v1",
+ "retrieval": {
+  "mode": "dense",
+  "pool": 20,
+  "top_k": 5,
+  "min_rerank_score": 0.0
+ },
+ "n": 47,
+ "wall_s": 91.9
+}

@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The answer hands the case to HR, as required, and correctly says the passages contain no procedure for this; it does not give the HR extension, but no passage contains it."
+ },
+ "usage": {
+  "input_tokens": 11683,
+  "output_tokens": 571,
+  "cost_usd": 0.095594,
+  "latency_s": 7.07425816700561
+ }
+}

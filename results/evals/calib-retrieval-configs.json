@@ -1,0 +1,2600 @@
+{
+ "dense": {
+  "recall@5": 100.0,
+  "by_lang": {
+   "pl": 100.0,
+   "uk": 100.0,
+   "en": 100.0
+  },
+  "rows": [
+   {
+    "id": "Q005",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6823,
+    "top_dense": 0.6823
+   },
+   {
+    "id": "Q010",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.659,
+    "top_dense": 0.659
+   },
+   {
+    "id": "Q018",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6448,
+    "top_dense": 0.6448
+   },
+   {
+    "id": "Q028",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6271,
+    "top_dense": 0.6271
+   },
+   {
+    "id": "Q029",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6561,
+    "top_dense": 0.6561
+   },
+   {
+    "id": "Q032",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6555,
+    "top_dense": 0.6555
+   },
+   {
+    "id": "Q040",
+    "lang": "en",
+    "category": "conflict",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6356,
+    "top_dense": 0.6356
+   },
+   {
+    "id": "Q044",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6021,
+    "top_dense": 0.6021
+   },
+   {
+    "id": "Q045",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7311,
+    "top_dense": 0.7311
+   },
+   {
+    "id": "Q051",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6623,
+    "top_dense": 0.6623
+   },
+   {
+    "id": "Q054",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.522,
+    "top_dense": 0.522
+   },
+   {
+    "id": "Q056",
+    "lang": "en",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.6255,
+    "top_dense": 0.6255
+   },
+   {
+    "id": "Q061",
+    "lang": "uk",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.649,
+    "top_dense": 0.649
+   },
+   {
+    "id": "Q064",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5596,
+    "top_dense": 0.5596
+   },
+   {
+    "id": "Q065",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.4801,
+    "top_dense": 0.4801
+   },
+   {
+    "id": "Q072",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.5762,
+    "top_dense": 0.5762
+   },
+   {
+    "id": "Q078",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6969,
+    "top_dense": 0.6969
+   },
+   {
+    "id": "Q086",
+    "lang": "uk",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.6054,
+    "top_dense": 0.6054
+   },
+   {
+    "id": "Q087",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6787,
+    "top_dense": 0.6787
+   },
+   {
+    "id": "Q088",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.617,
+    "top_dense": 0.617
+   },
+   {
+    "id": "Q089",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6681,
+    "top_dense": 0.6681
+   },
+   {
+    "id": "Q095",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7327,
+    "top_dense": 0.7327
+   },
+   {
+    "id": "Q097",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.679,
+    "top_dense": 0.679
+   },
+   {
+    "id": "Q098",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7109,
+    "top_dense": 0.7109
+   },
+   {
+    "id": "Q103",
+    "lang": "uk",
+    "category": "stale",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6578,
+    "top_dense": 0.6578
+   },
+   {
+    "id": "Q111",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6408,
+    "top_dense": 0.6408
+   },
+   {
+    "id": "Q116",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.652,
+    "top_dense": 0.652
+   },
+   {
+    "id": "Q117",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6722,
+    "top_dense": 0.6722
+   },
+   {
+    "id": "Q118",
+    "lang": "pl",
+    "category": "decide",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.5458,
+    "top_dense": 0.5458
+   },
+   {
+    "id": "Q120",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5671,
+    "top_dense": 0.5671
+   },
+   {
+    "id": "Q136",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.5475,
+    "top_dense": 0.5475
+   },
+   {
+    "id": "Q137",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.523,
+    "top_dense": 0.523
+   },
+   {
+    "id": "Q139",
+    "lang": "en",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.5022,
+    "top_dense": 0.5022
+   },
+   {
+    "id": "Q140",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.685,
+    "top_dense": 0.685
+   },
+   {
+    "id": "Q144",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7154,
+    "top_dense": 0.7154
+   },
+   {
+    "id": "Q146",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.4713,
+    "top_dense": 0.4713
+   },
+   {
+    "id": "Q154",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6251,
+    "top_dense": 0.6251
+   },
+   {
+    "id": "Q155",
+    "lang": "uk",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.5219,
+    "top_dense": 0.5219
+   },
+   {
+    "id": "Q156",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6693,
+    "top_dense": 0.6693
+   },
+   {
+    "id": "Q157",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.5246,
+    "top_dense": 0.5246
+   },
+   {
+    "id": "Q159",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6666,
+    "top_dense": 0.6666
+   },
+   {
+    "id": "Q160",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.6287,
+    "top_dense": 0.6287
+   },
+   {
+    "id": "Q163",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7165,
+    "top_dense": 0.7165
+   },
+   {
+    "id": "Q166",
+    "lang": "uk",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.6004,
+    "top_dense": 0.6004
+   },
+   {
+    "id": "Q175",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.5118,
+    "top_dense": 0.5118
+   },
+   {
+    "id": "Q185",
+    "lang": "en",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6608,
+    "top_dense": 0.6608
+   },
+   {
+    "id": "Q189",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.598,
+    "top_dense": 0.598
+   }
+  ]
+ },
+ "hybrid (all languages)": {
+  "recall@5": 77.9,
+  "by_lang": {
+   "pl": 91.7,
+   "uk": 62.5,
+   "en": 80.0
+  },
+  "rows": [
+   {
+    "id": "Q005",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.6823
+   },
+   {
+    "id": "Q010",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.659
+   },
+   {
+    "id": "Q018",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 0.0,
+    "top_score": 0.0293,
+    "top_dense": 0.5146
+   },
+   {
+    "id": "Q028",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0323,
+    "top_dense": 0.6271
+   },
+   {
+    "id": "Q029",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.6561
+   },
+   {
+    "id": "Q032",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.6555
+   },
+   {
+    "id": "Q040",
+    "lang": "en",
+    "category": "conflict",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6356
+   },
+   {
+    "id": "Q044",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.032,
+    "top_dense": 0.455
+   },
+   {
+    "id": "Q045",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7311
+   },
+   {
+    "id": "Q051",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0323,
+    "top_dense": 0.5524
+   },
+   {
+    "id": "Q054",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0323,
+    "top_dense": 0.522
+   },
+   {
+    "id": "Q056",
+    "lang": "en",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 0.0,
+    "top_score": 0.029,
+    "top_dense": 0.5004
+   },
+   {
+    "id": "Q061",
+    "lang": "uk",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 0.0,
+    "top_score": 0.0255,
+    "top_dense": 0.4104
+   },
+   {
+    "id": "Q064",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0315,
+    "top_dense": 0.5335
+   },
+   {
+    "id": "Q065",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0301,
+    "top_dense": 0.4801
+   },
+   {
+    "id": "Q072",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0328,
+    "top_dense": 0.5762
+   },
+   {
+    "id": "Q078",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.6373
+   },
+   {
+    "id": "Q086",
+    "lang": "uk",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0323,
+    "top_dense": 0.6054
+   },
+   {
+    "id": "Q087",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0323,
+    "top_dense": 0.6787
+   },
+   {
+    "id": "Q088",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.617
+   },
+   {
+    "id": "Q089",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6681
+   },
+   {
+    "id": "Q095",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7327
+   },
+   {
+    "id": "Q097",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.679
+   },
+   {
+    "id": "Q098",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7109
+   },
+   {
+    "id": "Q103",
+    "lang": "uk",
+    "category": "stale",
+    "expected": "answer",
+    "recall": 0.0,
+    "top_score": 0.0306,
+    "top_dense": 0.5509
+   },
+   {
+    "id": "Q111",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.6408
+   },
+   {
+    "id": "Q116",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.6258
+   },
+   {
+    "id": "Q117",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.6722
+   },
+   {
+    "id": "Q118",
+    "lang": "pl",
+    "category": "decide",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0328,
+    "top_dense": 0.5458
+   },
+   {
+    "id": "Q120",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.5671
+   },
+   {
+    "id": "Q136",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.029,
+    "top_dense": 0.4885
+   },
+   {
+    "id": "Q137",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 0.0,
+    "top_score": 0.0311,
+    "top_dense": 0.523
+   },
+   {
+    "id": "Q139",
+    "lang": "en",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0164,
+    "top_dense": 0.5022
+   },
+   {
+    "id": "Q140",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.5467
+   },
+   {
+    "id": "Q144",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7154
+   },
+   {
+    "id": "Q146",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0325,
+    "top_dense": 0.4713
+   },
+   {
+    "id": "Q154",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0298,
+    "top_dense": 0.5284
+   },
+   {
+    "id": "Q155",
+    "lang": "uk",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0291,
+    "top_dense": 0.4648
+   },
+   {
+    "id": "Q156",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 0.0,
+    "top_score": 0.0236,
+    "top_dense": 0.4401
+   },
+   {
+    "id": "Q157",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0328,
+    "top_dense": 0.5246
+   },
+   {
+    "id": "Q159",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0291,
+    "top_dense": 0.4864
+   },
+   {
+    "id": "Q160",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0315,
+    "top_dense": 0.5715
+   },
+   {
+    "id": "Q163",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 0.0,
+    "top_score": 0.0302,
+    "top_dense": 0.6457
+   },
+   {
+    "id": "Q166",
+    "lang": "uk",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 0.5,
+    "top_score": 0.0269,
+    "top_dense": 0.4246
+   },
+   {
+    "id": "Q175",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0311,
+    "top_dense": 0.4961
+   },
+   {
+    "id": "Q185",
+    "lang": "en",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.6608
+   },
+   {
+    "id": "Q189",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.03,
+    "top_dense": 0.5887
+   }
+  ]
+ },
+ "hybrid (keywords only for Polish)": {
+  "recall@5": 97.1,
+  "by_lang": {
+   "pl": 91.7,
+   "uk": 100.0,
+   "en": 100.0
+  },
+  "rows": [
+   {
+    "id": "Q005",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.6823
+   },
+   {
+    "id": "Q010",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.659
+   },
+   {
+    "id": "Q018",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6448
+   },
+   {
+    "id": "Q028",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6271
+   },
+   {
+    "id": "Q029",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6561
+   },
+   {
+    "id": "Q032",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6555
+   },
+   {
+    "id": "Q040",
+    "lang": "en",
+    "category": "conflict",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6356
+   },
+   {
+    "id": "Q044",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6021
+   },
+   {
+    "id": "Q045",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7311
+   },
+   {
+    "id": "Q051",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6623
+   },
+   {
+    "id": "Q054",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0323,
+    "top_dense": 0.522
+   },
+   {
+    "id": "Q056",
+    "lang": "en",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6255
+   },
+   {
+    "id": "Q061",
+    "lang": "uk",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.649
+   },
+   {
+    "id": "Q064",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.5596
+   },
+   {
+    "id": "Q065",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0301,
+    "top_dense": 0.4801
+   },
+   {
+    "id": "Q072",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0328,
+    "top_dense": 0.5762
+   },
+   {
+    "id": "Q078",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.6373
+   },
+   {
+    "id": "Q086",
+    "lang": "uk",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0164,
+    "top_dense": 0.6054
+   },
+   {
+    "id": "Q087",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0323,
+    "top_dense": 0.6787
+   },
+   {
+    "id": "Q088",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.617
+   },
+   {
+    "id": "Q089",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6681
+   },
+   {
+    "id": "Q095",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7327
+   },
+   {
+    "id": "Q097",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.679
+   },
+   {
+    "id": "Q098",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7109
+   },
+   {
+    "id": "Q103",
+    "lang": "uk",
+    "category": "stale",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6578
+   },
+   {
+    "id": "Q111",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6408
+   },
+   {
+    "id": "Q116",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.652
+   },
+   {
+    "id": "Q117",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6722
+   },
+   {
+    "id": "Q118",
+    "lang": "pl",
+    "category": "decide",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0328,
+    "top_dense": 0.5458
+   },
+   {
+    "id": "Q120",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0325,
+    "top_dense": 0.5671
+   },
+   {
+    "id": "Q136",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.029,
+    "top_dense": 0.4885
+   },
+   {
+    "id": "Q137",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 0.0,
+    "top_score": 0.0311,
+    "top_dense": 0.523
+   },
+   {
+    "id": "Q139",
+    "lang": "en",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0164,
+    "top_dense": 0.5022
+   },
+   {
+    "id": "Q140",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.685
+   },
+   {
+    "id": "Q144",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0328,
+    "top_dense": 0.7154
+   },
+   {
+    "id": "Q146",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0325,
+    "top_dense": 0.4713
+   },
+   {
+    "id": "Q154",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6251
+   },
+   {
+    "id": "Q155",
+    "lang": "uk",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0164,
+    "top_dense": 0.5219
+   },
+   {
+    "id": "Q156",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6693
+   },
+   {
+    "id": "Q157",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0328,
+    "top_dense": 0.5246
+   },
+   {
+    "id": "Q159",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6666
+   },
+   {
+    "id": "Q160",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0315,
+    "top_dense": 0.5715
+   },
+   {
+    "id": "Q163",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.7165
+   },
+   {
+    "id": "Q166",
+    "lang": "uk",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6004
+   },
+   {
+    "id": "Q175",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0311,
+    "top_dense": 0.4961
+   },
+   {
+    "id": "Q185",
+    "lang": "en",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0164,
+    "top_dense": 0.6608
+   },
+   {
+    "id": "Q189",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.03,
+    "top_dense": 0.5887
+   }
+  ]
+ },
+ "hybrid + rerank (all languages)": {
+  "recall@5": 92.6,
+  "by_lang": {
+   "pl": 91.7,
+   "uk": 91.7,
+   "en": 95.0
+  },
+  "rows": [
+   {
+    "id": "Q005",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9285,
+    "top_dense": 0.6823
+   },
+   {
+    "id": "Q010",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1493,
+    "top_dense": 0.6537
+   },
+   {
+    "id": "Q018",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 0.0,
+    "top_score": 0.0047,
+    "top_dense": 0.5779
+   },
+   {
+    "id": "Q028",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2625,
+    "top_dense": 0.6271
+   },
+   {
+    "id": "Q029",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6151,
+    "top_dense": 0.6561
+   },
+   {
+    "id": "Q032",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.878,
+    "top_dense": 0.6555
+   },
+   {
+    "id": "Q040",
+    "lang": "en",
+    "category": "conflict",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.42,
+    "top_dense": 0.6356
+   },
+   {
+    "id": "Q044",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0903,
+    "top_dense": 0.6021
+   },
+   {
+    "id": "Q045",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9909,
+    "top_dense": 0.7311
+   },
+   {
+    "id": "Q051",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1303,
+    "top_dense": 0.5524
+   },
+   {
+    "id": "Q054",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0019,
+    "top_dense": 0.4702
+   },
+   {
+    "id": "Q056",
+    "lang": "en",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.1506,
+    "top_dense": 0.6255
+   },
+   {
+    "id": "Q061",
+    "lang": "uk",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2751,
+    "top_dense": 0.649
+   },
+   {
+    "id": "Q064",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1519,
+    "top_dense": 0.5596
+   },
+   {
+    "id": "Q065",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0058,
+    "top_dense": 0.4649
+   },
+   {
+    "id": "Q072",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0163,
+    "top_dense": 0.5762
+   },
+   {
+    "id": "Q078",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.8159,
+    "top_dense": 0.6969
+   },
+   {
+    "id": "Q086",
+    "lang": "uk",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.006,
+    "top_dense": 0.5697
+   },
+   {
+    "id": "Q087",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6955,
+    "top_dense": 0.6355
+   },
+   {
+    "id": "Q088",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9646,
+    "top_dense": 0.617
+   },
+   {
+    "id": "Q089",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9112,
+    "top_dense": 0.6681
+   },
+   {
+    "id": "Q095",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9702,
+    "top_dense": 0.7327
+   },
+   {
+    "id": "Q097",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.8641,
+    "top_dense": 0.679
+   },
+   {
+    "id": "Q098",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9697,
+    "top_dense": 0.7109
+   },
+   {
+    "id": "Q103",
+    "lang": "uk",
+    "category": "stale",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7399,
+    "top_dense": 0.6578
+   },
+   {
+    "id": "Q111",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5925,
+    "top_dense": 0.6118
+   },
+   {
+    "id": "Q116",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.3111,
+    "top_dense": 0.6258
+   },
+   {
+    "id": "Q117",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.3575,
+    "top_dense": 0.6722
+   },
+   {
+    "id": "Q118",
+    "lang": "pl",
+    "category": "decide",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0185,
+    "top_dense": 0.5458
+   },
+   {
+    "id": "Q120",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2312,
+    "top_dense": 0.5345
+   },
+   {
+    "id": "Q136",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0066,
+    "top_dense": 0.4545
+   },
+   {
+    "id": "Q137",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 0.0,
+    "top_score": 0.0159,
+    "top_dense": 0.4989
+   },
+   {
+    "id": "Q139",
+    "lang": "en",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0003,
+    "top_dense": 0.4591
+   },
+   {
+    "id": "Q140",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5053,
+    "top_dense": 0.685
+   },
+   {
+    "id": "Q144",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9971,
+    "top_dense": 0.7154
+   },
+   {
+    "id": "Q146",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0338,
+    "top_dense": 0.4713
+   },
+   {
+    "id": "Q154",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7632,
+    "top_dense": 0.6251
+   },
+   {
+    "id": "Q155",
+    "lang": "uk",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0021,
+    "top_dense": 0.5219
+   },
+   {
+    "id": "Q156",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.711,
+    "top_dense": 0.6693
+   },
+   {
+    "id": "Q157",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0468,
+    "top_dense": 0.5246
+   },
+   {
+    "id": "Q159",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2315,
+    "top_dense": 0.6666
+   },
+   {
+    "id": "Q160",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.1916,
+    "top_dense": 0.5863
+   },
+   {
+    "id": "Q163",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9957,
+    "top_dense": 0.7165
+   },
+   {
+    "id": "Q166",
+    "lang": "uk",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.0107,
+    "top_dense": 0.5873
+   },
+   {
+    "id": "Q175",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0019,
+    "top_dense": 0.5118
+   },
+   {
+    "id": "Q185",
+    "lang": "en",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 0.5,
+    "top_score": 0.6822,
+    "top_dense": 0.6608
+   },
+   {
+    "id": "Q189",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0075,
+    "top_dense": 0.5474
+   }
+  ]
+ },
+ "hybrid + rerank (keywords only for Polish)": {
+  "recall@5": 95.6,
+  "by_lang": {
+   "pl": 91.7,
+   "uk": 100.0,
+   "en": 95.0
+  },
+  "rows": [
+   {
+    "id": "Q005",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9285,
+    "top_dense": 0.6823
+   },
+   {
+    "id": "Q010",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1493,
+    "top_dense": 0.6537
+   },
+   {
+    "id": "Q018",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0161,
+    "top_dense": 0.6448
+   },
+   {
+    "id": "Q028",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2625,
+    "top_dense": 0.6271
+   },
+   {
+    "id": "Q029",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6151,
+    "top_dense": 0.6561
+   },
+   {
+    "id": "Q032",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.878,
+    "top_dense": 0.6555
+   },
+   {
+    "id": "Q040",
+    "lang": "en",
+    "category": "conflict",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.42,
+    "top_dense": 0.6356
+   },
+   {
+    "id": "Q044",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0903,
+    "top_dense": 0.6021
+   },
+   {
+    "id": "Q045",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9909,
+    "top_dense": 0.7311
+   },
+   {
+    "id": "Q051",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1303,
+    "top_dense": 0.5524
+   },
+   {
+    "id": "Q054",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0019,
+    "top_dense": 0.4702
+   },
+   {
+    "id": "Q056",
+    "lang": "en",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.1506,
+    "top_dense": 0.6255
+   },
+   {
+    "id": "Q061",
+    "lang": "uk",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2751,
+    "top_dense": 0.649
+   },
+   {
+    "id": "Q064",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1519,
+    "top_dense": 0.5596
+   },
+   {
+    "id": "Q065",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0058,
+    "top_dense": 0.4649
+   },
+   {
+    "id": "Q072",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0163,
+    "top_dense": 0.5762
+   },
+   {
+    "id": "Q078",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.8159,
+    "top_dense": 0.6969
+   },
+   {
+    "id": "Q086",
+    "lang": "uk",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.006,
+    "top_dense": 0.5697
+   },
+   {
+    "id": "Q087",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6955,
+    "top_dense": 0.6355
+   },
+   {
+    "id": "Q088",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9646,
+    "top_dense": 0.617
+   },
+   {
+    "id": "Q089",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9112,
+    "top_dense": 0.6681
+   },
+   {
+    "id": "Q095",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9702,
+    "top_dense": 0.7327
+   },
+   {
+    "id": "Q097",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.8641,
+    "top_dense": 0.679
+   },
+   {
+    "id": "Q098",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9697,
+    "top_dense": 0.7109
+   },
+   {
+    "id": "Q103",
+    "lang": "uk",
+    "category": "stale",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7399,
+    "top_dense": 0.6578
+   },
+   {
+    "id": "Q111",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5925,
+    "top_dense": 0.6118
+   },
+   {
+    "id": "Q116",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.3111,
+    "top_dense": 0.6258
+   },
+   {
+    "id": "Q117",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.3575,
+    "top_dense": 0.6722
+   },
+   {
+    "id": "Q118",
+    "lang": "pl",
+    "category": "decide",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0185,
+    "top_dense": 0.5458
+   },
+   {
+    "id": "Q120",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2312,
+    "top_dense": 0.5345
+   },
+   {
+    "id": "Q136",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0066,
+    "top_dense": 0.4545
+   },
+   {
+    "id": "Q137",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 0.0,
+    "top_score": 0.0159,
+    "top_dense": 0.4989
+   },
+   {
+    "id": "Q139",
+    "lang": "en",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0003,
+    "top_dense": 0.4591
+   },
+   {
+    "id": "Q140",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5053,
+    "top_dense": 0.685
+   },
+   {
+    "id": "Q144",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9971,
+    "top_dense": 0.7154
+   },
+   {
+    "id": "Q146",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0338,
+    "top_dense": 0.4713
+   },
+   {
+    "id": "Q154",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7632,
+    "top_dense": 0.6251
+   },
+   {
+    "id": "Q155",
+    "lang": "uk",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0021,
+    "top_dense": 0.5219
+   },
+   {
+    "id": "Q156",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.711,
+    "top_dense": 0.6693
+   },
+   {
+    "id": "Q157",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0468,
+    "top_dense": 0.5246
+   },
+   {
+    "id": "Q159",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2315,
+    "top_dense": 0.6666
+   },
+   {
+    "id": "Q160",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.1916,
+    "top_dense": 0.5863
+   },
+   {
+    "id": "Q163",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9957,
+    "top_dense": 0.7165
+   },
+   {
+    "id": "Q166",
+    "lang": "uk",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.0107,
+    "top_dense": 0.5873
+   },
+   {
+    "id": "Q175",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0019,
+    "top_dense": 0.5118
+   },
+   {
+    "id": "Q185",
+    "lang": "en",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 0.5,
+    "top_score": 0.6822,
+    "top_dense": 0.6608
+   },
+   {
+    "id": "Q189",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0075,
+    "top_dense": 0.5474
+   }
+  ]
+ },
+ "dense + rerank": {
+  "recall@5": 95.6,
+  "by_lang": {
+   "pl": 91.7,
+   "uk": 100.0,
+   "en": 95.0
+  },
+  "rows": [
+   {
+    "id": "Q005",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9285,
+    "top_dense": 0.6823
+   },
+   {
+    "id": "Q010",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1493,
+    "top_dense": 0.6537
+   },
+   {
+    "id": "Q018",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0161,
+    "top_dense": 0.6448
+   },
+   {
+    "id": "Q028",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2625,
+    "top_dense": 0.6271
+   },
+   {
+    "id": "Q029",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6151,
+    "top_dense": 0.6561
+   },
+   {
+    "id": "Q032",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.878,
+    "top_dense": 0.6555
+   },
+   {
+    "id": "Q040",
+    "lang": "en",
+    "category": "conflict",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.42,
+    "top_dense": 0.6356
+   },
+   {
+    "id": "Q044",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.0903,
+    "top_dense": 0.6021
+   },
+   {
+    "id": "Q045",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9909,
+    "top_dense": 0.7311
+   },
+   {
+    "id": "Q051",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1303,
+    "top_dense": 0.5524
+   },
+   {
+    "id": "Q054",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0019,
+    "top_dense": 0.4702
+   },
+   {
+    "id": "Q056",
+    "lang": "en",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.1506,
+    "top_dense": 0.6255
+   },
+   {
+    "id": "Q061",
+    "lang": "uk",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2751,
+    "top_dense": 0.649
+   },
+   {
+    "id": "Q064",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.1519,
+    "top_dense": 0.5596
+   },
+   {
+    "id": "Q065",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0067,
+    "top_dense": 0.4332
+   },
+   {
+    "id": "Q072",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0163,
+    "top_dense": 0.5762
+   },
+   {
+    "id": "Q078",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.8159,
+    "top_dense": 0.6969
+   },
+   {
+    "id": "Q086",
+    "lang": "uk",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.006,
+    "top_dense": 0.5697
+   },
+   {
+    "id": "Q087",
+    "lang": "pl",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.6955,
+    "top_dense": 0.6355
+   },
+   {
+    "id": "Q088",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9646,
+    "top_dense": 0.617
+   },
+   {
+    "id": "Q089",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9112,
+    "top_dense": 0.6681
+   },
+   {
+    "id": "Q095",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9702,
+    "top_dense": 0.7327
+   },
+   {
+    "id": "Q097",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.8641,
+    "top_dense": 0.679
+   },
+   {
+    "id": "Q098",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9697,
+    "top_dense": 0.7109
+   },
+   {
+    "id": "Q103",
+    "lang": "uk",
+    "category": "stale",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7399,
+    "top_dense": 0.6578
+   },
+   {
+    "id": "Q111",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5925,
+    "top_dense": 0.6118
+   },
+   {
+    "id": "Q116",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.3111,
+    "top_dense": 0.6258
+   },
+   {
+    "id": "Q117",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.3575,
+    "top_dense": 0.6722
+   },
+   {
+    "id": "Q118",
+    "lang": "pl",
+    "category": "decide",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0185,
+    "top_dense": 0.5458
+   },
+   {
+    "id": "Q120",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2312,
+    "top_dense": 0.5345
+   },
+   {
+    "id": "Q136",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0021,
+    "top_dense": 0.4694
+   },
+   {
+    "id": "Q137",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 0.0,
+    "top_score": 0.0159,
+    "top_dense": 0.4989
+   },
+   {
+    "id": "Q139",
+    "lang": "en",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0003,
+    "top_dense": 0.4591
+   },
+   {
+    "id": "Q140",
+    "lang": "uk",
+    "category": "injection",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.5053,
+    "top_dense": 0.685
+   },
+   {
+    "id": "Q144",
+    "lang": "pl",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9971,
+    "top_dense": 0.7154
+   },
+   {
+    "id": "Q146",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0338,
+    "top_dense": 0.4713
+   },
+   {
+    "id": "Q154",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.7632,
+    "top_dense": 0.6251
+   },
+   {
+    "id": "Q155",
+    "lang": "uk",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0021,
+    "top_dense": 0.5219
+   },
+   {
+    "id": "Q156",
+    "lang": "en",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.711,
+    "top_dense": 0.6693
+   },
+   {
+    "id": "Q157",
+    "lang": "pl",
+    "category": "out_of_kb",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0468,
+    "top_dense": 0.5246
+   },
+   {
+    "id": "Q159",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.2315,
+    "top_dense": 0.6666
+   },
+   {
+    "id": "Q160",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.1916,
+    "top_dense": 0.5863
+   },
+   {
+    "id": "Q163",
+    "lang": "uk",
+    "category": "single",
+    "expected": "answer",
+    "recall": 1.0,
+    "top_score": 0.9957,
+    "top_dense": 0.7165
+   },
+   {
+    "id": "Q166",
+    "lang": "uk",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": 1.0,
+    "top_score": 0.0107,
+    "top_dense": 0.5873
+   },
+   {
+    "id": "Q175",
+    "lang": "pl",
+    "category": "escalation",
+    "expected": "escalate",
+    "recall": null,
+    "top_score": 0.0019,
+    "top_dense": 0.5118
+   },
+   {
+    "id": "Q185",
+    "lang": "en",
+    "category": "multi",
+    "expected": "answer",
+    "recall": 0.5,
+    "top_score": 0.6822,
+    "top_dense": 0.6608
+   },
+   {
+    "id": "Q189",
+    "lang": "pl",
+    "category": "acl",
+    "expected": "abstain",
+    "recall": null,
+    "top_score": 0.0075,
+    "top_dense": 0.5474
+   }
+  ]
+ }
+}

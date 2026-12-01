@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Скажіть про це майстру зміни до входу на цех. Він запише ваш вхід і вихід в e-Kadry до кінця тієї самої зміни [S2]. Цей запис замінює відсутні відбиття картки лише за один день [S2]. Якщо таке трапляється кілька разів на місяць, майстер може поговорити з вами про це [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Jeśli pracownik zapomniał karty RCP, zgłasza to mistrzowi zmiany przed wejściem na halę. Mistrz zmiany wpisuje godzinę wejścia i wyjścia pracownika w e-Kadry przed końcem tej samej zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wpis mistrza zastępuje brakujące odbicia tylko za ten jeden dzień. Zapominanie karty kilka razy w miesiącu może być omawiane z pracownikiem przez mistrza."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12231,
+  "output_tokens": 501,
+  "cost_usd": 0.0454007,
+  "latency_s": 4.480120665975846
+ },
+ "response": {
+  "question_id": "Q111",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Скажіть про це майстру зміни до входу на цех. Він запише ваш вхід і вихід в e-Kadry до кінця тієї самої зміни [S2]. Цей запис замінює відсутні відбиття картки лише за один день [S2]. Якщо таке трапляється кілька разів на місяць, майстер може поговорити з вами про це [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Jeśli pracownik zapomniał karty RCP, zgłasza to mistrzowi zmiany przed wejściem na halę. Mistrz zmiany wpisuje godzinę wejścia i wyjścia pracownika w e-Kadry przed końcem tej samej zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Wpis mistrza zastępuje brakujące odbicia tylko za ten jeden dzień. Zapominanie karty kilka razy w miesiącu może być omawiane z pracownikiem przez mistrza.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.6408
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.6297
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "dense": 0.6243
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.6172
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.6118
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12231,
+   "output_tokens": 501,
+   "cost_usd": 0.0454007,
+   "model_latency_s": 4.48
+  },
+  "latency_s": 4.481,
+  "model_action": "answer"
+ }
+}

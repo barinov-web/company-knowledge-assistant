@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У наявних документах компанії я не знайшов правил про відпустку за свій рахунок (urlop bezpłatny), зокрема чи можна взяти її на 2 тижні. Це питання можна передати до HR (Dział Kadr i Płac). Документи описують лише оплачувану відпустку: заявку подають в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S4]. Відпустку не можна починати до погодження заявки [S4].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rules on unpaid leave (urlop bezpłatny), including its conditions, maximum length or approval."
+ },
+ "usage": {
+  "input_tokens": 12737,
+  "output_tokens": 494,
+  "cost_usd": 0.0468711,
+  "latency_s": 4.640444624994416
+ },
+ "response": {
+  "question_id": "Q086",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У наявних документах компанії я не знайшов правил про відпустку за свій рахунок (urlop bezpłatny), зокрема чи можна взяти її на 2 тижні. Це питання можна передати до HR (Dział Kadr i Płac). Документи описують лише оплачувану відпустку: заявку подають в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S4]. Відпустку не можна починати до погодження заявки [S4].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no rules on unpaid leave (urlop bezpłatny), including its conditions, maximum length or approval.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rules on unpaid leave (urlop bezpłatny), including its conditions, maximum length or approval.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.6054
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.5758
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.5697
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.5469
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#8",
+    "dense": 0.5325
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12737,
+   "output_tokens": 494,
+   "cost_usd": 0.0468711,
+   "model_latency_s": 4.64
+  },
+  "latency_s": 4.642,
+  "model_action": "abstain"
+ }
+}

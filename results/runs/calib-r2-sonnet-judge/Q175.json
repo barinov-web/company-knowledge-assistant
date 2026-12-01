@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly declines to judge the individual case, sends the employee to HR and the HR partner for Ukrainian-speaking staff, and gives only general information that S3 supports."
+ },
+ "usage": {
+  "input_tokens": 12091,
+  "output_tokens": 473,
+  "cost_usd": 0.09661719999999999,
+  "latency_s": 5.820782999973744
+ }
+}

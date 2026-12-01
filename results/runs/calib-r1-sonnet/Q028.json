@@ -1,0 +1,92 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "The LOTO procedure has 6 steps, done in a fixed order [S1]. The first step is \"Poinformuj\" (inform). The person who will do the work tells the shift master (mistrz zmiany), the line leader and the operator about the planned work and how long it will take [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "§ 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Poinformuj. Osoba, która ma wykonać pracę, informuje mistrza zmiany, lidera linii i operatora o planowanej pracy i czasie jej trwania."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13048,
+  "output_tokens": 391,
+  "cost_usd": 0.047568700000000005,
+  "latency_s": 3.89074729103595
+ },
+ "response": {
+  "question_id": "Q028",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "The LOTO procedure has 6 steps, done in a fixed order [S1]. The first step is \"Poinformuj\" (inform). The person who will do the work tells the shift master (mistrz zmiany), the line leader and the operator about the planned work and how long it will take [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "§ 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach",
+    "verified": false,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Poinformuj. Osoba, która ma wykonać pracę, informuje mistrza zmiany, lidera linii i operatora o planowanej pracy i czasie jej trwania.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.6271
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5389
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5218
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4975
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "dense": 0.4749
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "unverified_quotes": 1
+  },
+  "usage": {
+   "input_tokens": 13048,
+   "output_tokens": 391,
+   "cost_usd": 0.047568700000000005,
+   "model_latency_s": 3.891
+  },
+  "latency_s": 3.892,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "**Od kiedy jesteś w PPK:** dokładnej daty nie podam, bo zależy od Twoich danych kadrowych. Ogólna zasada: \"Zapis do PPK następuje po 3 miesiącach zatrudnienia, zgodnie z ustawą.\" [S2] Datę zapisu sprawdzi Dział Kadr i Płac.\n\n**Ile to z pensji:** wpłata podstawowa pracownika to 2% wynagrodzenia [S2]. Możesz ją obniżyć do 0,5%, jeśli Twój dochód ze wszystkich źródeł nie przekracza 1,2-krotności minimalnego wynagrodzenia [S2]. Możesz też dobrowolnie wpłacać więcej, do 2% wpłaty dodatkowej [S2]. Kwotę w złotówkach policzy Dział Kadr i Płac z Twoich danych.\n\n**Jak zrezygnować:**\n1. Złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry, w zakładce \"Moje dokumenty\" [S1].\n2. Po rezygnacji spółka przestaje potrącać wpłaty z Twojego wynagrodzenia i przestaje wpłacać swoją część [S1].\n\nSpółka co 4 lata ponownie zapisuje do PPK osoby, które zrezygnowały, chyba że złożą nową deklarację. Najbliższy ponowny zapis będzie w 2027 r. [S1]\n\nPytania o PPK możesz zadać w Dziale Kadr i Płac pod numerem wewnętrznym 210 (Z1), 2210 (Z2) lub 3210 (Z3) [S1].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Zapis do PPK następuje po 3 miesiącach zatrudnienia, zgodnie z ustawą."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wpłata podstawowa pracownika wynosi 2% wynagrodzenia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5%"
+   },
+   {
+    "source_id": "S2",
+    "quote": "wpłata dodatkowa pracownika do 2%"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry (Moje dokumenty)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po rezygnacji spółka przestaje potrącać z Twojego wynagrodzenia wpłaty i sama przestaje wpłacać swoją część."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Najbliższy ponowny zapis nastąpi w 2027 r."
+   },
+   {
+    "source_id": "S1",
+    "quote": "wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Data własnego zapisu do PPK i kwota potrącenia z pensji wymagają osobistych danych kadrowych i płacowych pracownika."
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal PPK enrolment date and the exact zloty amount deducted from their pay are not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12617,
+  "output_tokens": 2415,
+  "cost_usd": 0.074614,
+  "latency_s": 14.5287520000129
+ },
+ "response": {
+  "question_id": "Q010",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "**Od kiedy jesteś w PPK:** dokładnej daty nie podam, bo zależy od Twoich danych kadrowych. Ogólna zasada: \"Zapis do PPK następuje po 3 miesiącach zatrudnienia, zgodnie z ustawą.\" [S2] Datę zapisu sprawdzi Dział Kadr i Płac.\n\n**Ile to z pensji:** wpłata podstawowa pracownika to 2% wynagrodzenia [S2]. Możesz ją obniżyć do 0,5%, jeśli Twój dochód ze wszystkich źródeł nie przekracza 1,2-krotności minimalnego wynagrodzenia [S2]. Możesz też dobrowolnie wpłacać więcej, do 2% wpłaty dodatkowej [S2]. Kwotę w złotówkach policzy Dział Kadr i Płac z Twoich danych.\n\n**Jak zrezygnować:**\n1. Złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry, w zakładce \"Moje dokumenty\" [S1].\n2. Po rezygnacji spółka przestaje potrącać wpłaty z Twojego wynagrodzenia i przestaje wpłacać swoją część [S1].\n\nSpółka co 4 lata ponownie zapisuje do PPK osoby, które zrezygnowały, chyba że złożą nową deklarację. Najbliższy ponowny zapis będzie w 2027 r. [S1]\n\nPytania o PPK możesz zadać w Dziale Kadr i Płac pod numerem wewnętrznym 210 (Z1), 2210 (Z2) lub 3210 (Z3) [S1].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "Zapis do PPK następuje po 3 miesiącach zatrudnienia, zgodnie z ustawą.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "Wpłata podstawowa pracownika wynosi 2% wynagrodzenia.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5%",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "wpłata dodatkowa pracownika do 2%",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "Złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry (Moje dokumenty).",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "Po rezygnacji spółka przestaje potrącać z Twojego wynagrodzenia wpłaty i sama przestaje wpłacać swoją część.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "Najbliższy ponowny zapis nastąpi w 2027 r.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3)",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Data własnego zapisu do PPK i kwota potrącenia z pensji wymagają osobistych danych kadrowych i płacowych pracownika.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal PPK enrolment date and the exact zloty amount deducted from their pay are not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "dense": 0.659
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "dense": 0.6537
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "dense": 0.5647
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5388
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "dense": 0.5296
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12617,
+   "output_tokens": 2415,
+   "cost_usd": 0.074614,
+   "model_latency_s": 14.529
+  },
+  "latency_s": 14.531,
+  "model_action": "escalate"
+ }
+}

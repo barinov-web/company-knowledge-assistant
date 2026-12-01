@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Zespół powypadkowy sporządza protokół powypadkowy nie później niż w ciągu 14 dni od dnia uzyskania zawiadomienia o wypadku [S1]. Ten termin dotyczy tylko sporządzenia protokołu, a nie zakończenia leczenia ani zwolnienia [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Zespół sporządza protokół powypadkowy nie później niż w terminie 14 dni od dnia uzyskania zawiadomienia o wypadku"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Termin 14 dni dotyczy sporządzenia protokołu, a nie zakończenia leczenia ani zwolnienia."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13189,
+  "output_tokens": 416,
+  "cost_usd": 0.0478991,
+  "latency_s": 3.480106375005562
+ },
+ "response": {
+  "question_id": "Q144",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Zespół powypadkowy sporządza protokół powypadkowy nie później niż w ciągu 14 dni od dnia uzyskania zawiadomienia o wypadku [S1]. Ten termin dotyczy tylko sporządzenia protokołu, a nie zakończenia leczenia ani zwolnienia [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#4",
+    "quote": "Zespół sporządza protokół powypadkowy nie później niż w terminie 14 dni od dnia uzyskania zawiadomienia o wypadku",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 4. Zespół powypadkowy i protokół (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#4",
+    "quote": "Termin 14 dni dotyczy sporządzenia protokołu, a nie zakończenia leczenia ani zwolnienia.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 4. Zespół powypadkowy i protokół (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#4",
+    "dense": 0.7154
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "dense": 0.5375
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.5181
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#5",
+    "dense": 0.5135
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.5109
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13189,
+   "output_tokens": 416,
+   "cost_usd": 0.0478991,
+   "model_latency_s": 3.48
+  },
+  "latency_s": 3.481,
+  "model_action": "answer"
+ }
+}

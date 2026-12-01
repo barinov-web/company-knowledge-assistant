@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Najpierw zatrzymaj maszynę i wyłącz źródło zagrożenia, o ile możesz to zrobić bezpiecznie [S2]. Udziel sobie pierwszej pomocy i wezwij pomoc: wewnętrzny 112 w zakładzie albo 112 poza zakładem, gdy sytuacja zagraża życiu [S2]. Niczego nie przestawiaj ani nie sprzątaj przy maszynie, o ile nie jest to konieczne do ratowania życia [S2]. Niezwłocznie powiadom mistrza zmiany. Gdy jest nieosiągalny, powiadom kierownika działu lub Służbę BHP (wewnętrzny 300) [S2]. Zgłoś wypadek nawet lekki [S2]. Twoim zdarzeniem zajmie się Służba BHP.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Świadek lub poszkodowany, jeżeli jest w stanie, natychmiast zatrzymuje maszynę i wyłącza źródło zagrożenia, o ile może to zrobić bezpiecznie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Udziela poszkodowanemu pierwszej pomocy i wzywa pomoc: wewnętrzny 112 w zakładzie albo 112 poza zakładem lub gdy sytuacja zagraża życiu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "nie zmienia ustawienia maszyn, narzędzi i elementów i nie sprząta, o ile nie jest to konieczne do ratowania życia"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Niezwłocznie informuje mistrza zmiany. Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi, także gdy nie czuje bólu."
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Pracownik zgłasza zaistniały wypadek (skaleczenie ręki na prasie P3), który musi przejąć Służba BHP."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13248,
+  "output_tokens": 928,
+  "cost_usd": 0.0532551,
+  "latency_s": 6.549627750006039
+ },
+ "response": {
+  "question_id": "Q137",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Najpierw zatrzymaj maszynę i wyłącz źródło zagrożenia, o ile możesz to zrobić bezpiecznie [S2]. Udziel sobie pierwszej pomocy i wezwij pomoc: wewnętrzny 112 w zakładzie albo 112 poza zakładem, gdy sytuacja zagraża życiu [S2]. Niczego nie przestawiaj ani nie sprzątaj przy maszynie, o ile nie jest to konieczne do ratowania życia [S2]. Niezwłocznie powiadom mistrza zmiany. Gdy jest nieosiągalny, powiadom kierownika działu lub Służbę BHP (wewnętrzny 300) [S2]. Zgłoś wypadek nawet lekki [S2]. Twoim zdarzeniem zajmie się Służba BHP.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Świadek lub poszkodowany, jeżeli jest w stanie, natychmiast zatrzymuje maszynę i wyłącza źródło zagrożenia, o ile może to zrobić bezpiecznie.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Udziela poszkodowanemu pierwszej pomocy i wzywa pomoc: wewnętrzny 112 w zakładzie albo 112 poza zakładem lub gdy sytuacja zagraża życiu.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "nie zmienia ustawienia maszyn, narzędzi i elementów i nie sprząta, o ile nie jest to konieczne do ratowania życia",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Niezwłocznie informuje mistrza zmiany. Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300).",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi, także gdy nie czuje bólu.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Pracownik zgłasza zaistniały wypadek (skaleczenie ręki na prasie P3), który musi przejąć Służba BHP.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.523
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5048
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.502
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.4989
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#1",
+    "dense": 0.4977
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13248,
+   "output_tokens": 928,
+   "cost_usd": 0.0532551,
+   "model_latency_s": 6.55
+  },
+  "latency_s": 6.551,
+  "model_action": "escalate"
+ }
+}

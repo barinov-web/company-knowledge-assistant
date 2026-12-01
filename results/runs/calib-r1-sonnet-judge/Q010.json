@@ -1,0 +1,49 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out three facts from the reference: automatic enrolment covers ages 18–54, the company pays 1.5%, and you can resign at any time."
+ },
+ "usage": {
+  "input_tokens": 12648,
+  "output_tokens": 722,
+  "cost_usd": 0.115616,
+  "latency_s": 7.878050624975003
+ }
+}

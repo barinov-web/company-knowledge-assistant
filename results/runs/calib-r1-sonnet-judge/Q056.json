@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly gives the 50% and 100% supplements and passes the exact calculation to HR. Small issue: it leaves out the \"unless required by law\" exception to the ordered-work rule."
+ },
+ "usage": {
+  "input_tokens": 12152,
+  "output_tokens": 646,
+  "cost_usd": 0.10084599999999999,
+  "latency_s": 6.863789500028361
+ }
+}

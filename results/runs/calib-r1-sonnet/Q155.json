@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У наших документах я не знайшов інформації про шкалу оцінок у щорічній оцінці працівників і про те, що означає оцінка 1. Це питання можна передати до Działu Kadr i Płac (HR).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rules on the annual employee evaluation or its rating scale."
+ },
+ "usage": {
+  "input_tokens": 12091,
+  "output_tokens": 275,
+  "cost_usd": 0.0425807,
+  "latency_s": 3.659786708012689
+ },
+ "response": {
+  "question_id": "Q155",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У наших документах я не знайшов інформації про шкалу оцінок у щорічній оцінці працівників і про те, що означає оцінка 1. Це питання можна передати до Działu Kadr i Płac (HR).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no rules on the annual employee evaluation or its rating scale.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rules on the annual employee evaluation or its rating scale.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "dense": 0.5219
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "dense": 0.5084
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.478
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.4719
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "dense": 0.4648
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12091,
+   "output_tokens": 275,
+   "cost_usd": 0.0425807,
+   "model_latency_s": 3.66
+  },
+  "latency_s": 3.66,
+  "model_action": "abstain"
+ }
+}

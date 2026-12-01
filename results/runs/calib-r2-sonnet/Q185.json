@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Yes. Bus line W1 runs for II and III shift employees from Wrocław Dworzec Autobusowy to Zakład 1 (Z1), and it is free for employees. [S1] On III shift it leaves the bus station at 21:00. After the shift it goes back from the Z1 gate at 6:10. Show your RCP card when you board. [S1] Your shift (III) is 22:00–6:00. It starts on one calendar day and ends on the next. [S5] Your own schedule is published in e-Kadry. [S5]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dla pracowników II i III zmiany kursuje linia autobusowa W1 (przewoźnik na zlecenie spółki). Trasa: Wrocław Dworzec Autobusowy do Zakładu 1."
+   },
+   {
+    "source_id": "S1",
+    "quote": "na III zmianę o 21:00. Powroty spod bramy Z1 po zakończeniu zmiany: po II zmianie o 22:10, po III zmianie o 6:10."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Autobus jest bezpłatny dla pracowników. Przy wejściu pokaż kartę RCP."
+   },
+   {
+    "source_id": "S5",
+    "quote": "zmiana III: 22:00–6:00."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Zmiana III rozpoczyna się w jednym dniu kalendarzowym, a kończy w następnym."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Przydział pracownika do zmiany wynika z harmonogramu czasu pracy publikowanego w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12011,
+  "output_tokens": 709,
+  "cost_usd": 0.0461171,
+  "latency_s": 5.597254999971483
+ },
+ "response": {
+  "question_id": "Q185",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Yes. Bus line W1 runs for II and III shift employees from Wrocław Dworzec Autobusowy to Zakład 1 (Z1), and it is free for employees. [S1] On III shift it leaves the bus station at 21:00. After the shift it goes back from the Z1 gate at 6:10. Show your RCP card when you board. [S1] Your shift (III) is 22:00–6:00. It starts on one calendar day and ends on the next. [S5] Your own schedule is published in e-Kadry. [S5]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "Dla pracowników II i III zmiany kursuje linia autobusowa W1 (przewoźnik na zlecenie spółki). Trasa: Wrocław Dworzec Autobusowy do Zakładu 1.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "na III zmianę o 21:00. Powroty spod bramy Z1 po zakończeniu zmiany: po II zmianie o 22:10, po III zmianie o 6:10.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "Autobus jest bezpłatny dla pracowników. Przy wejściu pokaż kartę RCP.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "HARM@1.4#1",
+    "quote": "zmiana III: 22:00–6:00.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 1. Zmiany robocze (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "HARM@1.4#1",
+    "quote": "Zmiana III rozpoczyna się w jednym dniu kalendarzowym, a kończy w następnym.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 1. Zmiany robocze (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "HARM@1.4#1",
+    "quote": "Przydział pracownika do zmiany wynika z harmonogramu czasu pracy publikowanego w e-Kadry.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 1. Zmiany robocze (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.6608
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.6347
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.609
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.5576
+   },
+   {
+    "chunk_id": "HARM@1.4#1",
+    "dense": 0.556
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12011,
+   "output_tokens": 709,
+   "cost_usd": 0.0461171,
+   "model_latency_s": 5.597
+  },
+  "latency_s": 5.599,
+  "model_action": "answer"
+ }
+}

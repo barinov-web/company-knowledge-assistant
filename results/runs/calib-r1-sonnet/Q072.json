@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o dniu wolnym za oddanie krwi. Dokumenty opisują zwolnienia okolicznościowe (np. ślub, urodzenie dziecka, pogrzeb), ale oddawanie krwi nie jest tam wymienione. Pytanie można przekazać do HR (Dział Kadr i Płac).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on a day off or paid release for blood donation."
+ },
+ "usage": {
+  "input_tokens": 27268,
+  "output_tokens": 724,
+  "cost_usd": 0.0558423,
+  "latency_s": 6.22929845796898
+ },
+ "response": {
+  "question_id": "Q072",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o dniu wolnym za oddanie krwi. Dokumenty opisują zwolnienia okolicznościowe (np. ślub, urodzenie dziecka, pogrzeb), ale oddawanie krwi nie jest tam wymienione. Pytanie można przekazać do HR (Dział Kadr i Płac).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no rule on a day off or paid release for blood donation.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on a day off or paid release for blood donation.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.5762
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#11",
+    "dense": 0.5748
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.5208
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.4954
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.4939
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 27268,
+   "output_tokens": 724,
+   "cost_usd": 0.0558423,
+   "model_latency_s": 6.229
+  },
+  "latency_s": 6.23,
+  "model_action": "abstain"
+ }
+}

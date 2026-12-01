@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o paczkomacie ani bankomacie na terenie zakładu. Mogę przekazać to pytanie do HR. Dokumenty podają tylko, że stołówka działa w każdym zakładzie [S2], a szatnie, prysznice i szafki są w budynkach socjalnych [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Stołówka działa w każdym zakładzie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Szatnie, prysznice i szafki są w budynkach socjalnych każdego zakładu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a parcel locker or ATM is available on company premises."
+ },
+ "usage": {
+  "input_tokens": 11631,
+  "output_tokens": 403,
+  "cost_usd": 0.0420207,
+  "latency_s": 3.923658667015843
+ },
+ "response": {
+  "question_id": "Q136",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o paczkomacie ani bankomacie na terenie zakładu. Mogę przekazać to pytanie do HR. Dokumenty podają tylko, że stołówka działa w każdym zakładzie [S2], a szatnie, prysznice i szafki są w budynkach socjalnych [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "quote": "Stołówka działa w każdym zakładzie.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 5. Stołówka, dojazd, parking (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "quote": "Szatnie, prysznice i szafki są w budynkach socjalnych każdego zakładu.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 5. Stołówka, dojazd, parking (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether a parcel locker or ATM is available on company premises.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a parcel locker or ATM is available on company premises.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5475
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5229
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.5184
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.5137
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.5059
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11631,
+   "output_tokens": 403,
+   "cost_usd": 0.0420207,
+   "model_latency_s": 3.924
+  },
+  "latency_s": 3.925,
+  "model_action": "abstain"
+ }
+}

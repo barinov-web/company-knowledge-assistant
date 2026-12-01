@@ -1,0 +1,6 @@
+{
+ "run": "calib-r1-sonnet-judge",
+ "brain": "claude-code-cli",
+ "model": "claude-opus-5-5",
+ "prompt": "judge-v1"
+}

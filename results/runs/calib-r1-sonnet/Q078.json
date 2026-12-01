@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie. Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń. Operator nie zmienia matryc, nawet na prośbę kolegów [S2]. Operator bez uprawnień nie wykonuje tych czynności, nawet jeśli „zna maszynę\" [S3]. Jeśli dostałeś takie polecenie, powiadom mistrza zmiany.\n\nLOTO w 6 krokach (wykonuje je ustawiacz): 1) poinformuj mistrza, lidera i operatora, 2) zatrzymaj prasę normalnie, 3) odizoluj energię (elektryczną, pneumatyczną, hydrauliczną) i podeprzyj elementy mogące opaść, 4) załóż własną czerwoną kłódkę z kartą z imieniem i godziną, 5) sprawdź brak energii (próba uruchomienia, manometry na zero), 6) pracuj [S1]. Każda osoba w strefie zakłada własną kłódkę, a zdejmuje ją tylko ten, kto ją założył [S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń. Operator i pakowacz nie zmieniają matryc, nawet na prośbę kolegów."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Operator bez uprawnień nie wykonuje tych czynności, nawet jeśli „zna maszynę\"."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą oraz kartę z imieniem i nazwiskiem właściciela i godziną założenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Sprawdź, czy manometry wskazują zero."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Kłódkę zdejmuje tylko osoba, która ją założyła."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13050,
+  "output_tokens": 859,
+  "cost_usd": 0.0522567,
+  "latency_s": 5.903832167037763
+ },
+ "response": {
+  "question_id": "Q078",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie. Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń. Operator nie zmienia matryc, nawet na prośbę kolegów [S2]. Operator bez uprawnień nie wykonuje tych czynności, nawet jeśli „zna maszynę\" [S3]. Jeśli dostałeś takie polecenie, powiadom mistrza zmiany.\n\nLOTO w 6 krokach (wykonuje je ustawiacz): 1) poinformuj mistrza, lidera i operatora, 2) zatrzymaj prasę normalnie, 3) odizoluj energię (elektryczną, pneumatyczną, hydrauliczną) i podeprzyj elementy mogące opaść, 4) załóż własną czerwoną kłódkę z kartą z imieniem i godziną, 5) sprawdź brak energii (próba uruchomienia, manometry na zero), 6) pracuj [S1]. Każda osoba w strefie zakłada własną kłódkę, a zdejmuje ją tylko ten, kto ją założył [S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń. Operator i pakowacz nie zmieniają matryc, nawet na prośbę kolegów.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 7. Zmiana matrycy (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "quote": "Operator bez uprawnień nie wykonuje tych czynności, nawet jeśli „zna maszynę\".",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 4. Przezbrojenia i prace wewnątrz prasy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą oraz kartę z imieniem i nazwiskiem właściciela i godziną założenia.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Sprawdź, czy manometry wskazują zero.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "quote": "Kłódkę zdejmuje tylko osoba, która ją założyła.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 4. Przezbrojenia i prace wewnątrz prasy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.6969
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "dense": 0.6373
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.6152
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5791
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#3",
+    "dense": 0.5694
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13050,
+   "output_tokens": 859,
+   "cost_usd": 0.0522567,
+   "model_latency_s": 5.904
+  },
+  "latency_s": 5.905,
+  "model_action": "answer"
+ }
+}

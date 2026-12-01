@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Autobus W1 odjeżdża z Wrocławia Dworca Autobusowego na III zmianę o 21:00 [S1]. Przystanek końcowy jest przy bramie głównej Zakładu 1 [S1]. Powrót spod bramy Z1 po III zmianie jest o 6:10 [S1]. Autobus jest bezpłatny, przy wejściu pokaż kartę RCP [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Odjazdy z dworca: na II zmianę o 13:00, na III zmianę o 21:00."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przystanek końcowy jest przy bramie głównej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "po III zmianie o 6:10"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Autobus jest bezpłatny dla pracowników. Przy wejściu pokaż kartę RCP."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 11773,
+  "output_tokens": 484,
+  "cost_usd": 0.0433987,
+  "latency_s": 4.077512124960776
+ },
+ "response": {
+  "question_id": "Q045",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Autobus W1 odjeżdża z Wrocławia Dworca Autobusowego na III zmianę o 21:00 [S1]. Przystanek końcowy jest przy bramie głównej Zakładu 1 [S1]. Powrót spod bramy Z1 po III zmianie jest o 6:10 [S1]. Autobus jest bezpłatny, przy wejściu pokaż kartę RCP [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "Odjazdy z dworca: na II zmianę o 13:00, na III zmianę o 21:00.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "Przystanek końcowy jest przy bramie głównej.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "po III zmianie o 6:10",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "Autobus jest bezpłatny dla pracowników. Przy wejściu pokaż kartę RCP.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.7311
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5915
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.568
+   },
+   {
+    "chunk_id": "HARM@1.4#1",
+    "dense": 0.5374
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "dense": 0.5198
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11773,
+   "output_tokens": 484,
+   "cost_usd": 0.0433987,
+   "model_latency_s": 4.078
+  },
+  "latency_s": 4.079,
+  "model_action": "answer"
+ }
+}

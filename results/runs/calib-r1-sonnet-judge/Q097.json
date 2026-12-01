@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Minor wording issue: the answer suggests neither break can be moved to the next shift, but S1 says this only about the 10-minute break."
+ },
+ "usage": {
+  "input_tokens": 11863,
+  "output_tokens": 517,
+  "cost_usd": 0.095954,
+  "latency_s": 5.989873000013176
+ }
+}

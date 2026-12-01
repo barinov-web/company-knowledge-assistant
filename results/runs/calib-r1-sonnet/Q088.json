@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Stawka zasadnicza dla grupy G3 (operator prasy) w 2026 r. wynosi 35,10 zł/h brutto [S1]. Dodatki i premie są naliczane od tej stawki, ale Taryfikator nie określa ich wysokości [S1]. Nowo zatrudniony pracownik przez pierwsze 3 miesiące jest zaszeregowany w niższej grupie ze swojego stanowiska [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Taryfikator nie określa ich wysokości."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Nowo zatrudniony pracownik rozpoczyna pracę w niższej grupie zaszeregowania z grup przewidzianych dla jego stanowiska i pozostaje w niej przez pierwsze 3 miesiące zatrudnienia."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12395,
+  "output_tokens": 671,
+  "cost_usd": 0.0477567,
+  "latency_s": 5.711474499956239
+ },
+ "response": {
+  "question_id": "Q088",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Stawka zasadnicza dla grupy G3 (operator prasy) w 2026 r. wynosi 35,10 zł/h brutto [S1]. Dodatki i premie są naliczane od tej stawki, ale Taryfikator nie określa ich wysokości [S1]. Nowo zatrudniony pracownik przez pierwsze 3 miesiące jest zaszeregowany w niższej grupie ze swojego stanowiska [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "Taryfikator nie określa ich wysokości.",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "TARYF@2026#4",
+    "quote": "Nowo zatrudniony pracownik rozpoczyna pracę w niższej grupie zaszeregowania z grup przewidzianych dla jego stanowiska i pozostaje w niej przez pierwsze 3 miesiące zatrudnienia.",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 4. Nowi pracownicy i przegląd Taryfikatora (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "TARYF@2026#2",
+    "dense": 0.617
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.5103
+   },
+   {
+    "chunk_id": "TARYF@2026#4",
+    "dense": 0.5021
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.483
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.4697
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12395,
+   "output_tokens": 671,
+   "cost_usd": 0.0477567,
+   "model_latency_s": 5.711
+  },
+  "latency_s": 5.715,
+  "model_action": "answer"
+ }
+}

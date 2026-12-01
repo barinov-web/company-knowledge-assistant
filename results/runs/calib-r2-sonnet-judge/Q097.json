@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 3 quotes only the rule for the 15-minute break, but S1 point 3 also says the foreman sets the time of the 10-minute break."
+ },
+ "usage": {
+  "input_tokens": 11975,
+  "output_tokens": 575,
+  "cost_usd": 0.09772919999999999,
+  "latency_s": 6.08889574999921
+ }
+}

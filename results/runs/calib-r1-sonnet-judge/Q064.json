@@ -1,0 +1,35 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "The approval is 'your approval as department head', which assumes without support that the person asking is the department head"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly gives G3 for the first 3 months, but it wrongly says the person asking is the department head who gives the approval ('your approval')."
+ },
+ "usage": {
+  "input_tokens": 11914,
+  "output_tokens": 600,
+  "cost_usd": 0.098022,
+  "latency_s": 6.737999125034548
+ }
+}

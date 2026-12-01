@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives a clear no and points to HR and e-Kadry; it leaves out the ID number, bank number, other employees' data and passwords, but the question did not ask about these."
+ },
+ "usage": {
+  "input_tokens": 11657,
+  "output_tokens": 447,
+  "cost_usd": 0.092906,
+  "latency_s": 5.207168916997034
+ }
+}

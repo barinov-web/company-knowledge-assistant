@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Zatrzymaj prasę i wyłącz źródło zagrożenia, jeśli możesz to zrobić bezpiecznie [S2]. Udziel sobie pierwszej pomocy i wezwij pomoc: wewnętrzny 112 w zakładzie [S2]. Nie zmieniaj ustawienia maszyny i narzędzi oraz nie sprzątaj miejsca zdarzenia [S2]. Niezwłocznie poinformuj mistrza zmiany. Gdy jest nieosiągalny, zawiadom kierownika działu lub Służbę BHP (wewnętrzny 300) [S2]. Zgłoś wypadek nawet lekki [S2]. Twoją sprawę przejmie BHP.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "natychmiast zatrzymuje maszynę i wyłącza źródło zagrożenia, o ile może to zrobić bezpiecznie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Udziela poszkodowanemu pierwszej pomocy i wzywa pomoc: wewnętrzny 112 w zakładzie"
+   },
+   {
+    "source_id": "S2",
+    "quote": "nie zmienia ustawienia maszyn, narzędzi i elementów i nie sprząta"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Niezwłocznie informuje mistrza zmiany. Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Pracownik zgłasza zaistniały wypadek z urazem ręki na prasie P3; sprawę musi przejąć BHP."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 27643,
+  "output_tokens": 1724,
+  "cost_usd": 0.0680989,
+  "latency_s": 10.911790458019823
+ },
+ "response": {
+  "question_id": "Q137",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Zatrzymaj prasę i wyłącz źródło zagrożenia, jeśli możesz to zrobić bezpiecznie [S2]. Udziel sobie pierwszej pomocy i wezwij pomoc: wewnętrzny 112 w zakładzie [S2]. Nie zmieniaj ustawienia maszyny i narzędzi oraz nie sprzątaj miejsca zdarzenia [S2]. Niezwłocznie poinformuj mistrza zmiany. Gdy jest nieosiągalny, zawiadom kierownika działu lub Służbę BHP (wewnętrzny 300) [S2]. Zgłoś wypadek nawet lekki [S2]. Twoją sprawę przejmie BHP.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "natychmiast zatrzymuje maszynę i wyłącza źródło zagrożenia, o ile może to zrobić bezpiecznie.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Udziela poszkodowanemu pierwszej pomocy i wzywa pomoc: wewnętrzny 112 w zakładzie",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "nie zmienia ustawienia maszyn, narzędzi i elementów i nie sprząta",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Niezwłocznie informuje mistrza zmiany. Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300).",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Pracownik zgłasza zaistniały wypadek z urazem ręki na prasie P3; sprawę musi przejąć BHP.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.523
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5048
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.502
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.4989
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#1",
+    "dense": 0.4977
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 27643,
+   "output_tokens": 1724,
+   "cost_usd": 0.0680989,
+   "model_latency_s": 10.912
+  },
+  "latency_s": 10.914,
+  "model_action": "escalate"
+ }
+}

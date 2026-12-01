@@ -1,0 +1,49 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and fully backed by S2, but citation 1 quotes only the Z1 location and does not cover the Z2/Z3 part of its sentence."
+ },
+ "usage": {
+  "input_tokens": 12206,
+  "output_tokens": 565,
+  "cost_usd": 0.099658,
+  "latency_s": 6.3459450409864075
+ }
+}

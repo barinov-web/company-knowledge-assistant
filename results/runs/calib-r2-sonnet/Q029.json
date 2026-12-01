@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Report the broken kiosk to IT Helpdesk: call internal number 500 or use helpdesk.wrzosmet.example. Give the plant, the kiosk number and a description of the problem [S1]. Until it is fixed, use another kiosk in the plant, or e-Kadry on your phone in a browser (login, password and MFA app) [S1]. To report the absence, use \"Zgłoś nieobecność\" in e-Kadry, or call or text your shift master (mistrz zmiany), if possible before your shift starts [S3]. The report must be made by the second day of absence at the latest [S3]. If the kiosk failure stops you from reporting, tell your shift master. They will enter it in e-Kadry for you, and the failure is not treated as your mistake [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Zgłoś problem do Helpdesku IT pod numerem wewnętrznym 500 albo przez helpdesk.wrzosmet.example."
+   },
+   {
+    "source_id": "S1",
+    "quote": "skorzystaj z innego kiosku w zakładzie albo z e-Kadry na telefonie przez przeglądarkę (login, hasło i aplikacja MFA)"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zapisze sprawę w e-Kadry za Ciebie. Awarii kiosku nie traktujemy jako Twojego błędu."
+   },
+   {
+    "source_id": "S3",
+    "quote": "powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany. Można też zgłosić nieobecność w e-Kadry: „Zgłoś nieobecność\"."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12579,
+  "output_tokens": 801,
+  "cost_usd": 0.0493091,
+  "latency_s": 5.758666959009133
+ },
+ "response": {
+  "question_id": "Q029",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Report the broken kiosk to IT Helpdesk: call internal number 500 or use helpdesk.wrzosmet.example. Give the plant, the kiosk number and a description of the problem [S1]. Until it is fixed, use another kiosk in the plant, or e-Kadry on your phone in a browser (login, password and MFA app) [S1]. To report the absence, use \"Zgłoś nieobecność\" in e-Kadry, or call or text your shift master (mistrz zmiany), if possible before your shift starts [S3]. The report must be made by the second day of absence at the latest [S3]. If the kiosk failure stops you from reporting, tell your shift master. They will enter it in e-Kadry for you, and the failure is not treated as your mistake [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "quote": "Zgłoś problem do Helpdesku IT pod numerem wewnętrznym 500 albo przez helpdesk.wrzosmet.example.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 4. Co zrobić, gdy kiosk e-Kadry nie działa? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "quote": "skorzystaj z innego kiosku w zakładzie albo z e-Kadry na telefonie przez przeglądarkę (login, hasło i aplikacja MFA)",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 4. Co zrobić, gdy kiosk e-Kadry nie działa? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "quote": "Mistrz zapisze sprawę w e-Kadry za Ciebie. Awarii kiosku nie traktujemy jako Twojego błędu.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 4. Co zrobić, gdy kiosk e-Kadry nie działa? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany. Można też zgłosić nieobecność w e-Kadry: „Zgłoś nieobecność\".",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "dense": 0.6561
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.5642
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5563
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#6",
+    "dense": 0.543
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.5377
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12579,
+   "output_tokens": 801,
+   "cost_usd": 0.0493091,
+   "model_latency_s": 5.759
+  },
+  "latency_s": 5.76,
+  "model_action": "answer"
+ }
+}

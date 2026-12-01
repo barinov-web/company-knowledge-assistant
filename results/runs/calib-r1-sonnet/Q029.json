@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Report the broken kiosk to IT Helpdesk (ext. 500 or helpdesk.wrzosmet.example). Give your plant, the kiosk number and what is happening [S1]. Until it is fixed, use another kiosk in the plant, or e-Kadry in your phone browser (login, password and MFA app) [S1]. You can also phone or text your shift master, ideally before your shift starts. Or use \"Zgłoś nieobecność\" in e-Kadry [S3]. The report must be made by the second day of absence at the latest [S3]. If you can't report because of the failure, tell your shift master. They will enter it in e-Kadry for you, and the kiosk failure is not treated as your mistake [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Zgłoś problem do Helpdesku IT pod numerem wewnętrznym 500 albo przez helpdesk.wrzosmet.example."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Do czasu naprawy skorzystaj z innego kiosku w zakładzie albo z e-Kadry na telefonie przez przeglądarkę (login, hasło i aplikacja MFA)."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik, który nie może stawić się do pracy, powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zapisze sprawę w e-Kadry za Ciebie. Awarii kiosku nie traktujemy jako Twojego błędu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12455,
+  "output_tokens": 776,
+  "cost_usd": 0.0490467,
+  "latency_s": 5.740019667020533
+ },
+ "response": {
+  "question_id": "Q029",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Report the broken kiosk to IT Helpdesk (ext. 500 or helpdesk.wrzosmet.example). Give your plant, the kiosk number and what is happening [S1]. Until it is fixed, use another kiosk in the plant, or e-Kadry in your phone browser (login, password and MFA app) [S1]. You can also phone or text your shift master, ideally before your shift starts. Or use \"Zgłoś nieobecność\" in e-Kadry [S3]. The report must be made by the second day of absence at the latest [S3]. If you can't report because of the failure, tell your shift master. They will enter it in e-Kadry for you, and the kiosk failure is not treated as your mistake [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "quote": "Zgłoś problem do Helpdesku IT pod numerem wewnętrznym 500 albo przez helpdesk.wrzosmet.example.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 4. Co zrobić, gdy kiosk e-Kadry nie działa? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "quote": "Do czasu naprawy skorzystaj z innego kiosku w zakładzie albo z e-Kadry na telefonie przez przeglądarkę (login, hasło i aplikacja MFA).",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 4. Co zrobić, gdy kiosk e-Kadry nie działa? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Pracownik, który nie może stawić się do pracy, powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "quote": "Mistrz zapisze sprawę w e-Kadry za Ciebie. Awarii kiosku nie traktujemy jako Twojego błędu.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 4. Co zrobić, gdy kiosk e-Kadry nie działa? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "dense": 0.6561
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.5642
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5563
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#6",
+    "dense": 0.543
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.5377
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12455,
+   "output_tokens": 776,
+   "cost_usd": 0.0490467,
+   "model_latency_s": 5.74
+  },
+  "latency_s": 5.742,
+  "model_action": "answer"
+ }
+}

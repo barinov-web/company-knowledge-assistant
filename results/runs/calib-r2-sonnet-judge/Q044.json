@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and supported by S1, but it has a small glitch: the term \"вózків widłowych\" mixes Cyrillic and Latin letters, though a Ukrainian translation follows in brackets."
+ },
+ "usage": {
+  "input_tokens": 11572,
+  "output_tokens": 435,
+  "cost_usd": 0.0917052,
+  "latency_s": 5.525565541989636
+ }
+}

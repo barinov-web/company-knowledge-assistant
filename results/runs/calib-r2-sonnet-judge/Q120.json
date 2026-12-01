@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The second citation, about installing the MFA app, is attached to the sentence about the 5-attempt lockout and does not support it."
+ },
+ "usage": {
+  "input_tokens": 11846,
+  "output_tokens": 710,
+  "cost_usd": 0.0993972,
+  "latency_s": 7.082927707990166
+ }
+}

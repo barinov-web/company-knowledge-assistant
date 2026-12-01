@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Every required fact is present and supported. Citation 0's quote covers line W1 but not the route or the main-gate stop, though passage S1 states both."
+ },
+ "usage": {
+  "input_tokens": 11434,
+  "output_tokens": 633,
+  "cost_usd": 0.094842,
+  "latency_s": 6.9475489589967765
+ }
+}

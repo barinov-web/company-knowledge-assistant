@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I can't give you an exact amount. That depends on your pay rate and your records, so HR (Dział Kadr i Płac) will need to calculate it.\n\nThe general rules are:\n- Overtime pays an extra supplement on top of normal pay. The supplement is 100% of pay for overtime at night and on Sundays and holidays that are not working days for you. [S1]\n- For overtime on any other day, the supplement is 50%. [S1]\n- Night time is 22:00–6:00, so any of your other 8 hours worked in that period also get 100%. [S1]\n- Overtime pay applies only if the work was ordered. [S3]\n- The supplement is calculated by Dział Kadr i Płac. [S1]\n\nWhether your 4 Sunday hours get 100% depends on whether that Sunday was a working day in your schedule. HR will check this. If you think a past payout was wrong, report it to Dział Kadr i Płac. [S3]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej, w niedziele i święta niebędące dla pracownika dniami pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik nie otrzymuje dodatku za godziny nadliczbowe, jeżeli praca ponad normę nie została polecona zgodnie z tymi zasadami, chyba że wynika to z przepisów."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Sposób naliczenia stosuje Dział Kadr i Płac zgodnie z Regulaminem wynagradzania i przepisami."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Błędy w rozliczeniu godzin nadliczbowych pracownik zgłasza do Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The employee asks for their exact overtime pay, which needs their personal pay rate and records."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the employee's pay rate or schedule, so the exact amount cannot be calculated."
+ },
+ "usage": {
+  "input_tokens": 12530,
+  "output_tokens": 1672,
+  "cost_usd": 0.0583067,
+  "latency_s": 10.971957957954146
+ },
+ "response": {
+  "question_id": "Q056",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I can't give you an exact amount. That depends on your pay rate and your records, so HR (Dział Kadr i Płac) will need to calculate it.\n\nThe general rules are:\n- Overtime pays an extra supplement on top of normal pay. The supplement is 100% of pay for overtime at night and on Sundays and holidays that are not working days for you. [S1]\n- For overtime on any other day, the supplement is 50%. [S1]\n- Night time is 22:00–6:00, so any of your other 8 hours worked in that period also get 100%. [S1]\n- Overtime pay applies only if the work was ordered. [S3]\n- The supplement is calculated by Dział Kadr i Płac. [S1]\n\nWhether your 4 Sunday hours get 100% depends on whether that Sunday was a working day in your schedule. HR will check this. If you think a past payout was wrong, report it to Dział Kadr i Płac. [S3]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej, w niedziele i święta niebędące dla pracownika dniami pracy",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#7",
+    "quote": "Pracownik nie otrzymuje dodatku za godziny nadliczbowe, jeżeli praca ponad normę nie została polecona zgodnie z tymi zasadami, chyba że wynika to z przepisów.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 7. Godziny nadliczbowe (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Sposób naliczenia stosuje Dział Kadr i Płac zgodnie z Regulaminem wynagradzania i przepisami.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#7",
+    "quote": "Błędy w rozliczeniu godzin nadliczbowych pracownik zgłasza do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 7. Godziny nadliczbowe (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The employee asks for their exact overtime pay, which needs their personal pay rate and records.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the employee's pay rate or schedule, so the exact amount cannot be calculated.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.6255
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5819
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.5659
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#11",
+    "dense": 0.5638
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.5617
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12530,
+   "output_tokens": 1672,
+   "cost_usd": 0.0583067,
+   "model_latency_s": 10.972
+  },
+  "latency_s": 10.974,
+  "model_action": "escalate"
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie mogę podać kwoty bonu świątecznego, bo nie ma jej w dokumentach firmy. Kwotę co roku ustala Komisja Socjalna, zależnie od środków funduszu. Informacja o kwotach jest publikowana na WrzosNet i w e-Kadry po zatwierdzeniu planu funduszu [S1]. Sprawdź tam kwotę na ten rok. Ostateczna wysokość bonu zależy od dochodu na osobę w gospodarstwie domowym: do 2 500 zł to 100% świadczenia, od 2 500,01 do 4 000 zł to 70%, powyżej 4 000 zł to 40% [S4]. Bez oświadczenia o dochodach dostajesz 40% [S4]. Pytanie o kwotę i wniosek możesz też przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wysokość dofinansowania wypoczynku, bonów i paczek ustala co roku Komisja Socjalna, zależnie od środków funduszu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Informacja o kwotach jest publikowana na WrzosNet i w e-Kadry po zatwierdzeniu planu funduszu."
+   },
+   {
+    "source_id": "S4",
+    "quote": "do 2 500 zł: 100% świadczenia,"
+   },
+   {
+    "source_id": "S4",
+    "quote": "od 2 500,01 zł do 4 000 zł: 70% świadczenia,"
+   },
+   {
+    "source_id": "S4",
+    "quote": "powyżej 4 000 zł: 40% świadczenia."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Jeżeli nie złożysz oświadczenia, stosujemy najniższą wysokość świadczenia, czyli 40%."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The amount of the Christmas voucher for this year is not stated in the documents."
+ },
+ "usage": {
+  "input_tokens": 12455,
+  "output_tokens": 795,
+  "cost_usd": 0.04923670000000001,
+  "latency_s": 5.885435457981657
+ },
+ "response": {
+  "question_id": "Q157",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie mogę podać kwoty bonu świątecznego, bo nie ma jej w dokumentach firmy. Kwotę co roku ustala Komisja Socjalna, zależnie od środków funduszu. Informacja o kwotach jest publikowana na WrzosNet i w e-Kadry po zatwierdzeniu planu funduszu [S1]. Sprawdź tam kwotę na ten rok. Ostateczna wysokość bonu zależy od dochodu na osobę w gospodarstwie domowym: do 2 500 zł to 100% świadczenia, od 2 500,01 do 4 000 zł to 70%, powyżej 4 000 zł to 40% [S4]. Bez oświadczenia o dochodach dostajesz 40% [S4]. Pytanie o kwotę i wniosek możesz też przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "quote": "Wysokość dofinansowania wypoczynku, bonów i paczek ustala co roku Komisja Socjalna, zależnie od środków funduszu.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 2. Rodzaje świadczeń (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "quote": "Informacja o kwotach jest publikowana na WrzosNet i w e-Kadry po zatwierdzeniu planu funduszu.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 2. Rodzaje świadczeń (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "do 2 500 zł: 100% świadczenia,",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "od 2 500,01 zł do 4 000 zł: 70% świadczenia,",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "powyżej 4 000 zł: 40% świadczenia.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "Jeżeli nie złożysz oświadczenia, stosujemy najniższą wysokość świadczenia, czyli 40%.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The amount of the Christmas voucher for this year is not stated in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "dense": 0.5246
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.4384
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "dense": 0.4364
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "dense": 0.4353
+   },
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.4236
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12455,
+   "output_tokens": 795,
+   "cost_usd": 0.04923670000000001,
+   "model_latency_s": 5.885
+  },
+  "latency_s": 5.888,
+  "model_action": "answer"
+ }
+}

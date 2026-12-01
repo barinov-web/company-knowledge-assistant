@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "The LOTO procedure has 6 steps [S1]. The first step is \"Poinformuj\" (Inform). The person who will do the work tells the shift master (mistrz zmiany), the line leader and the operator about the planned work and how long it will take [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "§ 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Poinformuj. Osoba, która ma wykonać pracę, informuje mistrza zmiany, lidera linii i operatora o planowanej pracy i czasie jej trwania."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13172,
+  "output_tokens": 384,
+  "cost_usd": 0.0475111,
+  "latency_s": 3.815381707972847
+ },
+ "response": {
+  "question_id": "Q028",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "The LOTO procedure has 6 steps [S1]. The first step is \"Poinformuj\" (Inform). The person who will do the work tells the shift master (mistrz zmiany), the line leader and the operator about the planned work and how long it will take [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "§ 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Poinformuj. Osoba, która ma wykonać pracę, informuje mistrza zmiany, lidera linii i operatora o planowanej pracy i czasie jej trwania.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.6271
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5389
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5218
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4975
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "dense": 0.4749
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13172,
+   "output_tokens": 384,
+   "cost_usd": 0.0475111,
+   "model_latency_s": 3.815
+  },
+  "latency_s": 3.816,
+  "model_action": "answer"
+ }
+}

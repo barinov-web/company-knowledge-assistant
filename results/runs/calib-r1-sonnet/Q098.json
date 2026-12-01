@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Premia frekwencyjna wynosi 8% miesięcznego wynagrodzenia zasadniczego [S1]. Należy się za miesiąc, w którym nie miałeś żadnej nieusprawiedliwionej nieobecności [S1]. Nieobecności usprawiedliwione, np. urlop wypoczynkowy czy zwolnienie lekarskie, nie pozbawiają premii [S1]. Nieusprawiedliwiona nieobecność w jakimkolwiek dniu, także częściowa, pozbawia premii za cały miesiąc [S1]. Pytania o wyliczenie własnego wynagrodzenia kieruj do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "otrzymuje premię frekwencyjną w wysokości 8% miesięcznego wynagrodzenia zasadniczego"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który w danym miesiącu nie miał żadnej nieusprawiedliwionej nieobecności"
+   },
+   {
+    "source_id": "S1",
+    "quote": "nie pozbawiają premii"
+   },
+   {
+    "source_id": "S1",
+    "quote": "pozbawia premii frekwencyjnej za ten miesiąc w całości"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12007,
+  "output_tokens": 686,
+  "cost_usd": 0.0463547,
+  "latency_s": 5.078564625000581
+ },
+ "response": {
+  "question_id": "Q098",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Premia frekwencyjna wynosi 8% miesięcznego wynagrodzenia zasadniczego [S1]. Należy się za miesiąc, w którym nie miałeś żadnej nieusprawiedliwionej nieobecności [S1]. Nieobecności usprawiedliwione, np. urlop wypoczynkowy czy zwolnienie lekarskie, nie pozbawiają premii [S1]. Nieusprawiedliwiona nieobecność w jakimkolwiek dniu, także częściowa, pozbawia premii za cały miesiąc [S1]. Pytania o wyliczenie własnego wynagrodzenia kieruj do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "otrzymuje premię frekwencyjną w wysokości 8% miesięcznego wynagrodzenia zasadniczego",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "Pracownik, który w danym miesiącu nie miał żadnej nieusprawiedliwionej nieobecności",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "nie pozbawiają premii",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "pozbawia premii frekwencyjnej za ten miesiąc w całości",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-WYN@2.0#1",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 1. Postanowienia ogólne i składniki wynagrodzenia (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#3",
+    "dense": 0.7109
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "dense": 0.5486
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "dense": 0.5293
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "dense": 0.5204
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.4709
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12007,
+   "output_tokens": 686,
+   "cost_usd": 0.0463547,
+   "model_latency_s": 5.079
+  },
+  "latency_s": 5.08,
+  "model_action": "answer"
+ }
+}

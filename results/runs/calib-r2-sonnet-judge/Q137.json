@@ -1,0 +1,39 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "The answer says to call external 112 only when life is in danger. The passage says to call 112 outside the plant OR when life is in danger."
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has all the required facts and hands the case to BHP, but it drops the 'lub' (or) from S2 and so changes when to call external 112."
+ },
+ "usage": {
+  "input_tokens": 12917,
+  "output_tokens": 964,
+  "cost_usd": 0.1130452,
+  "latency_s": 9.766851208987646
+ }
+}

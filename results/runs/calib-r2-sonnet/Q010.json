@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Dokładną datę Twojego zapisu do PPK sprawdzi Dział Kadr i Płac, bo zależy od Twojej daty zatrudnienia. Ogólna zasada: zapis następuje po 3 miesiącach zatrudnienia [S2]. Wpłata podstawowa pracownika to 2% wynagrodzenia [S2]. Jeśli Twój miesięczny dochód ze wszystkich źródeł nie przekracza 1,2-krotności minimalnego wynagrodzenia, możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5% [S2]. Jeśli wpłacasz dobrowolnie więcej, wpłata dodatkowa pracownika wynosi do 2% [S2].\n\nŻeby zrezygnować z PPK, złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry (Moje dokumenty) [S1]. Po rezygnacji spółka przestaje potrącać wpłaty z Twojego wynagrodzenia [S1]. Spółka zapisuje osoby, które zrezygnowały, ponownie co 4 lata. Najbliższy ponowny zapis będzie w 2027 r. [S1]\n\nDział Kadr i Płac: wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3) [S1].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Zapis do PPK następuje po 3 miesiącach zatrudnienia, zgodnie z ustawą."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wpłata podstawowa pracownika wynosi 2% wynagrodzenia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5%"
+   },
+   {
+    "source_id": "S2",
+    "quote": "wpłata dodatkowa pracownika do 2%"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry (Moje dokumenty)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po rezygnacji spółka przestaje potrącać z Twojego wynagrodzenia wpłaty"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Najbliższy ponowny zapis nastąpi w 2027 r."
+   },
+   {
+    "source_id": "S1",
+    "quote": "wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Employee's personal PPK enrollment date depends on their hire date and personal records, which HR must check."
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal PPK enrollment date and actual contribution rate are not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12741,
+  "output_tokens": 1950,
+  "cost_usd": 0.0673946,
+  "latency_s": 14.428738249989692
+ },
+ "response": {
+  "question_id": "Q010",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Dokładną datę Twojego zapisu do PPK sprawdzi Dział Kadr i Płac, bo zależy od Twojej daty zatrudnienia. Ogólna zasada: zapis następuje po 3 miesiącach zatrudnienia [S2]. Wpłata podstawowa pracownika to 2% wynagrodzenia [S2]. Jeśli Twój miesięczny dochód ze wszystkich źródeł nie przekracza 1,2-krotności minimalnego wynagrodzenia, możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5% [S2]. Jeśli wpłacasz dobrowolnie więcej, wpłata dodatkowa pracownika wynosi do 2% [S2].\n\nŻeby zrezygnować z PPK, złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry (Moje dokumenty) [S1]. Po rezygnacji spółka przestaje potrącać wpłaty z Twojego wynagrodzenia [S1]. Spółka zapisuje osoby, które zrezygnowały, ponownie co 4 lata. Najbliższy ponowny zapis będzie w 2027 r. [S1]\n\nDział Kadr i Płac: wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3) [S1].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "Zapis do PPK następuje po 3 miesiącach zatrudnienia, zgodnie z ustawą.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "Wpłata podstawowa pracownika wynosi 2% wynagrodzenia.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "możesz złożyć deklarację o obniżeniu wpłaty podstawowej do 0,5%",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "quote": "wpłata dodatkowa pracownika do 2%",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 6. PPK: kto jest objęty i ile wpłacamy (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "Złóż w Dziale Kadr i Płac pisemną deklarację rezygnacji. Wzór jest w e-Kadry (Moje dokumenty).",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "Po rezygnacji spółka przestaje potrącać z Twojego wynagrodzenia wpłaty",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "Najbliższy ponowny zapis nastąpi w 2027 r.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "quote": "wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3)",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 7. PPK: rezygnacja i ponowny zapis (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Employee's personal PPK enrollment date depends on their hire date and personal records, which HR must check.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal PPK enrollment date and actual contribution rate are not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "dense": 0.659
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "dense": 0.6537
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "dense": 0.5647
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5388
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "dense": 0.5296
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12741,
+   "output_tokens": 1950,
+   "cost_usd": 0.0673946,
+   "model_latency_s": 14.429
+  },
+  "latency_s": 14.431,
+  "model_action": "escalate"
+ }
+}

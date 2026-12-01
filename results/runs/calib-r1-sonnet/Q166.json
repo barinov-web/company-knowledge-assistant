@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "У документах немає окремого правила про те, чи можна вагітній працювати на лінії преси, і немає точних лімітів ваги для вагітних. Для вагітних діють окремі, нижчі ліміти підйому ваги [S1]. Інформацію про доступні для вас посади дає Służba BHP, а рішення про зміну посади ухвалює Dział Kadr i Płac [S1]. Вагітна не може працювати в нічну зміну й надурочні години [S3]. Про вагітність потрібно якнайшвидше повідомити Dział Kadr i Płac, коли у вас буде довідка [S3]. HR і BHP розглянуть вашу ситуацію й підкажуть, чи можете ви працювати на пресі та піднімати піддони.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dla kobiet w ciąży i karmiących piersią obowiązują odrębne, niższe limity."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Informacje o stanowiskach dostępnych dla takich pracownic podaje Służba BHP, a decyzję o zmianie stanowiska podejmuje Dział Kadr i Płac."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej ani w godzinach nadliczbowych"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia."
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Питання стосується її власної посади під час вагітності, а рішення про зміну посади ухвалює Dział Kadr i Płac за інформацією Służby BHP."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the specific weight limits for pregnant workers or whether work on the press line is allowed during pregnancy."
+ },
+ "usage": {
+  "input_tokens": 13078,
+  "output_tokens": 2351,
+  "cost_usd": 0.06728869999999999,
+  "latency_s": 14.796837457979564
+ },
+ "response": {
+  "question_id": "Q166",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "У документах немає окремого правила про те, чи можна вагітній працювати на лінії преси, і немає точних лімітів ваги для вагітних. Для вагітних діють окремі, нижчі ліміти підйому ваги [S1]. Інформацію про доступні для вас посади дає Służba BHP, а рішення про зміну посади ухвалює Dział Kadr i Płac [S1]. Вагітна не може працювати в нічну зміну й надурочні години [S3]. Про вагітність потрібно якнайшвидше повідомити Dział Kadr i Płac, коли у вас буде довідка [S3]. HR і BHP розглянуть вашу ситуацію й підкажуть, чи можете ви працювати на пресі та піднімати піддони.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Dla kobiet w ciąży i karmiących piersią obowiązują odrębne, niższe limity.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Informacje o stanowiskach dostępnych dla takich pracownic podaje Służba BHP, a decyzję o zmianie stanowiska podejmuje Dział Kadr i Płac.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej ani w godzinach nadliczbowych",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Питання стосується її власної посади під час вагітності, а рішення про зміну посади ухвалює Dział Kadr i Płac за інформацією Służby BHP.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the specific weight limits for pregnant workers or whether work on the press line is allowed during pregnancy.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.6004
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.5873
+   },
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.569
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#1",
+    "dense": 0.5303
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.5107
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13078,
+   "output_tokens": 2351,
+   "cost_usd": 0.06728869999999999,
+   "model_latency_s": 14.797
+  },
+  "latency_s": 14.799,
+  "model_action": "escalate"
+ }
+}

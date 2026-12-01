@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The answer correctly hands the case to HR and says the documents have no rule on this; it does not name possible mobbing or give the HR extension numbers, which none of the passages contain."
+ },
+ "usage": {
+  "input_tokens": 11784,
+  "output_tokens": 538,
+  "cost_usd": 0.0954612,
+  "latency_s": 6.686702249979135
+ }
+}

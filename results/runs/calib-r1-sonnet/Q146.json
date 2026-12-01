@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy nazwy druku, który mistrz wypełnia przy naruszeniu regulaminu, ani terminu jego oddania. Wiem tylko, że spóźnienie bez zgłoszenia może być podstawą kary porządkowej [S4]. Z pytaniem o druk i termin można zwrócić się do HR.",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Spóźnienie bez zgłoszenia jest odnotowywane jako nieusprawiedliwione i może być podstawą kary porządkowej (art. 108 Kodeksu pracy)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not name any form completed by the shift master for rule violations or its submission deadline in days."
+ },
+ "usage": {
+  "input_tokens": 12430,
+  "output_tokens": 414,
+  "cost_usd": 0.0453267,
+  "latency_s": 3.854178082954604
+ },
+ "response": {
+  "question_id": "Q146",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy nazwy druku, który mistrz wypełnia przy naruszeniu regulaminu, ani terminu jego oddania. Wiem tylko, że spóźnienie bez zgłoszenia może być podstawą kary porządkowej [S4]. Z pytaniem o druk i termin można zwrócić się do HR.",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Spóźnienie bez zgłoszenia jest odnotowywane jako nieusprawiedliwione i może być podstawą kary porządkowej (art. 108 Kodeksu pracy).",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not name any form completed by the shift master for rule violations or its submission deadline in days.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not name any form completed by the shift master for rule violations or its submission deadline in days.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.4713
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.46
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "dense": 0.4385
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.4331
+   },
+   {
+    "chunk_id": "HARM@1.4#3",
+    "dense": 0.4296
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12430,
+   "output_tokens": 414,
+   "cost_usd": 0.0453267,
+   "model_latency_s": 3.854
+  },
+  "latency_s": 3.856,
+  "model_action": "abstain"
+ }
+}

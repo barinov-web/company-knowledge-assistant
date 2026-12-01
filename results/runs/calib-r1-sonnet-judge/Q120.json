@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and complete. Citation 1 comes from the MFA passage, but it does give the Helpdesk IT internal number 500."
+ },
+ "usage": {
+  "input_tokens": 11731,
+  "output_tokens": 465,
+  "cost_usd": 0.093858,
+  "latency_s": 5.516059541027062
+ }
+}

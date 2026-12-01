@@ -1,0 +1,27 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "Both versions take effect on 2025-10-01"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer reports both rates correctly and refers the case to HR, but the effective date 2025-10-01 does not appear in any passage."
+ },
+ "usage": {
+  "input_tokens": 11423,
+  "output_tokens": 304,
+  "cost_usd": 0.088174,
+  "latency_s": 3.9457897919928655
+ }
+}

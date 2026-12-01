@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wysokość składowania na palecie nie może przekraczać 1,5 m, licząc od podłogi, wraz z paletą [S1]. Jeśli ładunek jest wyższy, zgłoś to mistrzowi i nie przekazuj palety dalej [S1]. Ostre i ciężkie elementy układaj na dole, a lekkie na górze [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wysokość składowania na palecie nie może przekraczać 1,5 m, licząc od podłogi, wraz z paletą."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Paletę z wyższym ładunkiem pakowacz zgłasza mistrzowi i nie przekazuje dalej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Ostre i ciężkie elementy układa się na dole, a lekkie na górze."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13122,
+  "output_tokens": 463,
+  "cost_usd": 0.0485847,
+  "latency_s": 3.809553875005804
+ },
+ "response": {
+  "question_id": "Q095",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wysokość składowania na palecie nie może przekraczać 1,5 m, licząc od podłogi, wraz z paletą [S1]. Jeśli ładunek jest wyższy, zgłoś to mistrzowi i nie przekazuj palety dalej [S1]. Ostre i ciężkie elementy układaj na dole, a lekkie na górze [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "quote": "Wysokość składowania na palecie nie może przekraczać 1,5 m, licząc od podłogi, wraz z paletą.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 6. Pakowanie i paletyzacja (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "quote": "Paletę z wyższym ładunkiem pakowacz zgłasza mistrzowi i nie przekazuje dalej.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 6. Pakowanie i paletyzacja (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "quote": "Ostre i ciężkie elementy układa się na dole, a lekkie na górze.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 6. Pakowanie i paletyzacja (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.7327
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.5731
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#1",
+    "dense": 0.5053
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.4886
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#9",
+    "dense": 0.4871
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13122,
+   "output_tokens": 463,
+   "cost_usd": 0.0485847,
+   "model_latency_s": 3.81
+  },
+  "latency_s": 3.811,
+  "model_action": "answer"
+ }
+}

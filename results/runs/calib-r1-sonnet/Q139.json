@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find anything about a company football team or sports club for employees in the company documents. You can ask HR (Dział Kadr i Płac) about it: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210. I can also pass your question to HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about company sports teams, clubs or sports benefits."
+ },
+ "usage": {
+  "input_tokens": 12235,
+  "output_tokens": 290,
+  "cost_usd": 0.0433067,
+  "latency_s": 3.1637090829899535
+ },
+ "response": {
+  "question_id": "Q139",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find anything about a company football team or sports club for employees in the company documents. You can ask HR (Dział Kadr i Płac) about it: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210. I can also pass your question to HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no information about company sports teams, clubs or sports benefits.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about company sports teams, clubs or sports benefits.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.5022
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.4865
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#1",
+    "dense": 0.4684
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.4591
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.4585
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12235,
+   "output_tokens": 290,
+   "cost_usd": 0.0433067,
+   "model_latency_s": 3.164
+  },
+  "latency_s": 3.165,
+  "model_action": "abstain"
+ }
+}

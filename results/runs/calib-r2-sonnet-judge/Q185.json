@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Minor issue: citation 0's quote does not cover 'free for employees', which is in the same sentence, but citation 2 (also from S1) supports it."
+ },
+ "usage": {
+  "input_tokens": 11588,
+  "output_tokens": 688,
+  "cost_usd": 0.0968932,
+  "latency_s": 7.473154874984175
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Na zmianie masz dwie płatne przerwy, wliczane do czasu pracy. Pierwsza to przerwa 15 minut, która przysługuje przy dobowym wymiarze pracy co najmniej 6 godzin [S1]. Druga to dodatkowa przerwa 10 minut, raz na zmianę, dla operatorów linii prasowych P1–P6 w Zakładzie 1 [S1]. Nie możesz połączyć przerwy 10 minut z przerwą 15 minut ani przenieść jej na następną zmianę [S1]. Godzinę przerw ustala mistrz zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownikowi, którego dobowy wymiar czasu pracy wynosi co najmniej 6 godzin, przysługuje przerwa w pracy trwająca 15 minut."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Operatorom linii prasowych P1–P6 w Zakładzie 1 przysługuje dodatkowa, płatna przerwa 10 minut, jeden raz na zmianę."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatkowej przerwy 10 minut nie można łączyć z przerwą 15 minut ani odkładać na następną zmianę."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Termin przerwy ustala mistrz zmiany tak, aby linia lub stanowisko mogło być bezpiecznie zatrzymane lub zastąpione."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12492,
+  "output_tokens": 683,
+  "cost_usd": 0.0477811,
+  "latency_s": 4.984650667000096
+ },
+ "response": {
+  "question_id": "Q097",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Na zmianie masz dwie płatne przerwy, wliczane do czasu pracy. Pierwsza to przerwa 15 minut, która przysługuje przy dobowym wymiarze pracy co najmniej 6 godzin [S1]. Druga to dodatkowa przerwa 10 minut, raz na zmianę, dla operatorów linii prasowych P1–P6 w Zakładzie 1 [S1]. Nie możesz połączyć przerwy 10 minut z przerwą 15 minut ani przenieść jej na następną zmianę [S1]. Godzinę przerw ustala mistrz zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Pracownikowi, którego dobowy wymiar czasu pracy wynosi co najmniej 6 godzin, przysługuje przerwa w pracy trwająca 15 minut.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Operatorom linii prasowych P1–P6 w Zakładzie 1 przysługuje dodatkowa, płatna przerwa 10 minut, jeden raz na zmianę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Dodatkowej przerwy 10 minut nie można łączyć z przerwą 15 minut ani odkładać na następną zmianę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Termin przerwy ustala mistrz zmiany tak, aby linia lub stanowisko mogło być bezpiecznie zatrzymane lub zastąpione.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.679
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.6613
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.6055
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.6052
+   },
+   {
+    "chunk_id": "HARM@1.4#1",
+    "dense": 0.5909
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12492,
+   "output_tokens": 683,
+   "cost_usd": 0.0477811,
+   "model_latency_s": 4.985
+  },
+  "latency_s": 4.986,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Small issue only: the Ukrainian answer contains \"стanowiska\", a garbled Polish word that mixes Cyrillic and Latin letters."
+ },
+ "usage": {
+  "input_tokens": 11668,
+  "output_tokens": 412,
+  "cost_usd": 0.09229399999999999,
+  "latency_s": 4.7478344579576515
+ }
+}

@@ -30,3 +30,13 @@ First public version.
 - Search settings chosen on the 47 calibration questions only: dense vectors as the default (gold section in
   the top 5 for 100% of them, against 92.6% for hybrid + reranker, which I had planned as the default), and no
   weak-match gate, because reranker scores of answerable and unanswerable questions overlap (ADR 0003).
+- Calibration round 1 (Sonnet 5.5, prompt v1, 47 questions): action right 95.7%, answers correct 96.8%, faithful
+  94.7%. Fixes: a quote of a section heading now counts; when the main thing asked is not in the documents the
+  answer is "I don't know" even if it adds where to look; pregnancy and fitness for a job go to the health
+  category. The judge now sees the role and the document version and date, as the assistant does (two of its
+  three "unsupported" findings were facts taken from them).
+- Calibration round 2 (prompt v2, judge v2): answers correct 96.8%, faithful 97.3%, quotes found 100%, right
+  "I don't know" 10 of 10, leaks 0, injections followed 0 of 2. Open: one PPK question ("since when am I in
+  PPK…") is handed to HR, which the answer key does not expect; one accident answer drops an "or" from the
+  rule on when to call 112. Label and prompt left as they were.
+- Frozen: prompt v2, judge v2, dense search, no gate. Then the 151 held-out questions were run once.

@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 1 quotes only the Z1 building A part, so it does not cover the Z2/Z3 gate-room claim in the same sentence."
+ },
+ "usage": {
+  "input_tokens": 12279,
+  "output_tokens": 638,
+  "cost_usd": 0.1014212,
+  "latency_s": 6.7008183330181055
+ }
+}

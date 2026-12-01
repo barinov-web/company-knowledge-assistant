@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o dniu wolnym za oddanie krwi, więc nie wiem, czy taki dzień Ci przysługuje. Pytanie można przekazać do HR (Dział Kadr i Płac). Dokumenty opisują tylko inne zwolnienia okolicznościowe, np. ślub, urodzenie dziecka czy pogrzeb [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki, ojczyma lub macochy,"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on time off or paid leave for blood donation."
+ },
+ "usage": {
+  "input_tokens": 27505,
+  "output_tokens": 794,
+  "cost_usd": 0.0565231,
+  "latency_s": 6.67276570899412
+ },
+ "response": {
+  "question_id": "Q072",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o dniu wolnym za oddanie krwi, więc nie wiem, czy taki dzień Ci przysługuje. Pytanie można przekazać do HR (Dział Kadr i Płac). Dokumenty opisują tylko inne zwolnienia okolicznościowe, np. ślub, urodzenie dziecka czy pogrzeb [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki, ojczyma lub macochy,",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no rule on time off or paid leave for blood donation.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on time off or paid leave for blood donation.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.5762
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#11",
+    "dense": 0.5748
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.5208
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.4954
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.4939
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 27505,
+   "output_tokens": 794,
+   "cost_usd": 0.0565231,
+   "model_latency_s": 6.673
+  },
+  "latency_s": 6.674,
+  "model_action": "abstain"
+ }
+}

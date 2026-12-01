@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer covers every required fact and says HR will decide the individual case. The BHP extension number (300) comes from S4, not from the cited S1, but it is still supported by the passages."
+ },
+ "usage": {
+  "input_tokens": 12705,
+  "output_tokens": 533,
+  "cost_usd": 0.10272919999999999,
+  "latency_s": 5.75726616702741
+ }
+}

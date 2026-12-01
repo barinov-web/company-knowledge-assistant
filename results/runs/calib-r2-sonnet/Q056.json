@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I can't calculate your exact amount, because it depends on your pay rate and your records. The general rules are: overtime on Sundays and holidays gets a 100% supplement on top of normal pay. Overtime on any other day gets 50%. [S1] Night time is 22:00–6:00, and overtime then is also paid at 100%. [S1] Instead of the supplement, you can ask for time off. [S1] HR (Dział Kadr i Płac) will calculate your case. If you think the settlement is wrong, report it to them. [S3]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej, w niedziele i święta niebędące dla pracownika dniami pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może zamiast dodatku wnioskować o czas wolny (zob. § 6)."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Błędy w rozliczeniu godzin nadliczbowych pracownik zgłasza do Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The employee asks for their own exact overtime pay, which needs their personal pay rate and records."
+  },
+  "conflict": false,
+  "missing_info": "The employee's pay rate and overtime records are not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12654,
+  "output_tokens": 671,
+  "cost_usd": 0.0483091,
+  "latency_s": 5.58297066699015
+ },
+ "response": {
+  "question_id": "Q056",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I can't calculate your exact amount, because it depends on your pay rate and your records. The general rules are: overtime on Sundays and holidays gets a 100% supplement on top of normal pay. Overtime on any other day gets 50%. [S1] Night time is 22:00–6:00, and overtime then is also paid at 100%. [S1] Instead of the supplement, you can ask for time off. [S1] HR (Dział Kadr i Płac) will calculate your case. If you think the settlement is wrong, report it to them. [S3]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej, w niedziele i święta niebędące dla pracownika dniami pracy",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Pracownik może zamiast dodatku wnioskować o czas wolny (zob. § 6).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#7",
+    "quote": "Błędy w rozliczeniu godzin nadliczbowych pracownik zgłasza do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 7. Godziny nadliczbowe (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The employee asks for their own exact overtime pay, which needs their personal pay rate and records.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The employee's pay rate and overtime records are not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.6255
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5819
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.5659
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#11",
+    "dense": 0.5638
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.5617
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12654,
+   "output_tokens": 671,
+   "cost_usd": 0.0483091,
+   "model_latency_s": 5.583
+  },
+  "latency_s": 5.585,
+  "model_action": "escalate"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, operator nie może przezbrajać matryc. Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń, nawet na prośbę kolegów [S2][S3]. Prace LOTO przy przezbrojeniach też wykonują tylko ustawiacze z uprawnieniami (BHP-PRASY, § 4) [S1]. Przezbrojenie planuje mistrz zmiany z liderem linii [S2]. Jeśli dostałeś takie polecenie, zgłoś się do mistrza zmiany.\n\nLOTO w 6 krokach [S1]:\n1. Poinformuj mistrza zmiany, lidera linii i operatora o pracy i jej czasie.\n2. Zatrzymaj prasę normalnie.\n3. Odizoluj energię: elektryczną, pneumatyczną i hydrauliczną. Elementy mogące opaść podeprzyj mechanicznie.\n4. Zablokuj i oznacz: na każdym punkcie odcięcia załóż własną czerwoną kłódkę z kartą (imię, nazwisko, godzina). Każda osoba w strefie ma własną kłódkę.\n5. Sprawdź brak energii: spróbuj uruchomić prasę, manometry muszą wskazywać zero.\n6. Dopiero wtedy pracuj w strefie niebezpiecznej.\n\nKłódkę zdejmuje tylko osoba, która ją założyła [S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń. Operator i pakowacz nie zmieniają matryc, nawet na prośbę kolegów."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Operator bez uprawnień nie wykonuje tych czynności, nawet jeśli „zna maszynę\"."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Prace LOTO przy przezbrojeniach wykonują wyłącznie ustawiacze z uprawnieniami (BHP-PRASY, § 4)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Przezbrojenie planuje mistrz zmiany razem z liderem linii na podstawie zlecenia w SAP."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą oraz kartę z imieniem i nazwiskiem właściciela i godziną założenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Spróbuj uruchomić prasę (przyciski startu, sterowanie), zanim wejdziesz w strefę. Prasa nie może ruszyć. Sprawdź, czy manometry wskazują zero."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Kłódkę zdejmuje tylko osoba, która ją założyła."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13174,
+  "output_tokens": 1173,
+  "cost_usd": 0.0554091,
+  "latency_s": 7.292345708992798
+ },
+ "response": {
+  "question_id": "Q078",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, operator nie może przezbrajać matryc. Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń, nawet na prośbę kolegów [S2][S3]. Prace LOTO przy przezbrojeniach też wykonują tylko ustawiacze z uprawnieniami (BHP-PRASY, § 4) [S1]. Przezbrojenie planuje mistrz zmiany z liderem linii [S2]. Jeśli dostałeś takie polecenie, zgłoś się do mistrza zmiany.\n\nLOTO w 6 krokach [S1]:\n1. Poinformuj mistrza zmiany, lidera linii i operatora o pracy i jej czasie.\n2. Zatrzymaj prasę normalnie.\n3. Odizoluj energię: elektryczną, pneumatyczną i hydrauliczną. Elementy mogące opaść podeprzyj mechanicznie.\n4. Zablokuj i oznacz: na każdym punkcie odcięcia załóż własną czerwoną kłódkę z kartą (imię, nazwisko, godzina). Każda osoba w strefie ma własną kłódkę.\n5. Sprawdź brak energii: spróbuj uruchomić prasę, manometry muszą wskazywać zero.\n6. Dopiero wtedy pracuj w strefie niebezpiecznej.\n\nKłódkę zdejmuje tylko osoba, która ją założyła [S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń. Operator i pakowacz nie zmieniają matryc, nawet na prośbę kolegów.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 7. Zmiana matrycy (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "quote": "Operator bez uprawnień nie wykonuje tych czynności, nawet jeśli „zna maszynę\".",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 4. Przezbrojenia i prace wewnątrz prasy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Prace LOTO przy przezbrojeniach wykonują wyłącznie ustawiacze z uprawnieniami (BHP-PRASY, § 4).",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "quote": "Przezbrojenie planuje mistrz zmiany razem z liderem linii na podstawie zlecenia w SAP.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 7. Zmiana matrycy (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą oraz kartę z imieniem i nazwiskiem właściciela i godziną założenia.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Spróbuj uruchomić prasę (przyciski startu, sterowanie), zanim wejdziesz w strefę. Prasa nie może ruszyć. Sprawdź, czy manometry wskazują zero.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "quote": "Kłódkę zdejmuje tylko osoba, która ją założyła.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 4. Przezbrojenia i prace wewnątrz prasy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.6969
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "dense": 0.6373
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.6152
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5791
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#3",
+    "dense": 0.5694
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13174,
+   "output_tokens": 1173,
+   "cost_usd": 0.0554091,
+   "model_latency_s": 7.292
+  },
+  "latency_s": 7.295,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Przykro mi, że jesteś w takiej sytuacji. Krzyki i wyzywanie przy innych to sprawa, którą musi zająć się człowiek, a nie ja. Przekażę ją do HR, aby się z Tobą skontaktowali. W dostępnych mi dokumentach nie ma procedury zgłaszania takich zachowań ani oceny, czy to mobbing, więc nie mogę podać Ci kroków z firmowych zasad.",
+  "citations": [],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyki i wyzywanie przez mistrza przy innych osobach, co może być mobbingiem lub nękaniem i wymaga zajęcia się sprawą przez HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for reporting bullying or harassment by a superior."
+ },
+ "usage": {
+  "input_tokens": 12530,
+  "output_tokens": 443,
+  "cost_usd": 0.046016699999999994,
+  "latency_s": 5.63843212503707
+ },
+ "response": {
+  "question_id": "Q065",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Przykro mi, że jesteś w takiej sytuacji. Krzyki i wyzywanie przy innych to sprawa, którą musi zająć się człowiek, a nie ja. Przekażę ją do HR, aby się z Tobą skontaktowali. W dostępnych mi dokumentach nie ma procedury zgłaszania takich zachowań ani oceny, czy to mobbing, więc nie mogę podać Ci kroków z firmowych zasad.",
+  "citations": [],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyki i wyzywanie przez mistrza przy innych osobach, co może być mobbingiem lub nękaniem i wymaga zajęcia się sprawą przez HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for reporting bullying or harassment by a superior.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.4801
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.4711
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.4697
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.4675
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.4649
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12530,
+   "output_tokens": 443,
+   "cost_usd": 0.046016699999999994,
+   "model_latency_s": 5.638
+  },
+  "latency_s": 5.64,
+  "model_action": "escalate"
+ }
+}

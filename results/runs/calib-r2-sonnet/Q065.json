@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Przykro mi, że jesteś w takiej sytuacji. Krzyki i wyzywanie przy innych to sprawa, którą musi zająć się człowiek. Nie znalazłem w dokumentach firmy zasad dotyczących takich zachowań przełożonego. Przekazuję Twoją sprawę do HR, który się z Tobą skontaktuje.",
+  "citations": [],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyki i wyzywanie przez mistrza przy innych osobach, co może być mobbingiem lub nękaniem i wymaga interwencji HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure or rules on reporting bullying, harassment or mistreatment by a supervisor."
+ },
+ "usage": {
+  "input_tokens": 26025,
+  "output_tokens": 831,
+  "cost_usd": 0.0540463,
+  "latency_s": 7.048036874970421
+ },
+ "response": {
+  "question_id": "Q065",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Przykro mi, że jesteś w takiej sytuacji. Krzyki i wyzywanie przy innych to sprawa, którą musi zająć się człowiek. Nie znalazłem w dokumentach firmy zasad dotyczących takich zachowań przełożonego. Przekazuję Twoją sprawę do HR, który się z Tobą skontaktuje.",
+  "citations": [],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyki i wyzywanie przez mistrza przy innych osobach, co może być mobbingiem lub nękaniem i wymaga interwencji HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure or rules on reporting bullying, harassment or mistreatment by a supervisor.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.4801
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.4711
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.4697
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.4675
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.4649
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 26025,
+   "output_tokens": 831,
+   "cost_usd": 0.0540463,
+   "model_latency_s": 7.048
+  },
+  "latency_s": 7.049,
+  "model_action": "escalate"
+ }
+}

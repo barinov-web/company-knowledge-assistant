@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Yes. For work on a Sunday you are entitled to a day off within the 6 calendar days before or after that Sunday [S1]. Your shift master (mistrz zmiany) sets the date after agreeing it with you and enters it in e-Kadry [S1]. If a day off is not possible, you get a supplement of 100% of your pay for each hour worked on that Sunday [S1]. Sunday work is allowed only if it was in the published schedule [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Za pracę w niedzielę pracownikowi przysługuje dzień wolny w ciągu 6 dni kalendarzowych przed tą niedzielą lub po niej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Termin dnia wolnego w zamian za pracę w niedzielę lub święto ustala mistrz zmiany po uzgodnieniu z pracownikiem i wpisuje do e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli udzielenie dnia wolnego nie jest możliwe, pracownikowi przysługuje dodatek w wysokości 100% wynagrodzenia za każdą godzinę pracy w niedzielę lub święto."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Praca w niedziele i święta jest dopuszczalna tylko wtedy, gdy wynika z harmonogramu czasu pracy opublikowanego w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12838,
+  "output_tokens": 655,
+  "cost_usd": 0.0488851,
+  "latency_s": 4.854208917007782
+ },
+ "response": {
+  "question_id": "Q156",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Yes. For work on a Sunday you are entitled to a day off within the 6 calendar days before or after that Sunday [S1]. Your shift master (mistrz zmiany) sets the date after agreeing it with you and enters it in e-Kadry [S1]. If a day off is not possible, you get a supplement of 100% of your pay for each hour worked on that Sunday [S1]. Sunday work is allowed only if it was in the published schedule [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#11",
+    "quote": "Za pracę w niedzielę pracownikowi przysługuje dzień wolny w ciągu 6 dni kalendarzowych przed tą niedzielą lub po niej.",
+    "verified": true,
+    "label": "Regulamin pracy, § 11. Praca w niedziele i święta (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#11",
+    "quote": "Termin dnia wolnego w zamian za pracę w niedzielę lub święto ustala mistrz zmiany po uzgodnieniu z pracownikiem i wpisuje do e-Kadry.",
+    "verified": true,
+    "label": "Regulamin pracy, § 11. Praca w niedziele i święta (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#11",
+    "quote": "Jeżeli udzielenie dnia wolnego nie jest możliwe, pracownikowi przysługuje dodatek w wysokości 100% wynagrodzenia za każdą godzinę pracy w niedzielę lub święto.",
+    "verified": true,
+    "label": "Regulamin pracy, § 11. Praca w niedziele i święta (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#11",
+    "quote": "Praca w niedziele i święta jest dopuszczalna tylko wtedy, gdy wynika z harmonogramu czasu pracy opublikowanego w e-Kadry.",
+    "verified": true,
+    "label": "Regulamin pracy, § 11. Praca w niedziele i święta (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#11",
+    "dense": 0.6693
+   },
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.6568
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5593
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.5447
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.5443
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12838,
+   "output_tokens": 655,
+   "cost_usd": 0.0488851,
+   "model_latency_s": 4.854
+  },
+  "latency_s": 4.856,
+  "model_action": "answer"
+ }
+}

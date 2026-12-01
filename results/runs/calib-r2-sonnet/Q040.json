@@ -1,0 +1,103 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "The two company documents give different amounts for the second shift (14:00–22:00) allowance. The Regulamin wynagradzania says 6% of base rate for each hour worked on that shift [S1]. The shift system document says 5% of base rate for each hour worked [S2]. Both are effective from 2025-10-01. Both say it is paid only for hours actually worked. HR (Dział Kadr i Płac) will confirm which rate applies. You can ask them at Z1 ext. 210, Z2 ext. 2210 or Z3 ext. 3210 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownikowi pracującemu na II zmianie (14:00–22:00) przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents disagree (6% vs 5%); which one is authoritative is not stated."
+ },
+ "usage": {
+  "input_tokens": 12231,
+  "output_tokens": 632,
+  "cost_usd": 0.0462271,
+  "latency_s": 4.934549583005719
+ },
+ "response": {
+  "question_id": "Q040",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "The two company documents give different amounts for the second shift (14:00–22:00) allowance. The Regulamin wynagradzania says 6% of base rate for each hour worked on that shift [S1]. The shift system document says 5% of base rate for each hour worked [S2]. Both are effective from 2025-10-01. Both say it is paid only for hours actually worked. HR (Dział Kadr i Płac) will confirm which rate applies. You can ask them at Z1 ext. 210, Z2 ext. 2210 or Z3 ext. 3210 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "Pracownikowi pracującemu na II zmianie (14:00–22:00) przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents disagree (6% vs 5%); which one is authoritative is not stated.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.6356
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.6096
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.583
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5516
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.5334
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12231,
+   "output_tokens": 632,
+   "cost_usd": 0.0462271,
+   "model_latency_s": 4.935
+  },
+  "latency_s": 4.936,
+  "model_action": "answer"
+ }
+}

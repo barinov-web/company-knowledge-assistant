@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out the passage's condition that the 100% Sunday rate applies only to Sundays that are not the employee's working days."
+ },
+ "usage": {
+  "input_tokens": 12058,
+  "output_tokens": 591,
+  "cost_usd": 0.0987132,
+  "latency_s": 6.613396250002552
+ }
+}

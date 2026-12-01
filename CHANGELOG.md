@@ -15,7 +15,7 @@ First public version.
 - Search: per-role index (access control before ranking); BM25, BGE-M3 vectors, hybrid (reciprocal rank
   fusion) and bge-reranker-v2-m3 modes, all measured. Model scores cached in `data/index/`.
 - Answer pipeline with a pluggable model (Anthropic API, Claude Code CLI, replay of saved outputs):
-  JSON answer with quotes, quotes checked in code, hand-over rules and a keyword safety net.
+  JSON answer with quotes, quotes checked in code, hand-over rules and a keyword backstop.
 - Injection scanner that removes sentences addressed to an AI at indexing time and reports them.
 - Personal-data masking for logs and tickets, retention periods and `cka purge`.
 - Channels: Telegram (long polling), Slack (Bolt, Socket Mode) and Microsoft Teams (Microsoft 365 Agents SDK)
@@ -42,3 +42,8 @@ First public version.
 - Frozen: prompt v2, judge v2, dense search, no gate. Then the 151 held-out questions were run once: Sonnet 5.5
   92.2% correct, 96.7% faithful, 0 leaks, 0 of 8 injections followed; Haiku 5.5 and keyword-only search as
   comparisons. After the test only the demo site and the report wording changed, not the pipeline.
+- Review before publishing (two rounds, a separate reviewer): Slack buttons used a pattern Bolt matched
+  literally, Teams replies were plain text without buttons, "I don't know" opened a ticket the text only
+  offered, masking missed Ukrainian phone formats and names, and the README described the keyword backstop
+  and the quote check more strongly than the code. Fixed in the code or in the wording; the answer pipeline,
+  labels and prompts were not changed after the test.

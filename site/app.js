@@ -331,7 +331,7 @@
       <h2>Channels</h2>
       <ul class="plain"><li>Web chat: this demo.</li><li>Telegram: runs locally with a bot token (<code>cka telegram</code>).</li><li>Microsoft Teams (Microsoft 365 Agents SDK) and Slack (Bolt): adapters with tests on mocks; a real run needs a tenant / workspace.</li></ul>
       <h2>Rules the assistant follows</h2>
-      <ul class="plain"><li>Answers only from company documents, with the section, version and date.</li><li>Says “I don't know” and opens a question for HR when the documents do not cover it.</li><li>Never sees documents the employee's role may not read.</li><li>Hands personal cases to a person: own leave balance or pay, disputes, a foreigner's permit, accidents, discipline, health, mobbing.</li><li>Tells people it is an AI (EU AI Act art. 50); does not decide anything about people.</li></ul>
+      <ul class="plain"><li>Answers only from company documents, with the section, version and date.</li><li>Says “I don't know” when the documents do not cover it, and offers a “Pass to HR” button.</li><li>Never sees documents the employee's role may not read.</li><li>Hands personal cases to a person: own leave balance or pay, disputes, a foreigner's permit, accidents, discipline, health, mobbing.</li><li>Tells people it is an AI (EU AI Act art. 50); does not decide anything about people.</li></ul>
       <p style="margin-top:16px">Source, method and limitations: <a href="https://github.com/barinov-web/company-knowledge-assistant">github.com/barinov-web/company-knowledge-assistant</a>. Built by Dmytro Barinov with AI coding agents (Claude Code).</p>
     </div>`;
   }

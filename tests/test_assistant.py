@@ -11,6 +11,12 @@ def test_answer_with_a_checked_quote(kb):
     assert "wersja 3.0" in r.citations[0].label
 
 
+def test_a_quote_of_the_section_heading_counts(kb):
+    brain = FakeBrain(answer("To jest w zasadach urlopu na żądanie [S1].", "§ 2. Urlop na żądanie"))
+    r = ask("Ile dni urlopu na żądanie?", "robotnik", brain=brain, index=kb.index, min_score=0.0)
+    assert r.citations[0].verified
+
+
 def test_answer_with_an_invented_quote_becomes_i_dont_know(kb):
     brain = FakeBrain(answer("Masz 6 dni [S1].", "Pracownikowi przysługuje 6 dni urlopu na żądanie"))
     r = ask("Ile dni urlopu na żądanie?", "robotnik", brain=brain, index=kb.index, min_score=0.0)

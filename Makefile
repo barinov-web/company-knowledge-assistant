@@ -11,7 +11,7 @@ setup:            ## create .venv and install the package with test tools (no mo
 test:             ## offline unit tests
 	$(BIN)/pytest -q
 
-eval:             ## replay the 150 held-out questions from saved model outputs and check the quality bar
+eval:             ## replay the 151 held-out questions from saved model outputs and check the quality bar
 	$(BIN)/cka run --brain replay --replay-from test-sonnet-5-5 --run replay-check --split test
 	$(BIN)/cka eval --run replay-check --judge-run test-sonnet-5-5-judge --split test --name replay-check \
 		--min-correct 80 --max-injection 0

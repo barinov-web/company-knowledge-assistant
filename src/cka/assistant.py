@@ -23,7 +23,7 @@ from .guard import ESCALATION_CATEGORIES, detect_language, escalation_net, mask_
 from .index import Hit, Index
 
 PROMPTS = Path(__file__).parent / "prompts"
-PROMPT_VERSION = "answer-v1"
+PROMPT_VERSION = "answer-v2"
 
 AI_DISCLOSURE = {
     "pl": "Rozmawiasz z asystentem AI. Odpowiada tylko na podstawie dokumentów firmy i może się mylić. "
@@ -182,7 +182,7 @@ def ask(question: str, role: str, *, brain: Brain, index: Index, question_id: st
     unverified = 0
     for c in raw.get("citations") or []:
         chunk = by_id.get(c.get("source_id", ""))
-        ok = chunk is not None and quote_in_text(c.get("quote", ""), chunk.text)
+        ok = chunk is not None and quote_in_text(c.get("quote", ""), f"{chunk.section}\n{chunk.text}")
         unverified += not ok
         resp.citations.append(Citation(c.get("source_id", ""), chunk.chunk_id if chunk else "", c.get("quote", ""),
                                        ok, chunk.citation_label() if chunk else ""))

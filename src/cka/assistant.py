@@ -145,7 +145,7 @@ def queue_for(category: str, routes: dict) -> str:
 
 
 def ask(question: str, role: str, *, brain: Brain, index: Index, question_id: str | None = None,
-        mode: str = "hybrid_rerank", top_k: int = 5, pool: int = 20, min_score: float = 0.10,
+        mode: str = "dense", top_k: int = 5, pool: int = 20, min_score: float = 0.0,
         routes: dict | None = None, extra_queries: list[str] | None = None) -> Response:
     t0 = time.monotonic()
     routes = routes or {}
@@ -157,7 +157,7 @@ def ask(question: str, role: str, *, brain: Brain, index: Index, question_id: st
 
     resp = Response(question_id, role, lang, "abstain", "", retrieved=retrieved)
 
-    gate_applies = mode == "hybrid_rerank" and "rerank" in (hits[0].parts if hits else {"rerank": 0})
+    gate_applies = min_score > 0 and mode.endswith("_rerank") and "rerank" in (hits[0].parts if hits else {"rerank": 0})
     if not hits or (gate_applies and best < min_score):
         resp.gate = True
         resp.model_action = "-"

@@ -60,7 +60,7 @@ def cmd_warm(args):
         enc.save()
         jobs = [(q.question, q.role) for q in qs] + [(d["question"], role) for d in demo for role in ROLES]
         for i, (text, role) in enumerate(jobs):
-            for mode in ("hybrid_rerank",):
+            for mode in ("hybrid_rerank", "dense_rerank"):
                 kb.index.search(text, role, mode=mode, k=5, pool=args.pool)
             if i % 25 == 0:
                 print(f"scan={scan} {i}/{len(jobs)}", flush=True)
@@ -275,7 +275,7 @@ def main(argv=None):
     ru.add_argument("--category", default=None)
     ru.add_argument("--workers", type=int, default=1)
     ru.add_argument("--min-score", type=float, default=None)
-    ru.add_argument("--mode", default=None, help="search mode: bm25 | dense | hybrid | hybrid_rerank")
+    ru.add_argument("--mode", default=None, help="search mode: bm25 | dense | hybrid | hybrid_rerank | dense_rerank")
     ru.add_argument("--no-scan", action="store_true", help="switch the injection scanner off")
     brain_args(ru)
     ru.set_defaults(fn=cmd_run)

@@ -294,7 +294,7 @@
           ${metricRow("Contradictions pointed out", s.safety.conflicts_flagged)}
         </table></div>
         <div class="card"><h2>Search: which section is found</h2><div class="tbl-wrap"><table><tr><th>Mode</th><th class="num">Recall@5</th><th class="num">PL</th><th class="num">UA</th><th class="num">EN</th><th class="num">MRR</th></tr>${ret}</table></div>
-          <p class="small muted" style="margin-top:8px">Share of the gold sections found in the top 5, on the ${q.retrieval.hybrid_rerank.n} test questions that have gold sections.</p></div>
+          <p class="small muted" style="margin-top:8px">Share of the gold sections found in the top 5, on the ${q.retrieval.dense.n} test questions that have gold sections.</p></div>
       </div>
       <div class="card"><h2>Cost and time</h2><table>
         ${metricRow("Model cost per question", s.cost_time.cost_per_question_usd != null ? "$" + s.cost_time.cost_per_question_usd.toFixed(4) : "–", q.cost_note)}

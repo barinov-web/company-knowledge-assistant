@@ -1,4 +1,4 @@
-# ADR 0003: Hybrid search with a reranker; cached model outputs and replay
+# ADR 0003: Search modes measured, dense vectors chosen; cached model outputs and replay
 
 Status: accepted · 2026-12-01
 
@@ -13,11 +13,21 @@ the best match is too weak to answer.
 
 - **Chunks are sections** (`## § N.`) of a document version, with title, section, version and date kept for
   the citation.
-- **Search:** BM25 (diacritics folded, words cut to 6 characters) and BGE-M3 dense vectors, fused with
-  reciprocal rank fusion; the top 20 are reranked by `bge-reranker-v2-m3`; the top 5 go to the model.
-  All three modes and the baseline (BM25 only) are measured on the same questions.
-- **Gate:** if the best reranker score is below a threshold tuned on the calibration questions, the
-  assistant says "I don't know" and opens a ticket without calling the model.
+- **Search modes built and measured:** BM25 (diacritics folded, words cut to 6 characters), BGE-M3 dense
+  vectors, both fused with reciprocal rank fusion (hybrid), and either list reranked by
+  `bge-reranker-v2-m3` (top 20 candidates). The top 5 chunks go to the model.
+- **Default chosen on the calibration questions only** (48 questions, 34 with gold sections;
+  `tools/calibrate_retrieval.py`, `results/evals/calib-retrieval-configs.json`). Gold section in the top 5:
+  dense 100%; hybrid 77.9% (BM25 adds noise for Ukrainian questions: 62.5%); hybrid with keywords only for
+  Polish questions 97.1%; hybrid + reranker 92.6%; dense + reranker 95.6%. I expected hybrid + reranker to
+  win; on these documents it did not, so the default is **dense vectors**. The other modes stay in the code
+  and are measured again on the held-out test questions.
+- **No weak-match gate by default.** I planned to say "I don't know" without calling the model when the best
+  reranker score is low. On the calibration questions the scores of answerable questions (from 0.02) and of
+  questions that should get "I don't know" (up to 0.19) overlap, so any threshold either blocks real answers
+  or lets most unanswerable questions through. The model decides instead, and an answer without a quote
+  that the code finds in the source becomes "I don't know". The gate is still in the code
+  (`min_rerank_score` for the rerank modes) and covered by a test.
 - **Pluggable model** (as in sales-call-coach): Anthropic API, Claude Code CLI, or **replay** of saved
   outputs. The embedding and reranker scores are cached in `data/index/`.
 

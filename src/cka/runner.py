@@ -50,8 +50,8 @@ def run_questions(kb: KnowledgeBase, questions: list[Question], brain: Brain, ru
             return _load(path)
         try:
             resp = ask(q.question, q.role, brain=rec, index=kb.index, question_id=q.id,
-                       mode=r.get("mode", "hybrid_rerank"), top_k=r.get("top_k", 5), pool=r.get("pool", 20),
-                       min_score=r.get("min_rerank_score", 0.1), routes=routes)
+                       mode=r.get("mode", "dense"), top_k=r.get("top_k", 5), pool=r.get("pool", 20),
+                       min_score=r.get("min_rerank_score", 0.0), routes=routes)
         except BrainError as e:
             print(f"  {q.id}: model error: {e}")
             return None

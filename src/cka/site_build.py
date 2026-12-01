@@ -19,13 +19,14 @@ TODAY = dt.date(2026, 12, 1)  # the date the runs were made; keeps the build rep
 # runs shown on the site (names of folders in results/runs and files in results/evals)
 MAIN = "test-sonnet-5-5"
 COMPARE = [
-    ("Claude Sonnet 5.5, hybrid search (default)", "test-sonnet-5-5"),
-    ("Claude Haiku 5.5, hybrid search", "test-haiku-5-5"),
+    ("Claude Sonnet 5.5, vector search (default)", "test-sonnet-5-5"),
+    ("Claude Haiku 5.5, vector search", "test-haiku-5-5"),
     ("Claude Sonnet 5.5, keyword search only (baseline)", "test-sonnet-5-5-bm25"),
 ]
 DEMO = "demo-sonnet-5-5"
-MODE_NAMES = {"bm25": "Keyword (BM25), baseline", "dense": "Vectors (BGE-M3)", "hybrid": "Keyword + vectors (RRF)",
-              "hybrid_rerank": "Keyword + vectors + reranker (default)"}
+MODE_NAMES = {"bm25": "Keyword (BM25), baseline", "dense": "Vectors (BGE-M3), default",
+              "hybrid": "Keyword + vectors (RRF)", "hybrid_rerank": "Keyword + vectors + reranker",
+              "dense_rerank": "Vectors + reranker"}
 
 
 def _eval(name: str) -> dict:

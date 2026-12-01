@@ -4,11 +4,15 @@
 name = "claude-sonnet-5-5"     # default model for --brain api (ANTHROPIC_API_KEY) and --brain cli (Claude Code login)
 
 [retrieval]
-mode = "hybrid_rerank"         # bm25 | dense | hybrid | hybrid_rerank
-pool = 20                      # candidates passed to the reranker
+mode = "dense"                 # bm25 | dense | hybrid | hybrid_rerank | dense_rerank
+                               # chosen on the 48 calibration questions only (ADR 0003,
+                               # results/evals/calib-retrieval-configs.json): dense found the gold section
+                               # in the top 5 for all of them; the other modes missed 1-15%
+pool = 20                      # candidates passed to the reranker (rerank modes only)
 top_k = 5                      # chunks given to the model
-min_rerank_score = 0.10        # below this the assistant says "I don't know" without calling the model
-                               # (tuned on the calibration questions only, see results/evals/calib-*.json)
+min_rerank_score = 0.0         # weak-match gate for rerank modes: below this the assistant says "I don't
+                               # know" without calling the model. Off: on the calibration questions the
+                               # reranker scores of answerable and unanswerable questions overlap
 
 [privacy]
 mask_logs = true               # PESEL, phone, e-mail, IBAN and first names are masked in logs and tickets

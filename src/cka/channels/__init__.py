@@ -104,8 +104,8 @@ class ChannelService:
         if role is None:
             return ChannelReply(NOT_REGISTERED[lang], lang, "refuse")
         r = self.settings.get("retrieval", {})
-        resp = ask(text, role, brain=self.brain, index=self.kb.index, mode=r.get("mode", "hybrid_rerank"),
-                   top_k=r.get("top_k", 5), pool=r.get("pool", 20), min_score=r.get("min_rerank_score", 0.1),
+        resp = ask(text, role, brain=self.brain, index=self.kb.index, mode=r.get("mode", "dense"),
+                   top_k=r.get("top_k", 5), pool=r.get("pool", 20), min_score=r.get("min_rerank_score", 0.0),
                    routes=self.settings.get("escalation", {}))
         self._log(resp, text)
         out = ChannelReply(resp.answer, resp.language, resp.action,

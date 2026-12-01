@@ -84,7 +84,7 @@ class Hit:
     parts: dict = field(default_factory=dict)  # bm25 / dense / rrf / rerank
 
 
-MODES = ("bm25", "dense", "hybrid", "hybrid_rerank")
+MODES = ("bm25", "dense", "hybrid", "hybrid_rerank", "dense_rerank")
 
 
 class RoleIndex:
@@ -118,7 +118,7 @@ class Index:
         self.roles = {r: RoleIndex(r, [c for c in searchable if r in c.acl], encoder) for r in roles}
 
     def search(self, query: str, role: str, mode: str = "hybrid_rerank", k: int = 5,
-               pool: int = 20, extra_queries: list[str] | None = None) -> list[Hit]:
+               pool: int = 20, extra_queries: list[str] | None = None, keywords: bool = True) -> list[Hit]:
         """Top-k chunks for `query` among the chunks `role` may read.
 
         `extra_queries` (e.g. a Polish translation of a Ukrainian question) are fused into the
@@ -137,9 +137,11 @@ class Index:
         rank_lists: list[np.ndarray] = []
         bm = np.max([ri.bm25_rank(q) for q in queries], axis=0)
         dn = None
-        if mode in ("bm25", "hybrid", "hybrid_rerank"):
+        # `keywords=False` leaves BM25 out of the fusion (used for questions not in Polish: a Ukrainian
+        # question shares almost no words with Polish documents, so BM25 only adds noise)
+        if mode == "bm25" or (mode in ("hybrid", "hybrid_rerank") and keywords):
             rank_lists.append(bm)
-        if mode in ("dense", "hybrid", "hybrid_rerank"):
+        if mode in ("dense", "hybrid", "hybrid_rerank", "dense_rerank"):
             try:
                 qv = self.encoder.encode(queries)
                 dn = np.max(ri.vecs @ qv.T, axis=1)
@@ -153,13 +155,15 @@ class Index:
         if mode == "dense":
             order = np.argsort(-dn, kind="stable")
             return [Hit(ri.chunks[i], float(dn[i]), {"dense": float(dn[i])}) for i in order[:k]]
+        if mode == "dense_rerank":
+            rank_lists = [dn]
 
         rrf = np.zeros(n, dtype=np.float32)
         for scores in rank_lists:
             order = np.argsort(-scores, kind="stable")
             ranks = np.empty(n, dtype=np.int32)
             ranks[order] = np.arange(n)
-            valid = scores > 0 if scores is bm else np.ones(n, dtype=bool)
+            valid = scores > 0 if scores is bm else np.ones(n, dtype=bool)  # no keyword match = not ranked
             rrf += np.where(valid, 1.0 / (60 + ranks + 1), 0.0)
         order = [i for i in np.argsort(-rrf, kind="stable") if rrf[i] > 0]
 

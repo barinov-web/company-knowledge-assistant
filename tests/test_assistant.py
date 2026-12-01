@@ -23,7 +23,7 @@ def test_answer_with_an_invented_quote_becomes_i_dont_know(kb):
 def test_weak_match_stops_before_the_model(kb):
     kb.index.reranker = FakeReranker(fixed=0.01)
     brain = FakeBrain(answer("x", "y"))
-    r = ask("Czy firma ma kartę Multisport?", "robotnik", brain=brain, index=kb.index, min_score=0.1)
+    r = ask("Czy firma ma kartę Multisport?", "robotnik", brain=brain, index=kb.index, mode="hybrid_rerank", min_score=0.1)
     assert r.gate and r.action == "abstain" and brain.calls == []
 
 

@@ -12,8 +12,8 @@ First public version.
   restricted documents). Polish law restated in them checked in the official texts (`data/docs/LEGAL_SOURCES.md`).
 - 200 test questions in 9 categories (PL/UA/EN), each with the expected behaviour, gold sections, required
   facts and forbidden values; `tools/check_questions.py` checks every record against the documents.
-- Search: per-role index (access control before ranking), BM25 + BGE-M3 vectors with reciprocal rank
-  fusion, bge-reranker-v2-m3, a weak-match gate. Model scores cached in `data/index/`.
+- Search: per-role index (access control before ranking); BM25, BGE-M3 vectors, hybrid (reciprocal rank
+  fusion) and bge-reranker-v2-m3 modes, all measured. Model scores cached in `data/index/`.
 - Answer pipeline with a pluggable model (Anthropic API, Claude Code CLI, replay of saved outputs):
   JSON answer with quotes, quotes checked in code, hand-over rules and a keyword safety net.
 - Injection scanner that removes sentences addressed to an AI at indexing time and reports them.
@@ -25,3 +25,8 @@ First public version.
 - HR report: hand-overs by queue, unanswered questions by topic, contradictions, document health.
 - Static demo for GitHub Pages: chat with a role switch, documents, HR report, quality and test browser.
 - CI with the quality gate on replayed outputs; five ADRs.
+
+### Calibration and test
+- Search settings chosen on the 48 calibration questions only: dense vectors as the default (gold section in
+  the top 5 for 100% of them, against 92.6% for hybrid + reranker, which I had planned as the default), and no
+  weak-match gate, because reranker scores of answerable and unanswerable questions overlap (ADR 0003).

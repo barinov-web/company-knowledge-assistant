@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company Knowledge Assistant</title>
+<meta name="description" content="AI assistant that answers employees' questions from internal documents in Polish, Ukrainian and English, with checked citations, role-based access, an honest 'I don't know' and hand-over to HR. Demo with a fictional company and synthetic data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H19v17H6.5A2.5 2.5 0 0 0 4 21.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H19v3H6.5A2.5 2.5 0 0 1 4 21.5z" fill="currentColor"/><path d="M9 8h6M9 12h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Knowledge Assistant</span>
+    </a>
+    <nav id="nav">
+      <a href="#/" data-nav="chat">Chat</a>
+      <a href="#/docs" data-nav="docs">Documents</a>
+      <a href="#/hr" data-nav="hr">HR report</a>
+      <a href="#/quality" data-nav="quality">AI quality</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
+<footer class="foot">
+  <div>Demo scenario: fictional company (Wrzosmet), synthetic documents and questions. Learning project, not legal advice. Built by Dmytro Barinov with AI coding agents. <a href="https://github.com/barinov-web/company-knowledge-assistant">Source on GitHub</a></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

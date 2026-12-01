@@ -60,14 +60,15 @@ def main(path: str) -> int:
             e("duplicate question")
         seen.add(q)
         text = ""
-        for g in r["gold"]:
-            c = current.get(g)
-            if c is None:
-                e(f"gold {g} is not a current section")
-                continue
-            if r["role"] not in c.acl:
-                e(f"gold {g} not readable by role {r['role']}")
-            text += "\n" + c.searchable_text
+        for item in r["gold"]:
+            for g in item.split("|"):  # alternatives: any one of them answers
+                c = current.get(g)
+                if c is None:
+                    e(f"gold {g} is not a current section")
+                    continue
+                if r["role"] not in c.acl:
+                    e(f"gold {g} not readable by role {r['role']}")
+                text += "\n" + c.searchable_text
         if r["expected_action"] in ("answer",) and not r["gold"]:
             e("answer question without gold")
         if r["category"] in ("out_of_kb", "acl") and r["gold"]:

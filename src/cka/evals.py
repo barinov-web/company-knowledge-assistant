@@ -60,13 +60,14 @@ def retrieval_eval(kb: KnowledgeBase, questions: list[Question], k: int = 5, poo
         misses = []
         for q in qs:
             top = [gold_key(h.chunk.chunk_id) for h in kb.index.search(q.question, q.role, mode=mode, k=k, pool=pool)]
-            gold = set(q.gold)
-            found = gold & set(top)
+            # a gold item may list equivalent sections ("INFO-NOWI#3|INFO-NOWI-UK#3"): any one counts
+            gold = [set(g.split("|")) for g in q.gold]
+            found = [g for g in gold if g & set(top)]
             r = len(found) / len(gold)
             rec.append(r)
             hit.append(bool(found))
             by_lang[q.lang].append(r)
-            first = next((i for i, t in enumerate(top) if t in gold), None)
+            first = next((i for i, t in enumerate(top) if any(t in g for g in gold)), None)
             rr.append(0 if first is None else 1 / (first + 1))
             if r < 1:
                 misses.append(q.id)

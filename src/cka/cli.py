@@ -50,7 +50,8 @@ def cmd_warm(args):
     from .embed import Encoder, Reranker
     from .questions import load_questions
     enc, rr = Encoder(), Reranker()
-    qs = load_questions()
+    from . import QUESTIONS_DIR
+    qs = load_questions() if (QUESTIONS_DIR / "questions.jsonl").exists() else []
     demo = json.loads((RESULTS_DIR.parent / "config" / "demo_questions.json").read_text()) \
         if (RESULTS_DIR.parent / "config" / "demo_questions.json").exists() else []
     for scan in (True, False):

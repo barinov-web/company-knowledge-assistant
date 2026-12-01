@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "company-knowledge-assistant"
 version = "1.0.0"
 description = "AI assistant that answers employees' questions from internal company documents, in Polish, Ukrainian and English, with checked citations, role-based access, honest 'I don't know' and hand-over to HR."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Dmytro Barinov" }]
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26"]

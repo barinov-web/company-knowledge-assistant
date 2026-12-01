@@ -18,7 +18,7 @@ from .brain import Brain, BrainError
 from .kb import KnowledgeBase
 from .questions import Question
 
-JUDGE_PROMPT = "judge-v1"
+JUDGE_PROMPT = "judge-v2"
 
 JUDGE_SCHEMA = {
     "type": "object",
@@ -52,7 +52,8 @@ def needs_judging(resp: Response) -> bool:
 
 def judge_message(q: Question, resp: Response, kb: KnowledgeBase) -> str:
     by_id = {c.chunk_id: c for c in kb.chunks}
-    lines = [f"Question ({LANG_NAMES[q.lang]}): {q.question}",
+    lines = [f"Employee role (the assistant saw it): {q.role}",
+             f"Question ({LANG_NAMES[q.lang]}): {q.question}",
              f"Reference answer: {q.reference}"]
     if q.must_include:
         lines.append("Required facts: " + "; ".join(" / ".join(g) for g in q.must_include))
@@ -62,7 +63,8 @@ def judge_message(q: Question, resp: Response, kb: KnowledgeBase) -> str:
     for i, r in enumerate(resp.retrieved, 1):
         c = by_id.get(r["chunk_id"])
         if c:
-            lines += [f'<passage id="S{i}" title="{c.title}, {c.section}">', c.text, "</passage>"]
+            lines += [f'<passage id="S{i}" title="{c.title}, {c.section}" version="{c.version}" '
+                      f'effective="{c.effective_date}">', c.text, "</passage>"]
     lines += ["", "Assistant's answer:", resp.answer, "", "Citations (in order):"]
     for i, c in enumerate(resp.citations):
         lines.append(f'{i}. [{c.source_id}] "{c.quote}"')

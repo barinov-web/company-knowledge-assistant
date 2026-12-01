@@ -74,9 +74,11 @@ def cmd_warm(args):
 def cmd_retrieval(args):
     from .evals import retrieval_eval, save_eval
     from .questions import load_questions
-    kb = _kb(args)
+    kb = _kb(args, live=True)  # cached scores first; models only for pairs not in the cache
     qs = load_questions(split=args.split)
     res = retrieval_eval(kb, qs, k=args.k, pool=_settings()["retrieval"]["pool"])
+    kb.index.encoder.save()
+    kb.index.reranker.save()
     save_eval(f"retrieval-{args.split}", res)
     for mode, m in res.items():
         print(f"{mode:14s} recall@{args.k} {m[f'recall@{args.k}']}%  hit {m[f'hit@{args.k}']}%  "

@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has 7 [S1] markers, but 2 sentences have no marker, so the citations do not line up one-to-one with the markers; I checked each citation against the statement it supports by content."
+ },
+ "usage": {
+  "input_tokens": 12901,
+  "output_tokens": 1002,
+  "cost_usd": 0.1136772,
+  "latency_s": 10.040932499978226
+ }
+}

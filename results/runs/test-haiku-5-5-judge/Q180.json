@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Both required facts are given (24 hours and e-Kadry); the answer leaves out that the report can be anonymous, but that fact was not required."
+ },
+ "usage": {
+  "input_tokens": 12431,
+  "output_tokens": 293,
+  "cost_usd": 0.0957372,
+  "latency_s": 3.813940874999389
+ }
+}

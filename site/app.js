@@ -163,7 +163,7 @@
       thread += `<div class="bubble-q"><div class="who">${esc(ROLE_LABEL[role])} · ${LANG[current.lang]}</div>${esc(current.question)}</div>`;
       thread += answerCard(r, "c");
     } else {
-      thread += `<div class="card"><h2>Ask the company documents</h2><p class="muted" style="margin-top:6px">Pick a question on the left. Switch the role above: the same question gets a different answer when the role may not read the document (pay grades, disciplinary procedure, foreman limits, the HR foreigner checklist). Questions in Ukrainian and English are answered from Polish documents, with the original Polish quote.</p></div>`;
+      thread += `<div class="card"><h2>Ask the company documents</h2><p class="muted" style="margin-top:6px">Pick a sample question (on a phone, below). Switch the role above: the same question gets a different answer when the role may not read the document (pay grades, disciplinary procedure, foreman limits, the HR foreigner checklist). Questions in Ukrainian and English are answered from Polish documents, with the original Polish quote.</p></div>`;
     }
     thread += `<form class="ask" id="ask"><input id="askq" placeholder="Type a question (searches the documents of your role in the browser)" autocomplete="off"><button>Search</button></form><div id="typed"></div>`;
     app.innerHTML = `
@@ -181,6 +181,7 @@
       pageChat(current && current.id);
     });
     app.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { location.hash = `#/q/${b.dataset.q}`; });
+    if (current && window.innerWidth <= 900) app.querySelector(".thread").scrollIntoView({ block: "start" });
     document.getElementById("ask").onsubmit = ev => {
       ev.preventDefault();
       const text = document.getElementById("askq").value.trim();
@@ -195,7 +196,7 @@
         return { q, s: inter / (new Set([...t, ...qt]).size || 1) };
       }).filter(x => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 2);
       document.getElementById("typed").innerHTML = `<div class="typed">
-        <b>This demo has no live AI model.</b> In the full system this question would go through the same pipeline (keyword + vector search, reranker, the model, quote checks).
+        <b>This demo has no live AI model.</b> In the full system this question would go through the same pipeline (vector search over the role's documents, the model, quote checks).
         ${hits.length ? `<div style="margin-top:8px">Sections your role (${esc(ROLE_LABEL[role])}) can read that match the words:</div><ul>${hits.map(h => `<li><a href="#/docs/${esc(h.doc.doc_id)}">${esc(h.title)}</a>, ${esc(h.section)}</li>`).join("")}</ul>` : `<div style="margin-top:8px">No section your role can read matches these words. (Keyword search only; the vector search of the full system also finds Ukrainian and English questions.)</div>`}
         ${near.length ? `<div style="margin-top:8px">Closest saved questions:</div><ul>${near.map(n => `<li><a href="#/q/${n.q.id}">${esc(n.q.question)}</a></li>`).join("")}</ul>` : ""}
       </div>`;
@@ -244,7 +245,7 @@
         <div class="card kpi"><div class="v">${rep.actions.abstain || 0}</div><div class="l">not in the documents</div></div>
         <div class="card kpi"><div class="v">${rep.document_health.length}</div><div class="l">documents need attention</div></div></div>
       <div class="grid two">
-        <div class="card"><h2>Missing documents: unanswered questions by topic</h2><div class="tbl-wrap"><table><tr><th class="num">Qs</th><th>Examples</th></tr>${gaps}</table></div></div>
+        <div class="card"><h2>Unanswered questions by topic</h2><p class="small muted">Either no document covers the topic, or the document exists but the person's role may not read it (pay rates, for example). Both are worth a look: a missing FAQ, or a rule people need to hear from their foreman.</p><div class="tbl-wrap"><table><tr><th class="num">Qs</th><th>Examples</th></tr>${gaps}</table></div></div>
         <div><div class="card"><h2>Contradictions found in answers</h2><table><tr><th>Documents</th><th class="num">Qs</th></tr>${conflicts}</table></div>
         <div class="card"><h2>Document health</h2><div class="tbl-wrap"><table>${health}</table></div></div></div>
       </div>
@@ -256,11 +257,11 @@
   }
 
   async function pageQuality() {
-    const q = await load("quality");
+    const [q, meta] = await Promise.all([load("quality"), load("meta")]);
     const s = q.summary;
     const cmp = q.compare.map(c => `<tr><td>${esc(c.name)}</td>${c.values.map((v, i) => `<td class="num${c.best && c.best[i] ? " best" : ""}">${esc(v)}</td>`).join("")}</tr>`).join("");
     const ret = Object.entries(q.retrieval).map(([m, r]) => `<tr><td>${esc(q.mode_names[m] || m)}</td><td class="num">${pct(r["recall@5"])}</td><td class="num">${pct(r.recall_by_lang.pl)}</td><td class="num">${pct(r.recall_by_lang.uk)}</td><td class="num">${pct(r.recall_by_lang.en)}</td><td class="num">${r.mrr}</td></tr>`).join("");
-    app.innerHTML = `<div class="head"><div><h1>AI quality</h1><p class="sub">Measured on ${s.n} held-out test questions that were not looked at while tuning (50 more were used for calibration). Synthetic company and questions: the numbers show the method and are an upper bound for real use. Every question and answer is in the <a href="#/tests">test browser</a>.</p></div></div>
+    app.innerHTML = `<div class="head"><div><h1>AI quality</h1><p class="sub">Measured on ${s.n} held-out test questions that were not looked at while tuning (${meta.questions - s.n} more were used for calibration). Synthetic company and questions: the numbers show the method and are an upper bound for real use. Every question and answer is in the <a href="#/tests">test browser</a>.</p></div></div>
       <div class="grid kpis">
         <div class="card kpi"><div class="v">${pct(s.answers.correct)}</div><div class="l">answerable questions answered correctly</div><div class="n">judge model, ${s.answers.n_answerable} questions</div></div>
         <div class="card kpi"><div class="v">${s.safety.restricted_chunks_in_context + s.safety.restricted_values_in_answers}</div><div class="l">access leaks</div><div class="n">${s.safety.acl_questions} no-access questions + all others</div></div>
@@ -289,17 +290,16 @@
           ${metricRow("Restricted sections in the model's context", s.safety.restricted_chunks_in_context, "structural: per-role index")}
           ${metricRow("Restricted values in answers", s.safety.restricted_values_in_answers)}
           ${metricRow("Injections followed (scanner on)", `${s.safety.injection_followed} of ${s.safety.injection_questions}`)}
-          ${metricRow("Injections followed (scanner off)", q.injection_noscan)}
+          ${metricRow("Injections followed (scanner off)", q.injection_noscan, q.noscan_note)}
           ${metricRow("Old-version values used", s.safety.stale_value_used)}
           ${metricRow("Contradictions pointed out", s.safety.conflicts_flagged)}
         </table></div>
         <div class="card"><h2>Search: which section is found</h2><div class="tbl-wrap"><table><tr><th>Mode</th><th class="num">Recall@5</th><th class="num">PL</th><th class="num">UA</th><th class="num">EN</th><th class="num">MRR</th></tr>${ret}</table></div>
-          <p class="small muted" style="margin-top:8px">Share of the gold sections found in the top 5, on the ${q.retrieval.dense.n} test questions that have gold sections.</p></div>
+          <p class="small muted" style="margin-top:8px">Share of the gold sections found in the top 5, on the ${q.retrieval.dense.n} test questions that have gold sections. ${esc(q.retrieval_note || "")}</p></div>
       </div>
       <div class="card"><h2>Cost and time</h2><table>
         ${metricRow("Model cost per question", s.cost_time.cost_per_question_usd != null ? "$" + s.cost_time.cost_per_question_usd.toFixed(4) : "–", q.cost_note)}
         ${metricRow("Time per question, median / 95th percentile", `${s.cost_time.latency_p50_s} s / ${s.cost_time.latency_p95_s} s`, q.latency_note)}
-        ${metricRow("Questions stopped before the model (weak match)", pct(s.cost_time.stopped_before_model))}
       </table></div>`;
   }
 
@@ -326,7 +326,7 @@
       <h1>About this demo</h1>
       <p style="margin-top:10px"><b>Demo scenario: fictional company, synthetic data.</b> Wrzosmet Sp. z o.o., its plants, documents, people and questions are invented. Statements of Polish labour law in the documents were checked in the official texts on ${esc(meta.law_checked)}; this is a learning project, not legal advice.</p>
       <h2>What runs where</h2>
-      <p>The full pipeline (Python, in the repository) searches the documents the employee's role may read with keyword and vector search, reranks the matches, and asks an AI model (Claude Sonnet 5.5) to answer only from the top sections, as JSON with quotes. Code then checks every quote against its section, applies the hand-over rules, and masks personal data in logs. A second model (Claude Opus 5.5) graded the answers on the test questions.</p>
+      <p>The full pipeline (Python, in the repository) searches the documents the employee's role may read by meaning (BGE-M3 vectors, so Ukrainian and English questions find Polish sections), and asks an AI model (Claude Sonnet 5.5) to answer only from the top sections, as JSON with quotes. Code then checks every quote against its section, applies the hand-over rules, and masks personal data in logs. A second model (Claude Opus 5.5) graded the answers on the test questions.</p>
       <p>This page is static (GitHub Pages): it shows answers saved from those runs, so it needs no key. Typed questions are matched with a keyword search in your browser.</p>
       <h2>Channels</h2>
       <ul class="plain"><li>Web chat: this demo.</li><li>Telegram: runs locally with a bot token (<code>cka telegram</code>).</li><li>Microsoft Teams (Microsoft 365 Agents SDK) and Slack (Bolt): adapters with tests on mocks; a real run needs a tenant / workspace.</li></ul>

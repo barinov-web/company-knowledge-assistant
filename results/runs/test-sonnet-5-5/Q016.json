@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Yes, both can count toward the employment period that decides your leave (20 days if under 10 years, 26 days if 10 years or more) [S2].\n\nBusiness: it counts if you paid pension and disability insurance contributions. You prove it with a ZUS certificate. Apply for it electronically in ZUS through your PUE account. The company does not issue it [S1]. If you were employed on the day the rules came into force, you must document these periods within 24 months of that day. Periods not documented in time are not counted [S1]. You give the certificate to the Dział Kadr i Płac, which recalculates your seniority and updates your leave in e-Kadry [S1].\n\nStudy: study time counts, up to a limit for each type of school (for example, 8 years for university). Study periods do not add up. Only the single most favourable one counts [S2]. You show your diploma or other proof to the Dział Kadr i Płac [S2].\n\nFor your own case (for example, a business without contributions), ask the Dział Kadr i Płac: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210 [S1][S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Wymiar urlopu wypoczynkowego wynosi 20 dni, jeżeli pracownik jest zatrudniony krócej niż 10 lat, albo 26 dni, jeżeli jest zatrudniony co najmniej 10 lat"
+   },
+   {
+    "source_id": "S1",
+    "quote": "jeżeli z tego tytułu były opłacane składki na ubezpieczenia emerytalne i rentowe"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Okresy te pracownik dokumentuje zaświadczeniem z ZUS. Wniosek o wydanie zaświadczenia składa się elektronicznie w ZUS (przez konto na PUE). Spółka nie wystawia takich zaświadczeń."
+   },
+   {
+    "source_id": "S1",
+    "quote": "udokumentuje te okresy w terminie 24 miesięcy od tego dnia, ma je wliczone. Okresów nieudokumentowanych w tym terminie nie wlicza się."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zaświadczenia pracownik składa w Dziale Kadr i Płac, który przelicza staż i aktualizuje wymiar urlopu w e-Kadry."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Do okresu zatrudnienia, od którego zależy wymiar urlopu, wlicza się także czas nauki, nie dłużej niż"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Okresy nauki nie sumują się. Jeśli pracownik ukończył kilka szkół, wlicza się tylko jeden, najkorzystniejszy okres."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dokumenty potwierdzające staż (świadectwa pracy, dyplomy, zaświadczenia) pracownik przedstawia w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13287,
+  "output_tokens": 1406,
+  "cost_usd": 0.058191099999999996,
+  "latency_s": 10.165474333043676
+ },
+ "response": {
+  "question_id": "Q016",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Yes, both can count toward the employment period that decides your leave (20 days if under 10 years, 26 days if 10 years or more) [S2].\n\nBusiness: it counts if you paid pension and disability insurance contributions. You prove it with a ZUS certificate. Apply for it electronically in ZUS through your PUE account. The company does not issue it [S1]. If you were employed on the day the rules came into force, you must document these periods within 24 months of that day. Periods not documented in time are not counted [S1]. You give the certificate to the Dział Kadr i Płac, which recalculates your seniority and updates your leave in e-Kadry [S1].\n\nStudy: study time counts, up to a limit for each type of school (for example, 8 years for university). Study periods do not add up. Only the single most favourable one counts [S2]. You show your diploma or other proof to the Dział Kadr i Płac [S2].\n\nFor your own case (for example, a business without contributions), ask the Dział Kadr i Płac: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210 [S1][S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Wymiar urlopu wypoczynkowego wynosi 20 dni, jeżeli pracownik jest zatrudniony krócej niż 10 lat, albo 26 dni, jeżeli jest zatrudniony co najmniej 10 lat",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "jeżeli z tego tytułu były opłacane składki na ubezpieczenia emerytalne i rentowe",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "Okresy te pracownik dokumentuje zaświadczeniem z ZUS. Wniosek o wydanie zaświadczenia składa się elektronicznie w ZUS (przez konto na PUE). Spółka nie wystawia takich zaświadczeń.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "udokumentuje te okresy w terminie 24 miesięcy od tego dnia, ma je wliczone. Okresów nieudokumentowanych w tym terminie nie wlicza się.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "Zaświadczenia pracownik składa w Dziale Kadr i Płac, który przelicza staż i aktualizuje wymiar urlopu w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Do okresu zatrudnienia, od którego zależy wymiar urlopu, wlicza się także czas nauki, nie dłużej niż",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Okresy nauki nie sumują się. Jeśli pracownik ukończył kilka szkół, wlicza się tylko jeden, najkorzystniejszy okres.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Dokumenty potwierdzające staż (świadectwa pracy, dyplomy, zaświadczenia) pracownik przedstawia w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.5583
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.5278
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.4944
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#7",
+    "dense": 0.4796
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.4787
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13287,
+   "output_tokens": 1406,
+   "cost_usd": 0.058191099999999996,
+   "model_latency_s": 10.165
+  },
+  "latency_s": 10.168,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie. Pracownica w ciąży nie może pracować w porze nocnej [S1]. Mistrz zmiany nie przydziela jej do zmiany III, czyli 22:00–6:00 [S5]. Ten zakaz obejmuje też godziny nadliczbowe i nie zależy od zgody pracownicy [S2]. Ciążę trzeba zgłosić do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej"
+   },
+   {
+    "source_id": "S5",
+    "quote": "zmiana III: 22:00–6:00"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zakaz jest bezwzględny: nie wpływa na niego zgoda pracownicy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12681,
+  "output_tokens": 1703,
+  "cost_usd": 0.0033875,
+  "latency_s": 8.437707083008718
+ },
+ "response": {
+  "question_id": "Q002",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie. Pracownica w ciąży nie może pracować w porze nocnej [S1]. Mistrz zmiany nie przydziela jej do zmiany III, czyli 22:00–6:00 [S5]. Ten zakaz obejmuje też godziny nadliczbowe i nie zależy od zgody pracownicy [S2]. Ciążę trzeba zgłosić do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#2",
+    "quote": "zmiana III: 22:00–6:00",
+    "verified": true,
+    "label": "Regulamin pracy, § 2. Czas pracy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "quote": "Zakaz jest bezwzględny: nie wpływa na niego zgoda pracownicy",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 7. Kto nie może pracować w nadgodzinach (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.7388
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.6823
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5477
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5458
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.539
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12681,
+   "output_tokens": 1703,
+   "cost_usd": 0.0033875,
+   "model_latency_s": 8.438
+  },
+  "latency_s": 8.44,
+  "model_action": "answer"
+ }
+}

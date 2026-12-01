@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Czy z cukrzycą możesz pracować na nocnej zmianie, to kwestia Twojego zdrowia, więc zajmie się tym HR. Ogólne zasady są takie: nie możesz pracować bez ważnego orzeczenia lekarskiego [S3]. Pracodawca nie może dopuścić do pracy osoby bez orzeczenia stwierdzającego brak przeciwwskazań do pracy na danym stanowisku [S4]. Jeśli orzeczenie stwierdza przeciwwskazania, nie pracujesz na tym stanowisku, a Dział Kadr i Płac ustala z Tobą, czy możesz pracować na innym [S4]. Ograniczenia z orzeczeń lekarskich obowiązują też w nadgodzinach [S1]. Dokumenty nie mówią, czy cukrzyca wyklucza pracę w nocy.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Pracownik nie rozpoczyna pracy, jeżeli nie ma ważnego orzeczenia lekarskiego i nie odbył instruktażu ogólnego oraz stanowiskowego."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pracodawca nie może dopuścić do pracy pracownika bez aktualnego orzeczenia lekarskiego stwierdzającego brak przeciwwskazań do pracy na określonym stanowisku"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Gdy orzeczenie stwierdza przeciwwskazania do pracy na dotychczasowym stanowisku, pracownik nie pracuje na nim, a Dział Kadr i Płac ustala z nim, czy może pracować na innym stanowisku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Odrębne ograniczenia mogą wynikać z orzeczeń lekarskich"
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "Pytanie dotyczy tego, czy stan zdrowia pracownika (cukrzyca) pozwala na pracę w nocy; to ocena lekarska i sprawa dla HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether diabetes restricts night-shift work; this depends on the individual medical certificate."
+ },
+ "usage": {
+  "input_tokens": 13061,
+  "output_tokens": 909,
+  "cost_usd": 0.052317100000000005,
+  "latency_s": 6.37241566600278
+ },
+ "response": {
+  "question_id": "Q135",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Czy z cukrzycą możesz pracować na nocnej zmianie, to kwestia Twojego zdrowia, więc zajmie się tym HR. Ogólne zasady są takie: nie możesz pracować bez ważnego orzeczenia lekarskiego [S3]. Pracodawca nie może dopuścić do pracy osoby bez orzeczenia stwierdzającego brak przeciwwskazań do pracy na danym stanowisku [S4]. Jeśli orzeczenie stwierdza przeciwwskazania, nie pracujesz na tym stanowisku, a Dział Kadr i Płac ustala z Tobą, czy możesz pracować na innym [S4]. Ograniczenia z orzeczeń lekarskich obowiązują też w nadgodzinach [S1]. Dokumenty nie mówią, czy cukrzyca wyklucza pracę w nocy.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "BHP-OG@3.1#1",
+    "quote": "Pracownik nie rozpoczyna pracy, jeżeli nie ma ważnego orzeczenia lekarskiego i nie odbył instruktażu ogólnego oraz stanowiskowego.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 1. Zakres i obowiązki pracownika (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROG-SZK@2.0#6",
+    "quote": "Pracodawca nie może dopuścić do pracy pracownika bez aktualnego orzeczenia lekarskiego stwierdzającego brak przeciwwskazań do pracy na określonym stanowisku",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 6. Badania w czasie pracy i brak orzeczenia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROG-SZK@2.0#6",
+    "quote": "Gdy orzeczenie stwierdza przeciwwskazania do pracy na dotychczasowym stanowisku, pracownik nie pracuje na nim, a Dział Kadr i Płac ustala z nim, czy może pracować na innym stanowisku.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 6. Badania w czasie pracy i brak orzeczenia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "quote": "Odrębne ograniczenia mogą wynikać z orzeczeń lekarskich",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 7. Kto nie może pracować w nadgodzinach (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "Pytanie dotyczy tego, czy stan zdrowia pracownika (cukrzyca) pozwala na pracę w nocy; to ocena lekarska i sprawa dla HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether diabetes restricts night-shift work; this depends on the individual medical certificate.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "bm25": 0.5684
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "bm25": 0.5566
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "bm25": 0.5442
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "bm25": 0.5429
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "bm25": 0.5423
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13061,
+   "output_tokens": 909,
+   "cost_usd": 0.052317100000000005,
+   "model_latency_s": 6.372
+  },
+  "latency_s": 6.373,
+  "model_action": "escalate"
+ }
+}

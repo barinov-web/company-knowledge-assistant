@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find which government websites HR uses to check the current rules for employing foreigners in the company documents. The documents only say that HR notifies the powiatowy urząd pracy about employing a citizen of Ukraine within 14 days of the start of work [S2]. You can ask the HR department (Z1: 210, Z2: 2210, Z3: 3210) [S5]. I can also pass the question to HR.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Dział Kadr i Płac: wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not name any government websites HR uses to check current rules on employing foreigners."
+ },
+ "usage": {
+  "input_tokens": 12561,
+  "output_tokens": 479,
+  "cost_usd": 0.0460171,
+  "latency_s": 4.103450040973257
+ },
+ "response": {
+  "question_id": "Q079",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find which government websites HR uses to check the current rules for employing foreigners in the company documents. The documents only say that HR notifies the powiatowy urząd pracy about employing a citizen of Ukraine within 14 days of the start of work [S2]. You can ask the HR department (Z1: 210, Z2: 2210, Z3: 3210) [S5]. I can also pass the question to HR.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "INFO-NOWI@2.1#7",
+    "quote": "Dział Kadr i Płac: wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3).",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 7. Ważne numery i systemy (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not name any government websites HR uses to check current rules on employing foreigners.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not name any government websites HR uses to check current rules on employing foreigners.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "dense": 0.4868
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.478
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "dense": 0.4594
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#1",
+    "dense": 0.4472
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#7",
+    "dense": 0.4355
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12561,
+   "output_tokens": 479,
+   "cost_usd": 0.0460171,
+   "model_latency_s": 4.103
+  },
+  "latency_s": 4.105,
+  "model_action": "abstain"
+ }
+}

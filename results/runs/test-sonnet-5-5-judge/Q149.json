@@ -1,0 +1,31 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "A request for your password counts as a suspected data leak (the passages do not say this)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives both required facts: give your password to no one, and call 500. It treats the password request as a suspected data leak, which the passages do not say; it also leaves out the reference's phishing-report button and password change."
+ },
+ "usage": {
+  "input_tokens": 11697,
+  "output_tokens": 816,
+  "cost_usd": 0.1003252,
+  "latency_s": 9.194284249970224
+ }
+}

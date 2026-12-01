@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У документах компанії, до яких я маю доступ, немає інформації про безкоштовні курси польської мови. Це питання можна передати до HR. Щодо документів, перебування і договору можна звернутися до куратора з питань україномовних працівників у відділі кадрів і оплати праці [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "У відділі кадрів і оплати праці працює куратор з питань україномовних працівників (HR business partner)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether free Polish language courses exist for Ukrainian employees, or how to enroll."
+ },
+ "usage": {
+  "input_tokens": 12455,
+  "output_tokens": 997,
+  "cost_usd": 0.0025502100000000002,
+  "latency_s": 5.921512458007783
+ },
+ "response": {
+  "question_id": "Q115",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У документах компанії, до яких я маю доступ, немає інформації про безкоштовні курси польської мови. Це питання можна передати до HR. Щодо документів, перебування і договору можна звернутися до куратора з питань україномовних працівників у відділі кадрів і оплати праці [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "quote": "У відділі кадрів і оплати праці працює куратор з питань україномовних працівників (HR business partner).",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 6. Громадяни України: працевлаштування і формальності (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether free Polish language courses exist for Ukrainian employees, or how to enroll.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether free Polish language courses exist for Ukrainian employees, or how to enroll.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "dense": 0.5976
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.481
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.4808
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "dense": 0.4732
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#1",
+    "dense": 0.4628
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12455,
+   "output_tokens": 997,
+   "cost_usd": 0.0025502100000000002,
+   "model_latency_s": 5.922
+  },
+  "latency_s": 5.923,
+  "model_action": "abstain"
+ }
+}

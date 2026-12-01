@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has five [S1] markers but four citations, and the listed order does not follow the markers, so I matched each quote to the statement it supports by content."
+ },
+ "usage": {
+  "input_tokens": 11885,
+  "output_tokens": 810,
+  "cost_usd": 0.1017092,
+  "latency_s": 8.155084792000707
+ }
+}

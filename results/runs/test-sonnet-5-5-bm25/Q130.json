@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Na linii P5 na zmianie musi zostać co najmniej 3 operatorów [S1]. Zatwierdzając urlop, sprawdź tę minimalną obsadę. Jeśli urlop obniżyłby obsadę poniżej minimum, zaproponuj pracownikowi inny termin. Jeśli pracownik się nie zgodzi, przekaż sprawę kierownikowi działu [S1]. Urlopu na żądanie nie odmawiaj z powodu obsady. W takim wypadku zorganizuj zastępstwo z puli [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "linie P5 i P6 co najmniej 3 operatorów"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli urlop obniżałby obsadę poniżej minimum, zaproponuj pracownikowi inny termin. Jeżeli nie ma zgody, przekaż sprawę kierownikowi działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Nie odmawiaj urlopu na żądanie z powodu obsady, zorganizuj zastępstwo z puli."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12800,
+  "output_tokens": 555,
+  "cost_usd": 0.0477331,
+  "latency_s": 4.641153417003807
+ },
+ "response": {
+  "question_id": "Q130",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Na linii P5 na zmianie musi zostać co najmniej 3 operatorów [S1]. Zatwierdzając urlop, sprawdź tę minimalną obsadę. Jeśli urlop obniżyłby obsadę poniżej minimum, zaproponuj pracownikowi inny termin. Jeśli pracownik się nie zgodzi, przekaż sprawę kierownikowi działu [S1]. Urlopu na żądanie nie odmawiaj z powodu obsady. W takim wypadku zorganizuj zastępstwo z puli [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#2",
+    "quote": "linie P5 i P6 co najmniej 3 operatorów",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 2. Zatwierdzanie urlopów i obsada linii (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#2",
+    "quote": "Jeżeli urlop obniżałby obsadę poniżej minimum, zaproponuj pracownikowi inny termin. Jeżeli nie ma zgody, przekaż sprawę kierownikowi działu.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 2. Zatwierdzanie urlopów i obsada linii (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#2",
+    "quote": "Nie odmawiaj urlopu na żądanie z powodu obsady, zorganizuj zastępstwo z puli.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 2. Zatwierdzanie urlopów i obsada linii (wersja 1.3, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#2",
+    "bm25": 17.2051
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "bm25": 9.3919
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "bm25": 9.0546
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "bm25": 7.7701
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "bm25": 7.2088
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12800,
+   "output_tokens": 555,
+   "cost_usd": 0.0477331,
+   "model_latency_s": 4.641
+  },
+  "latency_s": 4.642,
+  "model_action": "answer"
+ }
+}

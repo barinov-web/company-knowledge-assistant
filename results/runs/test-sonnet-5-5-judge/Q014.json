@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Correct and fully supported by S1, but quotes 0 and 1 leave out some cited details (80% basis; choosing days or hours), which are still in S1."
+ },
+ "usage": {
+  "input_tokens": 12694,
+  "output_tokens": 924,
+  "cost_usd": 0.11046120000000001,
+  "latency_s": 10.117895457951818
+ }
+}

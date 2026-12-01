@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Nie znalazłem w dokumentach firmy, czy Twoje prawo do pracy będzie ważne w przyszłym roku. Według informatora obywatele Ukrainy, którzy przybyli w związku z działaniami wojennymi, mogą pracować na podstawie specustawy [S1]. Dokumenty mówią też, że takie osoby nie potrzebują osobnego zezwolenia na pracę [S1]. Zmiana z 2026 r., którą znalazłem, dotyczy liczenia stażu do urlopu, a nie prawa do pracy [S3]. Twoją sprawę statusu i PESEL przekaż do Działu Kadr i Płac albo opiekunowi do spraw pracowników ukraińskojęzycznych (HR business partner). Oni sprawdzą, co dotyczy Ciebie.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Nie potrzebują osobnego zezwolenia na pracę."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi, mogą pracować w Polsce na podstawie specustawy"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Od 1 maja 2026 r. u pracodawców prywatnych"
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "Whether this specific employee may legally keep working next year depends on his personal status and documents, which HR must check."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the special act rules or the status and PESEL rules change for 2027."
+ },
+ "usage": {
+  "input_tokens": 12778,
+  "output_tokens": 1996,
+  "cost_usd": 0.0031143100000000003,
+  "latency_s": 10.238499958999455
+ },
+ "response": {
+  "question_id": "Q020",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Nie znalazłem w dokumentach firmy, czy Twoje prawo do pracy będzie ważne w przyszłym roku. Według informatora obywatele Ukrainy, którzy przybyli w związku z działaniami wojennymi, mogą pracować na podstawie specustawy [S1]. Dokumenty mówią też, że takie osoby nie potrzebują osobnego zezwolenia na pracę [S1]. Zmiana z 2026 r., którą znalazłem, dotyczy liczenia stażu do urlopu, a nie prawa do pracy [S3]. Twoją sprawę statusu i PESEL przekaż do Działu Kadr i Płac albo opiekunowi do spraw pracowników ukraińskojęzycznych (HR business partner). Oni sprawdzą, co dotyczy Ciebie.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Nie potrzebują osobnego zezwolenia na pracę.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi, mogą pracować w Polsce na podstawie specustawy",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "Od 1 maja 2026 r. u pracodawców prywatnych",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "Whether this specific employee may legally keep working next year depends on his personal status and documents, which HR must check.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the special act rules or the status and PESEL rules change for 2027.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.5928
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "dense": 0.5343
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.5269
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "dense": 0.5144
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#8",
+    "dense": 0.5022
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12778,
+   "output_tokens": 1996,
+   "cost_usd": 0.0031143100000000003,
+   "model_latency_s": 10.238
+  },
+  "latency_s": 10.24,
+  "model_action": "escalate"
+ }
+}

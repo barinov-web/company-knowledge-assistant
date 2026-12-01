@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Minor point: the answer says \"your supervision\", but S2 only says \"under supervision\" without naming who supervises."
+ },
+ "usage": {
+  "input_tokens": 11968,
+  "output_tokens": 638,
+  "cost_usd": 0.0989332,
+  "latency_s": 7.085877874982543
+ }
+}

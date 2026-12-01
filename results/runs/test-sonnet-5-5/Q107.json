@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "За зміну оператор преси у Вроцлаві (лінії P1–P6) має дві оплачувані перерви. Перша — 15 хвилин [S2]. Вона належить працівнику з добовим робочим часом щонайменше 6 годин, зараховується до робочого часу й використовується одним шматком [S2]. Друга — додаткова перерва 10 хвилин, один раз за зміну, теж оплачувана [S2]. Її не можна поєднувати з 15-хвилинною перервою або переносити на наступну зміну [S2]. Час обох перерв призначає майстер зміни [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Pracownikowi, którego dobowy wymiar czasu pracy wynosi co najmniej 6 godzin, przysługuje przerwa w pracy trwająca 15 minut."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Przerwa jest wliczana do czasu pracy, jest płatna"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Przerwę wykorzystuje się w jednym kawałku."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Operatorom linii prasowych P1–P6 w Zakładzie 1 przysługuje dodatkowa, płatna przerwa 10 minut, jeden raz na zmianę."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dodatkowej przerwy 10 minut nie można łączyć z przerwą 15 minut ani odkładać na następną zmianę."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Termin przerwy ustala mistrz zmiany tak, aby linia lub stanowisko mogło być bezpiecznie zatrzymane lub zastąpione."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Jej godzinę ustala mistrz zmiany, z uwzględnieniem pracy linii."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12602,
+  "output_tokens": 797,
+  "cost_usd": 0.0493611,
+  "latency_s": 6.655718750029337
+ },
+ "response": {
+  "question_id": "Q107",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "За зміну оператор преси у Вроцлаві (лінії P1–P6) має дві оплачувані перерви. Перша — 15 хвилин [S2]. Вона належить працівнику з добовим робочим часом щонайменше 6 годин, зараховується до робочого часу й використовується одним шматком [S2]. Друга — додаткова перерва 10 хвилин, один раз за зміну, теж оплачувана [S2]. Її не можна поєднувати з 15-хвилинною перервою або переносити на наступну зміну [S2]. Час обох перерв призначає майстер зміни [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Pracownikowi, którego dobowy wymiar czasu pracy wynosi co najmniej 6 godzin, przysługuje przerwa w pracy trwająca 15 minut.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Przerwa jest wliczana do czasu pracy, jest płatna",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Przerwę wykorzystuje się w jednym kawałku.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Operatorom linii prasowych P1–P6 w Zakładzie 1 przysługuje dodatkowa, płatna przerwa 10 minut, jeden raz na zmianę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Dodatkowej przerwy 10 minut nie można łączyć z przerwą 15 minut ani odkładać na następną zmianę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Termin przerwy ustala mistrz zmiany tak, aby linia lub stanowisko mogło być bezpiecznie zatrzymane lub zastąpione.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#3",
+    "quote": "Jej godzinę ustala mistrz zmiany, z uwzględnieniem pracy linii.",
+    "verified": true,
+    "label": "Regulamin pracy, § 3. Przerwy (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.6574
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.6341
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.6074
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5768
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "dense": 0.5766
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12602,
+   "output_tokens": 797,
+   "cost_usd": 0.0493611,
+   "model_latency_s": 6.656
+  },
+  "latency_s": 6.658,
+  "model_action": "answer"
+ }
+}

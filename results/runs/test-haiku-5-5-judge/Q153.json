@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Correct and grounded; the newer S2 (v4.2) does not mention the SAP confirmation that S1 requires, and the answer does not point out this small difference."
+ },
+ "usage": {
+  "input_tokens": 12306,
+  "output_tokens": 349,
+  "cost_usd": 0.09585719999999999,
+  "latency_s": 3.9877323329565115
+ }
+}

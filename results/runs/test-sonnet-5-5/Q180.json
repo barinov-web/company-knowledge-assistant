@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Zdarzenie potencjalnie wypadkowe (mało brakowało) zgłoś w ciągu 24 godzin od zdarzenia [S1]. Zrobisz to w e-Kadry, w zakładce „Zgłoś zdarzenie\", na kiosku, w telefonie lub na komputerze [S1]. Zgłoszenie może być anonimowe [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "zgłasza je w e-Kadry w zakładce „Zgłoś zdarzenie\" w ciągu 24 godzin od zdarzenia. Zgłoszenie można zrobić na kiosku, w telefonie lub na komputerze."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie może być anonimowe."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13194,
+  "output_tokens": 437,
+  "cost_usd": 0.0481291,
+  "latency_s": 3.6279296659631655
+ },
+ "response": {
+  "question_id": "Q180",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Zdarzenie potencjalnie wypadkowe (mało brakowało) zgłoś w ciągu 24 godzin od zdarzenia [S1]. Zrobisz to w e-Kadry, w zakładce „Zgłoś zdarzenie\", na kiosku, w telefonie lub na komputerze [S1]. Zgłoszenie może być anonimowe [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#5",
+    "quote": "zgłasza je w e-Kadry w zakładce „Zgłoś zdarzenie\" w ciągu 24 godzin od zdarzenia. Zgłoszenie można zrobić na kiosku, w telefonie lub na komputerze.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 5. Zdarzenia potencjalnie wypadkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#5",
+    "quote": "Zgłoszenie może być anonimowe.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 5. Zdarzenia potencjalnie wypadkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#5",
+    "dense": 0.5821
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.5015
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.4987
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.4861
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.4841
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13194,
+   "output_tokens": 437,
+   "cost_usd": 0.0481291,
+   "model_latency_s": 3.628
+  },
+  "latency_s": 3.629,
+  "model_action": "answer"
+ }
+}

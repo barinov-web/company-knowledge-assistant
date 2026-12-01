@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o lekarzu zakładowym ani pielęgniarce na zmianie nocnej w sobotę. Mogę przekazać pytanie do HR. Wiem tylko, że zmiana III trwa 22:00–6:00 [S3], a praca w sobotę jest możliwa tylko wtedy, gdy wynika z harmonogramu [S4]. Swój harmonogram sprawdzisz w e-Kadry [S5].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "zmiana III: 22:00–6:00."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Praca w soboty, niedziele i święta jest dopuszczalna tylko wtedy, gdy wynika z harmonogramu."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pracownik widzi swój harmonogram w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a company doctor or nurse is present at the plant, or on which shifts or days."
+ },
+ "usage": {
+  "input_tokens": 12565,
+  "output_tokens": 506,
+  "cost_usd": 0.0463031,
+  "latency_s": 4.622077749983873
+ },
+ "response": {
+  "question_id": "Q150",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o lekarzu zakładowym ani pielęgniarce na zmianie nocnej w sobotę. Mogę przekazać pytanie do HR. Wiem tylko, że zmiana III trwa 22:00–6:00 [S3], a praca w sobotę jest możliwa tylko wtedy, gdy wynika z harmonogramu [S4]. Swój harmonogram sprawdzisz w e-Kadry [S5].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#1",
+    "quote": "zmiana III: 22:00–6:00.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 1. Zmiany robocze (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "HARM@1.4#6",
+    "quote": "Praca w soboty, niedziele i święta jest dopuszczalna tylko wtedy, gdy wynika z harmonogramu.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 6. Soboty, niedziele i święta (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#2",
+    "quote": "Pracownik widzi swój harmonogram w e-Kadry.",
+    "verified": true,
+    "label": "Regulamin pracy, § 2. Czas pracy (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether a company doctor or nurse is present at the plant, or on which shifts or days.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a company doctor or nurse is present at the plant, or on which shifts or days.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.5571
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.5561
+   },
+   {
+    "chunk_id": "HARM@1.4#1",
+    "dense": 0.5547
+   },
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.552
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.5366
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12565,
+   "output_tokens": 506,
+   "cost_usd": 0.0463031,
+   "model_latency_s": 4.622
+  },
+  "latency_s": 4.624,
+  "model_action": "abstain"
+ }
+}

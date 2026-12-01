@@ -83,4 +83,4 @@ def _load(path: Path) -> Response:
 
 def load_run(run: str, base: Path | None = None) -> dict[str, Response]:
     folder = (base or RESULTS_DIR / "runs") / run
-    return {p.stem: _load(p) for p in sorted(folder.glob("Q*.json"))}
+    return {p.stem: _load(p) for p in sorted(folder.glob("*.json")) if p.name != "run.json"}

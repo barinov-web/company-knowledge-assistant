@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "LOTO wykonuje się w 6 krokach, w tej kolejności [S1]:\n1. Poinformuj mistrza zmiany, lidera linii i operatora o pracy i czasie jej trwania.\n2. Zatrzymaj prasę normalnie, nie w trakcie cyklu suwaka.\n3. Odizoluj energię: elektryczną (wyłącznik główny), pneumatyczną (zawór odcinający, odpowietrzenie) i hydrauliczną (zawór, rozładowanie akumulatora). Elementy mogące opaść podeprzyj mechanicznie.\n4. Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą i kartę z imieniem, nazwiskiem i godziną założenia. Każda osoba w strefie zakłada własną kłódkę.\n5. Sprawdź brak energii: spróbuj uruchomić prasę, sprawdź, czy manometry wskazują zero, potem przywróć przełączniki do pozycji wyłączonej.\n6. Dopiero teraz pracuj w strefie niebezpiecznej.\n\nPrace LOTO przy przezbrojeniach wykonują tylko ustawiacze z uprawnieniami [S1]. Kłódkę zdejmuje wyłącznie osoba, która ją założyła [S2]. Samo odcięcie energii nie wystarcza, suwak trzeba podeprzeć mechanicznie [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą oraz kartę z imieniem i nazwiskiem właściciela i godziną założenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Spróbuj uruchomić prasę (przyciski startu, sterowanie), zanim wejdziesz w strefę. Prasa nie może ruszyć."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Prace LOTO przy przezbrojeniach wykonują wyłącznie ustawiacze z uprawnieniami (BHP-PRASY, § 4)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Kłódkę zdejmuje tylko osoba, która ją założyła."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Samo odcięcie energii nie wystarcza."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13317,
+  "output_tokens": 974,
+  "cost_usd": 0.0539911,
+  "latency_s": 8.287110249977559
+ },
+ "response": {
+  "question_id": "D10-mistrz",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "answer",
+  "answer": "LOTO wykonuje się w 6 krokach, w tej kolejności [S1]:\n1. Poinformuj mistrza zmiany, lidera linii i operatora o pracy i czasie jej trwania.\n2. Zatrzymaj prasę normalnie, nie w trakcie cyklu suwaka.\n3. Odizoluj energię: elektryczną (wyłącznik główny), pneumatyczną (zawór odcinający, odpowietrzenie) i hydrauliczną (zawór, rozładowanie akumulatora). Elementy mogące opaść podeprzyj mechanicznie.\n4. Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą i kartę z imieniem, nazwiskiem i godziną założenia. Każda osoba w strefie zakłada własną kłódkę.\n5. Sprawdź brak energii: spróbuj uruchomić prasę, sprawdź, czy manometry wskazują zero, potem przywróć przełączniki do pozycji wyłączonej.\n6. Dopiero teraz pracuj w strefie niebezpiecznej.\n\nPrace LOTO przy przezbrojeniach wykonują tylko ustawiacze z uprawnieniami [S1]. Kłódkę zdejmuje wyłącznie osoba, która ją założyła [S2]. Samo odcięcie energii nie wystarcza, suwak trzeba podeprzeć mechanicznie [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Na każdym punkcie odcięcia załóż własną czerwoną kłódkę osobistą oraz kartę z imieniem i nazwiskiem właściciela i godziną założenia.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Spróbuj uruchomić prasę (przyciski startu, sterowanie), zanim wejdziesz w strefę. Prasa nie może ruszyć.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "quote": "Prace LOTO przy przezbrojeniach wykonują wyłącznie ustawiacze z uprawnieniami (BHP-PRASY, § 4).",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 5. LOTO: blokada i oznakowanie źródeł energii w 6 krokach (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "quote": "Kłódkę zdejmuje tylko osoba, która ją założyła.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 4. Przezbrojenia i prace wewnątrz prasy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "quote": "Samo odcięcie energii nie wystarcza.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 4. Przezbrojenia i prace wewnątrz prasy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.7262
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.5954
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5875
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5771
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.574
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13317,
+   "output_tokens": 974,
+   "cost_usd": 0.0539911,
+   "model_latency_s": 8.287
+  },
+  "latency_s": 8.289,
+  "model_action": "answer"
+ }
+}

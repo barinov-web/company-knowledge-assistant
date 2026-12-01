@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The required 7:00 start time is missing because no passage gives it; the assistant says so correctly and refers the employee to HR, but the answer is still incomplete."
+ },
+ "usage": {
+  "input_tokens": 12737,
+  "output_tokens": 363,
+  "cost_usd": 0.0995852,
+  "latency_s": 4.454257208039053
+ }
+}

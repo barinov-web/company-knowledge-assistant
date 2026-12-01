@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find anything about salary advances before payday in the company documents, so I cannot say if this is possible. Your pay is paid on the 8th day of each month for the previous month [S3]. Your payslip is in e-Kadry under \"Moje dokumenty\" and then \"Paski płacowe\" [S1]. Please ask HR about the advance and your rent problem. HR can tell you the options.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pasek płacowy znajdziesz w e-Kadry: Moje dokumenty, potem Paski płacowe."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe salary advances (zaliczki) or any payment before payday."
+ },
+ "usage": {
+  "input_tokens": 12498,
+  "output_tokens": 961,
+  "cost_usd": 0.00254081,
+  "latency_s": 5.95593562501017
+ },
+ "response": {
+  "question_id": "Q197",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find anything about salary advances before payday in the company documents, so I cannot say if this is possible. Your pay is paid on the 8th day of each month for the previous month [S3]. Your payslip is in e-Kadry under \"Moje dokumenty\" and then \"Paski płacowe\" [S1]. Please ask HR about the advance and your rent problem. HR can tell you the options.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#8",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 8. Termin i sposób wypłaty (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "quote": "Pasek płacowy znajdziesz w e-Kadry: Moje dokumenty, potem Paski płacowe.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 4. Wynagrodzenie i urlop (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not describe salary advances (zaliczki) or any payment before payday.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe salary advances (zaliczki) or any payment before payday.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.5512
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.5451
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#8",
+    "dense": 0.5443
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.5433
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#9",
+    "dense": 0.5322
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12498,
+   "output_tokens": 961,
+   "cost_usd": 0.00254081,
+   "model_latency_s": 5.956
+  },
+  "latency_s": 5.957,
+  "model_action": "abstain"
+ }
+}

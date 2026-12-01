@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": ""
+ },
+ "usage": {
+  "input_tokens": 12163,
+  "output_tokens": 348,
+  "cost_usd": 0.0946932,
+  "latency_s": 4.37573612498818
+ }
+}

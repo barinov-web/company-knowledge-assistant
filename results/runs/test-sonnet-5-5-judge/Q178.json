@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 3 quotes the e-Kadry balance line, but it is attached to the sentence about contacting Dział Kadr i Płac, so it does not support that statement."
+ },
+ "usage": {
+  "input_tokens": 12463,
+  "output_tokens": 623,
+  "cost_usd": 0.1025932,
+  "latency_s": 6.5635044170194305
+ }
+}

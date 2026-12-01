@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Заявку на обмін зміною треба подати в e-Kadry щонайменше за 24 години до початку зміни, якої стосується обмін [S1]. Обмін мають підтвердити обидва працівники, кожен у e-Kadry, і його має затвердити майстер зміни [S1]. Обмін не може порушувати добовий відпочинок 11 годин для обох працівників [S1]. Майстер може відмовити, якщо обмін загрожує обсаді лінії [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wniosek o zamianę zmiany składa się w e-Kadry co najmniej 24 godziny przed rozpoczęciem zmiany"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami (każdy potwierdza wniosek w e-Kadry), oraz zatwierdzenia przez mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zamiana musi zachować odpoczynek dobowy 11 godzin dla obu pracowników."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany odmawia zatwierdzenia zamiany, jeśli zagraża ona obsadzie linii"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12598,
+  "output_tokens": 1737,
+  "cost_usd": 0.0029488100000000005,
+  "latency_s": 8.445142749988008
+ },
+ "response": {
+  "question_id": "Q113",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Заявку на обмін зміною треба подати в e-Kadry щонайменше за 24 години до початку зміни, якої стосується обмін [S1]. Обмін мають підтвердити обидва працівники, кожен у e-Kadry, і його має затвердити майстер зміни [S1]. Обмін не може порушувати добовий відпочинок 11 годин для обох працівників [S1]. Майстер може відмовити, якщо обмін загрожує обсаді лінії [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Wniosek o zamianę zmiany składa się w e-Kadry co najmniej 24 godziny przed rozpoczęciem zmiany",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami (każdy potwierdza wniosek w e-Kadry), oraz zatwierdzenia przez mistrza zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana musi zachować odpoczynek dobowy 11 godzin dla obu pracowników.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Mistrz zmiany odmawia zatwierdzenia zamiany, jeśli zagraża ona obsadzie linii",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.7285
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.6573
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.6069
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.5942
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.5875
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12598,
+   "output_tokens": 1737,
+   "cost_usd": 0.0029488100000000005,
+   "model_latency_s": 8.445
+  },
+  "latency_s": 8.447,
+  "model_action": "answer"
+ }
+}

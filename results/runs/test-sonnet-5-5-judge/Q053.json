@@ -1,0 +1,32 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": false,
+  "unsupported_claims": [
+   "ZUS payment in the employee's case applies to the subsequent sick leaves this year (passage implies ZUS already pays from day 15, i.e., days 15–20 too)",
+   "Company definitively already exhausted the limit (no hedging about how days are counted)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly gives the 14-day limit and the switch to ZUS, but it says ZUS covers only later sick leaves instead of saying ZUS already pays from day 15; it also states as certain what HR has to confirm."
+ },
+ "usage": {
+  "input_tokens": 12943,
+  "output_tokens": 1242,
+  "cost_usd": 0.11881320000000001,
+  "latency_s": 12.850333334004972
+ }
+}

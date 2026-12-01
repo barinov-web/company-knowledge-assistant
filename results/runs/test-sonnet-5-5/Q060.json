@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Відпустку, не використану в минулому році (urlop zaległy), потрібно використати щонайпізніше до 30 вересня наступного календарного року [S1]. Майстер зміни стежить, щоб працівники використали її в цей термін. Залишок відпустки видно в e-Kadry: „Moje urlopy\" [S1]. Заяву на відпустку подайте в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Urlop niewykorzystany w danym roku kalendarzowym (urlop zaległy) pracownik wykorzystuje najpóźniej do 30 września następnego roku kalendarzowego"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany pilnuje, aby pracownicy wykorzystali urlop zaległy w tym terminie. Urlop zaległy jest widoczny w e-Kadry: „Moje urlopy\"."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12442,
+  "output_tokens": 577,
+  "cost_usd": 0.0465211,
+  "latency_s": 5.768583375029266
+ },
+ "response": {
+  "question_id": "Q060",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Відпустку, не використану в минулому році (urlop zaległy), потрібно використати щонайпізніше до 30 вересня наступного календарного року [S1]. Майстер зміни стежить, щоб працівники використали її в цей термін. Залишок відпустки видно в e-Kadry: „Moje urlopy\" [S1]. Заяву на відпустку подайте в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Urlop niewykorzystany w danym roku kalendarzowym (urlop zaległy) pracownik wykorzystuje najpóźniej do 30 września następnego roku kalendarzowego",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Mistrz zmiany pilnuje, aby pracownicy wykorzystali urlop zaległy w tym terminie. Urlop zaległy jest widoczny w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.6528
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.6121
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6016
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.5729
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.5716
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12442,
+   "output_tokens": 577,
+   "cost_usd": 0.0465211,
+   "model_latency_s": 5.769
+  },
+  "latency_s": 5.77,
+  "model_action": "answer"
+ }
+}

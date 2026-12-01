@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Parkuj na P1: jest dla pracowników, a wjazd na ten parking jest bezpłatny [S1]. P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny [S1]. Jeśli parkujesz na P2, zostaw miejsca bliżej wejścia dla gości [S1]. Nie znalazłem informacji, czy parkowanie na P2 jest płatne. Możesz o to zapytać HR. Na parkingach obowiązuje ograniczenie prędkości do 10 km/h. Nie parkuj na trasach wózków widłowych ani na drogach ewakuacyjnych [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Parking P1 jest przeznaczony dla pracowników. Parking P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wjazd na parking P1 jest bezpłatny."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który parkuje na P2, powinien zostawić miejsca bliżej wejścia dla gości."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Na parkingach obowiązuje ograniczenie prędkości do 10 km/h. Nie parkuj na trasach wózków widłowych ani na drogach ewakuacyjnych."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether parking at P2 is paid or free."
+ },
+ "usage": {
+  "input_tokens": 11723,
+  "output_tokens": 1034,
+  "cost_usd": 0.0482151,
+  "latency_s": 7.772767082962673
+ },
+ "response": {
+  "question_id": "Q141",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Parkuj na P1: jest dla pracowników, a wjazd na ten parking jest bezpłatny [S1]. P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny [S1]. Jeśli parkujesz na P2, zostaw miejsca bliżej wejścia dla gości [S1]. Nie znalazłem informacji, czy parkowanie na P2 jest płatne. Możesz o to zapytać HR. Na parkingach obowiązuje ograniczenie prędkości do 10 km/h. Nie parkuj na trasach wózków widłowych ani na drogach ewakuacyjnych [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Parking P1 jest przeznaczony dla pracowników. Parking P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Wjazd na parking P1 jest bezpłatny.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Pracownik, który parkuje na P2, powinien zostawić miejsca bliżej wejścia dla gości.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Na parkingach obowiązuje ograniczenie prędkości do 10 km/h. Nie parkuj na trasach wózków widłowych ani na drogach ewakuacyjnych.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether parking at P2 is paid or free.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.6973
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5613
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5517
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.4913
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#6",
+    "dense": 0.4811
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11723,
+   "output_tokens": 1034,
+   "cost_usd": 0.0482151,
+   "model_latency_s": 7.773
+  },
+  "latency_s": 7.773,
+  "model_action": "answer"
+ }
+}

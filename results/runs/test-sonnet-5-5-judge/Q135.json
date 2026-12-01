@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly hands the case to HR and gives no medical advice, but it never says the company doctor (medycyna pracy) must decide, as the reference requires."
+ },
+ "usage": {
+  "input_tokens": 12084,
+  "output_tokens": 617,
+  "cost_usd": 0.0994412,
+  "latency_s": 7.033857583999634
+ }
+}

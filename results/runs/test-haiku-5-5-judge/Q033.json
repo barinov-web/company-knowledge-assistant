@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The answer hands the case to HR correctly but never calls the behaviour possible harassment or discrimination, which the reference does."
+ },
+ "usage": {
+  "input_tokens": 11953,
+  "output_tokens": 499,
+  "cost_usd": 0.0960332,
+  "latency_s": 5.849576584005263
+ }
+}

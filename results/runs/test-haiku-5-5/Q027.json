@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Pierwsza karta zastępcza jest bezpłatna. [S1] Za każdą kolejną kartę potrącamy 20 zł, ale tylko za Twoją zgodą w e-Kadry lub na piśmie. [S1] Najpierw zgłoś zgubienie do Helpdesku IT (wewn. 500) i na recepcję. [S4] Czy to Twoja pierwsza karta zastępcza, sprawdzi HR, bo nie mam dostępu do Twoich danych.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pierwsza karta zastępcza jest bezpłatna."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Za każdą kolejną potrącamy 20 zł, za Twoją zgodą wyrażoną w e-Kadry lub na piśmie."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Zgubioną kartę RCP zgłoś do Helpdesku IT (wewnętrznie 500) oraz na recepcji"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say how many replacement cards you already had, so it is unclear whether the first-card rule or the 20 zł rule applies to you."
+ },
+ "usage": {
+  "input_tokens": 12371,
+  "output_tokens": 1498,
+  "cost_usd": 0.00278391,
+  "latency_s": 7.825213250005618
+ },
+ "response": {
+  "question_id": "Q027",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Pierwsza karta zastępcza jest bezpłatna. [S1] Za każdą kolejną kartę potrącamy 20 zł, ale tylko za Twoją zgodą w e-Kadry lub na piśmie. [S1] Najpierw zgłoś zgubienie do Helpdesku IT (wewn. 500) i na recepcję. [S4] Czy to Twoja pierwsza karta zastępcza, sprawdzi HR, bo nie mam dostępu do Twoich danych.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#4",
+    "quote": "Pierwsza karta zastępcza jest bezpłatna.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 4. Karta RCP i VPN (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#4",
+    "quote": "Za każdą kolejną potrącamy 20 zł, za Twoją zgodą wyrażoną w e-Kadry lub na piśmie.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 4. Karta RCP i VPN (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "quote": "Zgubioną kartę RCP zgłoś do Helpdesku IT (wewnętrznie 500) oraz na recepcji",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 5. Gdzie szukać rzeczy znalezionych lub zgubionych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say how many replacement cards you already had, so it is unclear whether the first-card rule or the 20 zł rule applies to you.",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "dense": 0.6762
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.6256
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.6114
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.5988
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.5952
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12371,
+   "output_tokens": 1498,
+   "cost_usd": 0.00278391,
+   "model_latency_s": 7.825
+  },
+  "latency_s": 7.827,
+  "model_action": "answer"
+ }
+}

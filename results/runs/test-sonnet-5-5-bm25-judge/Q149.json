@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has both required facts: never give the password to anyone, and Helpdesk 500. It leaves out the 'Zgłoś phishing' button and security@, but those are not in the passages."
+ },
+ "usage": {
+  "input_tokens": 11734,
+  "output_tokens": 443,
+  "cost_usd": 0.0931612,
+  "latency_s": 5.548330707999412
+ }
+}

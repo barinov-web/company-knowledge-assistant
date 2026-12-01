@@ -1,0 +1,213 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Przed zatrudnieniem HR sprawdza po kolei:\n1. Prosi o ważny dokument pobytowy i dokument tożsamości. Podstawy legalności pracy nie ustala się po samym obywatelstwie ani z rozmowy [S2].\n2. Ustala podstawę: ochrona czasowa (status UKR) albo karta CUKR. Obywatel Ukrainy z ochroną czasową nie potrzebuje zezwolenia na pracę, ale pracodawca musi powiadomić powiatowy urząd pracy [S2][S5].\n3. Robi kopie dokumentu tożsamości i pobytowego [S3].\n4. Wpisuje do rejestru CUDZ-01 podstawę, datę ważności dokumentu i datę rozpoczęcia pracy [S2]. Daty końca prawa do pracy wynikającej z samej ochrony czasowej nie wpisuje bez adnotacji „do weryfikacji\" [S5].\n5. Zawiera umowę na piśmie przed rozpoczęciem pracy. Dla pracowników z Ukrainy przygotowuje tłumaczenie na ukraiński [S3].\n6. Sprawdza orzeczenie lekarskie z badań wstępnych i instruktaż BHP [S3].\n7. Nie dopuszcza do pracy, dopóki HR nie potwierdzi podstawy, a umowa nie zostanie podpisana. Przy wątpliwościach zgłasza sprawę Kierownikowi Działu Kadr i Płac [S2].\n\nUwaga: informator dla nowych pracowników (wersja z 2024 r.) podaje jako podstawę specustawę z 2022 r. [S1]. Procedura z 2026 r. mówi, że ta ustawa nie jest już podstawą legalności pracy [S4]. Te dokumenty się różnią. HR (Kierownik Działu Kadr i Płac) potwierdzi, co obowiązuje. Termin powiadomienia urzędu pracy jest tylko w informatorze (14 dni) [S1]. Nie ma go w procedurze z 2026 r., więc trzeba go sprawdzić w aktualnych przepisach.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Specjalista HR prosi cudzoziemca o okazanie ważnego dokumentu pobytowego oraz dokumentu tożsamości. Nie rozstrzyga o podstawie na podstawie samego obywatelstwa ani rozmowy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wynik sprawdzenia zapisuje się w rejestrze CUDZ-01 (§ 8): podstawa, data ważności dokumentu, data rozpoczęcia pracy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Cudzoziemiec nie rozpoczyna pracy, dopóki podstawa legalności nie zostanie potwierdzona przez HR, a umowa nie zostanie podpisana."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Specjalista HR zgłasza wątpliwość do Kierownika Działu Kadr i Płac"
+   },
+   {
+    "source_id": "S5",
+    "quote": "Nie potrzebuje zezwolenia na pracę, ale pracodawca ma obowiązek powiadomić powiatowy urząd pracy (§ 6)."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Do czasu sprawdzenia nie wpisuje się do rejestru CUDZ-01 daty końca prawa do pracy wynikającej z samej ochrony czasowej bez adnotacji „do weryfikacji\"."
+   },
+   {
+    "source_id": "S3",
+    "quote": "wykonuje kopię dokumentu tożsamości oraz dokumentu pobytowego."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Umowa o pracę musi zostać zawarta na piśmie przed rozpoczęciem pracy"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Dla pracowników z Ukrainy przygotowuje się tłumaczenie umowy na ukraiński"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Specjalista HR sprawdza, czy cudzoziemiec ma orzeczenie lekarskie z badań wstępnych i odbył instruktaż BHP"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi, mogą pracować w Polsce na podstawie specustawy z 12 marca 2022 r. o pomocy obywatelom Ukrainy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Dawna ustawa specjalna z 2022 r. nie jest już podstawą legalności pracy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "The current deadline for notifying the powiatowy urząd pracy is not stated in the 2026 procedure (only the older informator gives 14 days)."
+ },
+ "usage": {
+  "input_tokens": 13890,
+  "output_tokens": 2423,
+  "cost_usd": 0.0707731,
+  "latency_s": 15.178999292023946
+ },
+ "response": {
+  "question_id": "D20-hr",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Przed zatrudnieniem HR sprawdza po kolei:\n1. Prosi o ważny dokument pobytowy i dokument tożsamości. Podstawy legalności pracy nie ustala się po samym obywatelstwie ani z rozmowy [S2].\n2. Ustala podstawę: ochrona czasowa (status UKR) albo karta CUKR. Obywatel Ukrainy z ochroną czasową nie potrzebuje zezwolenia na pracę, ale pracodawca musi powiadomić powiatowy urząd pracy [S2][S5].\n3. Robi kopie dokumentu tożsamości i pobytowego [S3].\n4. Wpisuje do rejestru CUDZ-01 podstawę, datę ważności dokumentu i datę rozpoczęcia pracy [S2]. Daty końca prawa do pracy wynikającej z samej ochrony czasowej nie wpisuje bez adnotacji „do weryfikacji\" [S5].\n5. Zawiera umowę na piśmie przed rozpoczęciem pracy. Dla pracowników z Ukrainy przygotowuje tłumaczenie na ukraiński [S3].\n6. Sprawdza orzeczenie lekarskie z badań wstępnych i instruktaż BHP [S3].\n7. Nie dopuszcza do pracy, dopóki HR nie potwierdzi podstawy, a umowa nie zostanie podpisana. Przy wątpliwościach zgłasza sprawę Kierownikowi Działu Kadr i Płac [S2].\n\nUwaga: informator dla nowych pracowników (wersja z 2024 r.) podaje jako podstawę specustawę z 2022 r. [S1]. Procedura z 2026 r. mówi, że ta ustawa nie jest już podstawą legalności pracy [S4]. Te dokumenty się różnią. HR (Kierownik Działu Kadr i Płac) potwierdzi, co obowiązuje. Termin powiadomienia urzędu pracy jest tylko w informatorze (14 dni) [S1]. Nie ma go w procedurze z 2026 r., więc trzeba go sprawdzić w aktualnych przepisach.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-CUDZ@3.0#2",
+    "quote": "Specjalista HR prosi cudzoziemca o okazanie ważnego dokumentu pobytowego oraz dokumentu tożsamości. Nie rozstrzyga o podstawie na podstawie samego obywatelstwa ani rozmowy.",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 2. Ustalenie podstawy legalności pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-CUDZ@3.0#2",
+    "quote": "Wynik sprawdzenia zapisuje się w rejestrze CUDZ-01 (§ 8): podstawa, data ważności dokumentu, data rozpoczęcia pracy.",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 2. Ustalenie podstawy legalności pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-CUDZ@3.0#2",
+    "quote": "Cudzoziemiec nie rozpoczyna pracy, dopóki podstawa legalności nie zostanie potwierdzona przez HR, a umowa nie zostanie podpisana.",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 2. Ustalenie podstawy legalności pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-CUDZ@3.0#2",
+    "quote": "Specjalista HR zgłasza wątpliwość do Kierownika Działu Kadr i Płac",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 2. Ustalenie podstawy legalności pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-CUDZ@3.0#3",
+    "quote": "Nie potrzebuje zezwolenia na pracę, ale pracodawca ma obowiązek powiadomić powiatowy urząd pracy (§ 6).",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 3. Obywatele Ukrainy: ochrona czasowa i karta CUKR (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-CUDZ@3.0#3",
+    "quote": "Do czasu sprawdzenia nie wpisuje się do rejestru CUDZ-01 daty końca prawa do pracy wynikającej z samej ochrony czasowej bez adnotacji „do weryfikacji\".",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 3. Obywatele Ukrainy: ochrona czasowa i karta CUKR (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "quote": "wykonuje kopię dokumentu tożsamości oraz dokumentu pobytowego.",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 5. Obowiązki pracodawcy przed rozpoczęciem pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "quote": "Umowa o pracę musi zostać zawarta na piśmie przed rozpoczęciem pracy",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 5. Obowiązki pracodawcy przed rozpoczęciem pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "quote": "Dla pracowników z Ukrainy przygotowuje się tłumaczenie umowy na ukraiński",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 5. Obowiązki pracodawcy przed rozpoczęciem pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "quote": "Specjalista HR sprawdza, czy cudzoziemiec ma orzeczenie lekarskie z badań wstępnych i odbył instruktaż BHP",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 5. Obowiązki pracodawcy przed rozpoczęciem pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi, mogą pracować w Polsce na podstawie specustawy z 12 marca 2022 r. o pomocy obywatelom Ukrainy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-CUDZ@3.0#1",
+    "quote": "Dawna ustawa specjalna z 2022 r. nie jest już podstawą legalności pracy.",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 1. Cel, zakres i stan prawny (wersja 3.0, obowiązuje od 2026-03-05)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The current deadline for notifying the powiatowy urząd pracy is not stated in the 2026 procedure (only the older informator gives 14 days).",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.6772
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#2",
+    "dense": 0.6575
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "dense": 0.6287
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#1",
+    "dense": 0.6242
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#3",
+    "dense": 0.6179
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 13890,
+   "output_tokens": 2423,
+   "cost_usd": 0.0707731,
+   "model_latency_s": 15.179
+  },
+  "latency_s": 15.183,
+  "model_action": "answer"
+ }
+}

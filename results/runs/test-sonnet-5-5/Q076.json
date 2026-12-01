@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Chorobę zgłoś mistrzowi zmiany: zadzwoń lub wyślij SMS, jeśli się da, przed rozpoczęciem zmiany. Możesz też użyć e-Kadry, zakładka „Zgłoś nieobecność\" [S1]. Zgłoszenie musi być najpóźniej w drugim dniu nieobecności, więc zrób to jak najszybciej [S5]. Podaj tylko, że jesteś chory i jak długo przewidujesz nieobecność. Nie podawaj diagnozy [S1]. Zwolnienie e-ZLA wystawia lekarz elektronicznie i trafia ono do Działu Kadr i Płac automatycznie, więc nie dostarczasz papieru [S5]. Za czas choroby masz prawo do wynagrodzenia chorobowego, w wysokości 80% podstawy wymiaru. Spółka wypłaca je przez 33 dni w roku, a po tym czasie zasiłek wypłaca ZUS [S2]. Wypłata następuje w terminie wypłaty wynagrodzenia, a wyliczenie zobaczysz na pasku w e-Kadry [S2]. Kwotę w Twoim przypadku sprawdzi Dział Kadr i Płac [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany. Zgłoszenie można też zrobić w e-Kadry, w zakładce „Zgłoś nieobecność\""
+   },
+   {
+    "source_id": "S5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności. Nie podaje rozpoznania ani nazwy choroby."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wynagrodzenie chorobowe wynosi 80% podstawy wymiaru."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Po wyczerpaniu 33 dni (14 dni) świadczenie chorobowe wypłaca ZUS jako zasiłek chorobowy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wynagrodzenie chorobowe jest wypłacane w terminie wypłaty wynagrodzenia, zgodnie z Regulaminem wynagradzania. Szczegółowe wyliczenie widać na pasku płacowym w e-Kadry."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pytania o własną kwotę pracownik kieruje do Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13192,
+  "output_tokens": 1178,
+  "cost_usd": 0.0555311,
+  "latency_s": 7.412684458016884
+ },
+ "response": {
+  "question_id": "Q076",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Chorobę zgłoś mistrzowi zmiany: zadzwoń lub wyślij SMS, jeśli się da, przed rozpoczęciem zmiany. Możesz też użyć e-Kadry, zakładka „Zgłoś nieobecność\" [S1]. Zgłoszenie musi być najpóźniej w drugim dniu nieobecności, więc zrób to jak najszybciej [S5]. Podaj tylko, że jesteś chory i jak długo przewidujesz nieobecność. Nie podawaj diagnozy [S1]. Zwolnienie e-ZLA wystawia lekarz elektronicznie i trafia ono do Działu Kadr i Płac automatycznie, więc nie dostarczasz papieru [S5]. Za czas choroby masz prawo do wynagrodzenia chorobowego, w wysokości 80% podstawy wymiaru. Spółka wypłaca je przez 33 dni w roku, a po tym czasie zasiłek wypłaca ZUS [S2]. Wypłata następuje w terminie wypłaty wynagrodzenia, a wyliczenie zobaczysz na pasku w e-Kadry [S2]. Kwotę w Twoim przypadku sprawdzi Dział Kadr i Płac [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany. Zgłoszenie można też zrobić w e-Kadry, w zakładce „Zgłoś nieobecność\"",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności. Nie podaje rozpoznania ani nazwy choroby.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Wynagrodzenie chorobowe wynosi 80% podstawy wymiaru.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Po wyczerpaniu 33 dni (14 dni) świadczenie chorobowe wypłaca ZUS jako zasiłek chorobowy.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Wynagrodzenie chorobowe jest wypłacane w terminie wypłaty wynagrodzenia, zgodnie z Regulaminem wynagradzania. Szczegółowe wyliczenie widać na pasku płacowym w e-Kadry.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Pytania o własną kwotę pracownik kieruje do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.6569
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.6171
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.586
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "dense": 0.5812
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5774
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13192,
+   "output_tokens": 1178,
+   "cost_usd": 0.0555311,
+   "model_latency_s": 7.413
+  },
+  "latency_s": 7.415,
+  "model_action": "answer"
+ }
+}

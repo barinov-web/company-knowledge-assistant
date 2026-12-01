@@ -1,0 +1,103 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Firmowe dokumenty podają dwie różne stawki dodatku za II zmianę. Regulamin wynagradzania podaje 6% stawki zasadniczej za każdą godzinę [S1]. Dokument o systemie zmianowym podaje 5% stawki zasadniczej za każdą godzinę [S2]. Nie mogę wskazać, która obowiązuje, więc pytanie przekaż do Działu Kadr i Płac, który to potwierdzi i sprawdzi Twój pasek. Kontakt: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownikowi pracującemu na II zmianie (14:00–22:00) przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "conflict": true,
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "missing_info": "The documents do not say which rate (6% or 5%) currently applies, so HR must confirm it and check the pay slip."
+ },
+ "usage": {
+  "input_tokens": 12146,
+  "output_tokens": 1944,
+  "cost_usd": 0.00296191,
+  "latency_s": 9.180907542002387
+ },
+ "response": {
+  "question_id": "Q122",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Firmowe dokumenty podają dwie różne stawki dodatku za II zmianę. Regulamin wynagradzania podaje 6% stawki zasadniczej za każdą godzinę [S1]. Dokument o systemie zmianowym podaje 5% stawki zasadniczej za każdą godzinę [S2]. Nie mogę wskazać, która obowiązuje, więc pytanie przekaż do Działu Kadr i Płac, który to potwierdzi i sprawdzi Twój pasek. Kontakt: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "Pracownikowi pracującemu na II zmianie (14:00–22:00) przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#12",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "Regulamin pracy, § 12. Wynagrodzenie (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents do not say which rate (6% or 5%) currently applies, so HR must confirm it and check the pay slip.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.7204
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.7087
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.6395
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.6064
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#12",
+    "dense": 0.5543
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12146,
+   "output_tokens": 1944,
+   "cost_usd": 0.00296191,
+   "model_latency_s": 9.181
+  },
+  "latency_s": 9.183,
+  "model_action": "answer"
+ }
+}

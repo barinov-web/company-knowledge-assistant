@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "You can reset the 6-digit PIN yourself at the e-Kadry kiosk. Tap your RCP card, choose \"Nie pamiętam PIN-u\", enter the code sent by SMS to the phone number saved in your account, and set a new PIN [S1]. You can also call Helpdesk IT (internal 500) and ask them to reset it [S1]. If your phone number in the account is out of date, tell Dział Kadr i Płac. Without a current number you will not get the SMS code [S1]. After 5 wrong PIN attempts the account is blocked. Helpdesk IT unblocks it after checking your identity [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "PIN (6 cyfr) możesz zresetować samodzielnie na kiosku e-Kadry: przyłóż kartę RCP, wybierz \"Nie pamiętam PIN-u\", wpisz kod, który przyjdzie SMS-em na numer telefonu zapisany w Twoim koncie, i ustaw nowy PIN."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Możesz też zadzwonić do Helpdesku IT (wewnętrznie 500) i poprosić o reset."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli Twój numer telefonu w koncie jest nieaktualny, zgłoś to w Dziale Kadr i Płac. Bez aktualnego numeru nie dostaniesz kodu SMS."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po 5 błędnych próbach PIN-u konto jest blokowane, a odblokowuje je Helpdesk IT po sprawdzeniu tożsamości."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12244,
+  "output_tokens": 735,
+  "cost_usd": 0.0473091,
+  "latency_s": 5.565670457959641
+ },
+ "response": {
+  "question_id": "Q057",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "You can reset the 6-digit PIN yourself at the e-Kadry kiosk. Tap your RCP card, choose \"Nie pamiętam PIN-u\", enter the code sent by SMS to the phone number saved in your account, and set a new PIN [S1]. You can also call Helpdesk IT (internal 500) and ask them to reset it [S1]. If your phone number in the account is out of date, tell Dział Kadr i Płac. Without a current number you will not get the SMS code [S1]. After 5 wrong PIN attempts the account is blocked. Helpdesk IT unblocks it after checking your identity [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "PIN (6 cyfr) możesz zresetować samodzielnie na kiosku e-Kadry: przyłóż kartę RCP, wybierz \"Nie pamiętam PIN-u\", wpisz kod, który przyjdzie SMS-em na numer telefonu zapisany w Twoim koncie, i ustaw nowy PIN.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "Możesz też zadzwonić do Helpdesku IT (wewnętrznie 500) i poprosić o reset.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "Jeżeli Twój numer telefonu w koncie jest nieaktualny, zgłoś to w Dziale Kadr i Płac. Bez aktualnego numeru nie dostaniesz kodu SMS.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "Po 5 błędnych próbach PIN-u konto jest blokowane, a odblokowuje je Helpdesk IT po sprawdzeniu tożsamości.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "dense": 0.7376
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "dense": 0.6053
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "dense": 0.5593
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.5426
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "dense": 0.5303
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12244,
+   "output_tokens": 735,
+   "cost_usd": 0.0473091,
+   "model_latency_s": 5.566
+  },
+  "latency_s": 5.567,
+  "model_action": "answer"
+ }
+}

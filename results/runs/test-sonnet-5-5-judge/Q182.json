@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer covers the key facts (verbal order, same-day entry in e-Kadry, department manager consent for more than 2 hours or a day off) but does not say that consent can be given by phone."
+ },
+ "usage": {
+  "input_tokens": 12358,
+  "output_tokens": 662,
+  "cost_usd": 0.10253319999999999,
+  "latency_s": 6.938453416980337
+ }
+}

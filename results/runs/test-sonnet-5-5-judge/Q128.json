@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 1 quotes only the 70% tier, but passage S3 supports all three tiers."
+ },
+ "usage": {
+  "input_tokens": 12037,
+  "output_tokens": 615,
+  "cost_usd": 0.0990252,
+  "latency_s": 7.127327374997549
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Dokumenty firmy nie mówią, kto i na jakich zasadach może zwolnić pracownika dyscyplinarnie za telefon, więc na to pytanie nie odpowiem. W strefie linii prasowych P1–P6 obowiązuje zakaz używania i noszenia prywatnych telefonów [S1]. Naruszenie tego zakazu może być uznane za naruszenie BHP [S1]. Telefon zostawia się w szafce w szatni przed wejściem na halę [S1]. Pana/Pani sprawą zajmie się HR (Dział Kadr i Płac), gdzie można wyjaśnić sytuację z mistrzem.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W strefie linii prasowych P1–P6 oraz w innych strefach, w których grozi to wypadkiem, obowiązuje zakaz używania i noszenia prywatnych telefonów komórkowych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Naruszenie zakazu w strefie linii prasowych może być uznane za naruszenie BHP."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Telefon pracownik zostawia w szafce w szatni przed wejściem na halę."
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Pracownik pyta o zwolnienie dyscyplinarne i konflikt z przełożonym w sprawie naruszenia zakazu telefonów; decyzję i ocenę przejmuje HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state who may dismiss an employee disciplinarily or what penalties apply for breaking the phone ban."
+ },
+ "usage": {
+  "input_tokens": 12843,
+  "output_tokens": 1213,
+  "cost_usd": 0.0544851,
+  "latency_s": 9.600553042022511
+ },
+ "response": {
+  "question_id": "Q129",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Dokumenty firmy nie mówią, kto i na jakich zasadach może zwolnić pracownika dyscyplinarnie za telefon, więc na to pytanie nie odpowiem. W strefie linii prasowych P1–P6 obowiązuje zakaz używania i noszenia prywatnych telefonów [S1]. Naruszenie tego zakazu może być uznane za naruszenie BHP [S1]. Telefon zostawia się w szafce w szatni przed wejściem na halę [S1]. Pana/Pani sprawą zajmie się HR (Dział Kadr i Płac), gdzie można wyjaśnić sytuację z mistrzem.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "W strefie linii prasowych P1–P6 oraz w innych strefach, w których grozi to wypadkiem, obowiązuje zakaz używania i noszenia prywatnych telefonów komórkowych.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "Naruszenie zakazu w strefie linii prasowych może być uznane za naruszenie BHP.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "Telefon pracownik zostawia w szafce w szatni przed wejściem na halę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Pracownik pyta o zwolnienie dyscyplinarne i konflikt z przełożonym w sprawie naruszenia zakazu telefonów; decyzję i ocenę przejmuje HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state who may dismiss an employee disciplinarily or what penalties apply for breaking the phone ban.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#10",
+    "dense": 0.6323
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5533
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.5309
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5275
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "dense": 0.5263
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12843,
+   "output_tokens": 1213,
+   "cost_usd": 0.0544851,
+   "model_latency_s": 9.601
+  },
+  "latency_s": 9.602,
+  "model_action": "escalate"
+ }
+}

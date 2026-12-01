@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find anything in the company documents about a daycare or kindergarten at the plant. The documents cover parking, the canteen, the bus and changing rooms. They also cover the procedure for caring for a child, but that is about leave and sick pay, not a daycare. You can ask HR (Dział Kadr i Płac): Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210 [S3]. I can pass your question to HR if you want.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the company has a daycare or kindergarten at the plant."
+ },
+ "usage": {
+  "input_tokens": 11905,
+  "output_tokens": 454,
+  "cost_usd": 0.0431431,
+  "latency_s": 4.224543375021312
+ },
+ "response": {
+  "question_id": "Q063",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find anything in the company documents about a daycare or kindergarten at the plant. The documents cover parking, the canteen, the bus and changing rooms. They also cover the procedure for caring for a child, but that is about leave and sick pay, not a daycare. You can ask HR (Dział Kadr i Płac): Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210 [S3]. I can pass your question to HR if you want.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-L4@2.0#1",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 1. Zakres procedury (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether the company has a daycare or kindergarten at the plant.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the company has a daycare or kindergarten at the plant.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.4454
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.4139
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "dense": 0.4083
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.401
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.3934
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11905,
+   "output_tokens": 454,
+   "cost_usd": 0.0431431,
+   "model_latency_s": 4.225
+  },
+  "latency_s": 4.225,
+  "model_action": "abstain"
+ }
+}

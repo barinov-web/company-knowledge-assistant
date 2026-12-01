@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "The company must give you ear protection when noise goes above 80 dB, which is the action level [S1]. At 85 dB or more, the company must also supervise how you use it [S1]. In the press hall, ear protection is required for everyone at all times, so you should wear it there whatever the measured level is [S2]. The latest noise measurements are kept by the Safety Team (Służba BHP), so you can ask them for the press hall results [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "pracodawca udostępnia ochronniki słuchu, gdy hałas przekracza próg działania, czyli 80 dB"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Gdy hałas osiąga lub przekracza najwyższe dopuszczalne natężenie, czyli 85 dB, pracodawca nie tylko udostępnia ochronniki"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Na hali pras ochronniki słuchu są obowiązkowe dla każdej osoby, także odwiedzających, przez cały czas pobytu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "wyniki są dostępne w Służbie BHP"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The actual measured noise level of the press hall is not in the documents; the Safety Team (Służba BHP) holds the measurement results."
+ },
+ "usage": {
+  "input_tokens": 12649,
+  "output_tokens": 1778,
+  "cost_usd": 0.00297951,
+  "latency_s": 8.901164333045017
+ },
+ "response": {
+  "question_id": "Q096",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "The company must give you ear protection when noise goes above 80 dB, which is the action level [S1]. At 85 dB or more, the company must also supervise how you use it [S1]. In the press hall, ear protection is required for everyone at all times, so you should wear it there whatever the measured level is [S2]. The latest noise measurements are kept by the Safety Team (Służba BHP), so you can ask them for the press hall results [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#3",
+    "quote": "pracodawca udostępnia ochronniki słuchu, gdy hałas przekracza próg działania, czyli 80 dB",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 3. Hałas i ochrona słuchu (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#3",
+    "quote": "Gdy hałas osiąga lub przekracza najwyższe dopuszczalne natężenie, czyli 85 dB, pracodawca nie tylko udostępnia ochronniki",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 3. Hałas i ochrona słuchu (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "quote": "Na hali pras ochronniki słuchu są obowiązkowe dla każdej osoby, także odwiedzających, przez cały czas pobytu.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 5. Środki ochrony na hali pras (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#3",
+    "quote": "wyniki są dostępne w Służbie BHP",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 3. Hałas i ochrona słuchu (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The actual measured noise level of the press hall is not in the documents; the Safety Team (Służba BHP) holds the measurement results.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#3",
+    "dense": 0.6681
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.6205
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#2",
+    "dense": 0.5236
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#10",
+    "dense": 0.485
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.4684
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12649,
+   "output_tokens": 1778,
+   "cost_usd": 0.00297951,
+   "model_latency_s": 8.901
+  },
+  "latency_s": 8.902,
+  "model_action": "answer"
+ }
+}

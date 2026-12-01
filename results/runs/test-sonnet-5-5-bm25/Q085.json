@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У документах, які я бачу, немає відомостей про те, в якій групі тарифної сітки працює оператор преси з правом перебудови в перші 3 місяці. Відомо лише, що випробувальний термін триває 3 місяці [S2], а тарифний розряд на цей час визначається Правилами оплати праці, і питання про ставку потрібно адресувати до відділу кадрів і оплати праці [S2]. Це питання можна передати в HR.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Випробувальний термін триває 3 місяці."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Тарифний розряд на випробувальному терміні визначається Правилами оплати праці."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The Pay Rules (Правила оплати праці) with the tariff group for a press operator with setup rights during probation are not in the available documents."
+ },
+ "usage": {
+  "input_tokens": 12122,
+  "output_tokens": 451,
+  "cost_usd": 0.0439811,
+  "latency_s": 4.485817832988687
+ },
+ "response": {
+  "question_id": "Q085",
+  "role": "hr",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У документах, які я бачу, немає відомостей про те, в якій групі тарифної сітки працює оператор преси з правом перебудови в перші 3 місяці. Відомо лише, що випробувальний термін триває 3 місяці [S2], а тарифний розряд на цей час визначається Правилами оплати праці, і питання про ставку потрібно адресувати до відділу кадрів і оплати праці [S2]. Це питання можна передати в HR.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI-UK@2.1#3",
+    "quote": "Випробувальний термін триває 3 місяці.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 3. Договір на випробувальний термін (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI-UK@2.1#3",
+    "quote": "Тарифний розряд на випробувальному терміні визначається Правилами оплати праці.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 3. Договір на випробувальний термін (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The Pay Rules (Правила оплати праці) with the tariff group for a press operator with setup rights during probation are not in the available documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The Pay Rules (Правила оплати праці) with the tariff group for a press operator with setup rights during probation are not in the available documents.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 13.4394
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#3",
+    "bm25": 10.2012
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "bm25": 7.4473
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "bm25": 4.2561
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "bm25": 4.0855
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12122,
+   "output_tokens": 451,
+   "cost_usd": 0.0439811,
+   "model_latency_s": 4.486
+  },
+  "latency_s": 4.487,
+  "model_action": "abstain"
+ }
+}

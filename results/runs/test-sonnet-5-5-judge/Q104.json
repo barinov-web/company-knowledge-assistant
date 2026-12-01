@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has four [S5] markers but only three citations are listed."
+ },
+ "usage": {
+  "input_tokens": 11949,
+  "output_tokens": 383,
+  "cost_usd": 0.09368119999999999,
+  "latency_s": 4.732562542019878
+ }
+}

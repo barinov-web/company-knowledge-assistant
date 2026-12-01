@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych kwoty stawki godzinowej operatora prasy. Regulamin wynagradzania mówi, że stawki nie są w nim drukowane [S5]. Stawki grup zaszeregowania (G1–G8) są w Taryfikatorze, który ma ograniczony dostęp i jest w Dziale Kadr i Płac [S5]. Własną stawkę znajdziesz w umowie o pracę lub w aneksie. Pytania o swoją stawkę zadaj w Dziale Kadr i Płac [S5]. Jeśli chcesz, przekażę to pytanie do HR.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu. Stawki nie są drukowane w Regulaminie."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate amount for a press operator (the Taryfikator stawek zaszeregowania) is not in the available documents."
+ },
+ "usage": {
+  "input_tokens": 12871,
+  "output_tokens": 684,
+  "cost_usd": 0.0493071,
+  "latency_s": 5.4167896249564365
+ },
+ "response": {
+  "question_id": "Q007",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych kwoty stawki godzinowej operatora prasy. Regulamin wynagradzania mówi, że stawki nie są w nim drukowane [S5]. Stawki grup zaszeregowania (G1–G8) są w Taryfikatorze, który ma ograniczony dostęp i jest w Dziale Kadr i Płac [S5]. Własną stawkę znajdziesz w umowie o pracę lub w aneksie. Pytania o swoją stawkę zadaj w Dziale Kadr i Płac [S5]. Jeśli chcesz, przekażę to pytanie do HR.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu. Stawki nie są drukowane w Regulaminie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The hourly rate amount for a press operator (the Taryfikator stawek zaszeregowania) is not in the available documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate amount for a press operator (the Taryfikator stawek zaszeregowania) is not in the available documents.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.5877
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.5639
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5352
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.5344
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.5314
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12871,
+   "output_tokens": 684,
+   "cost_usd": 0.0493071,
+   "model_latency_s": 5.417
+  },
+  "latency_s": 5.418,
+  "model_action": "abstain"
+ }
+}

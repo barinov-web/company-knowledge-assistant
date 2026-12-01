@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer never gives the 8% bonus amount, which is a required fact; everything else is correct and supported."
+ },
+ "usage": {
+  "input_tokens": 12853,
+  "output_tokens": 518,
+  "cost_usd": 0.1036132,
+  "latency_s": 6.005261333019007
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "No. The documents don't mention a paper form signed by the plant manager. Overtime is recorded in e-Kadry. The person who gives the order can give it verbally on the shift, and they must record it in e-Kadry on the day of work [S2]. The shift master enters the hours in e-Kadry the same day [S4]. A department manager's consent is only needed for overtime over 2 hours or on a day off, and it is noted in the e-Kadry entry [S4]. You can see your overtime in e-Kadry. If an entry is wrong, tell your shift master on the same or next working day [S4].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Polecenie może być wydane ustnie na zmianie. Osoba wydająca polecenie rejestruje je w e-Kadry w dniu pracy"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Mistrz zmiany zapisuje godziny nadliczbowe w e-Kadry tego samego dnia, w którym zostały wykonane."
+   },
+   {
+    "source_id": "S4",
+    "quote": "lub zgodę kierownika działu przy nadgodzinach powyżej 2 godzin lub w dzień wolny"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Jeśli wpis jest błędny, zgłasza to mistrzowi zmiany tego samego lub następnego dnia pracy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12895,
+  "output_tokens": 616,
+  "cost_usd": 0.0487231,
+  "latency_s": 4.9368010420002975
+ },
+ "response": {
+  "question_id": "Q182",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "No. The documents don't mention a paper form signed by the plant manager. Overtime is recorded in e-Kadry. The person who gives the order can give it verbally on the shift, and they must record it in e-Kadry on the day of work [S2]. The shift master enters the hours in e-Kadry the same day [S4]. A department manager's consent is only needed for overtime over 2 hours or on a day off, and it is noted in the e-Kadry entry [S4]. You can see your overtime in e-Kadry. If an entry is wrong, tell your shift master on the same or next working day [S4].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "quote": "Polecenie może być wydane ustnie na zmianie. Osoba wydająca polecenie rejestruje je w e-Kadry w dniu pracy",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 1. Zasady ogólne i polecenie (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "quote": "Mistrz zmiany zapisuje godziny nadliczbowe w e-Kadry tego samego dnia, w którym zostały wykonane.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 3. Ewidencja nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "quote": "lub zgodę kierownika działu przy nadgodzinach powyżej 2 godzin lub w dzień wolny",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 3. Ewidencja nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "quote": "Jeśli wpis jest błędny, zgłasza to mistrzowi zmiany tego samego lub następnego dnia pracy.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 3. Ewidencja nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.4948
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.4939
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "dense": 0.4858
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.4814
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "dense": 0.4782
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12895,
+   "output_tokens": 616,
+   "cost_usd": 0.0487231,
+   "model_latency_s": 4.937
+  },
+  "latency_s": 4.938,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Żeby jeździć wózkiem widłowym, potrzebujesz uprawnień UDT i ważnych badań lekarskich [S3]. Wózkiem kieruje tylko pracownik, który ma oba te dokumenty [S1]. Na terenie zakładu wózek nie może jechać szybciej niż 10 km/h [S1]. Jak zdobyć pierwsze uprawnienia, dokumenty nie opisują. Zapytaj Służbę BHP, wewnętrzny 300. Pytania o badania lekarskie kieruj do Działu Kadr i Płac [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Obsługa wózków widłowych i suwnic wymaga uprawnień wydanych przez Urząd Dozoru Technicznego (UDT) oraz ważnych badań lekarskich."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wózkiem kieruje tylko pracownik z ważnymi uprawnieniami (UDT) i orzeczeniem lekarskim."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Prędkość wózków na terenie zakładu nie przekracza 10 km/h"
+   },
+   {
+    "source_id": "S3",
+    "quote": "pytania o badania lekarskie do Działu Kadr i Płac"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe how a new employee gets the first UDT permit or what the steps are."
+ },
+ "usage": {
+  "input_tokens": 12428,
+  "output_tokens": 1829,
+  "cost_usd": 0.00296081,
+  "latency_s": 8.684607041999698
+ },
+ "response": {
+  "question_id": "Q081",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Żeby jeździć wózkiem widłowym, potrzebujesz uprawnień UDT i ważnych badań lekarskich [S3]. Wózkiem kieruje tylko pracownik, który ma oba te dokumenty [S1]. Na terenie zakładu wózek nie może jechać szybciej niż 10 km/h [S1]. Jak zdobyć pierwsze uprawnienia, dokumenty nie opisują. Zapytaj Służbę BHP, wewnętrzny 300. Pytania o badania lekarskie kieruj do Działu Kadr i Płac [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "PROG-SZK@2.0#8",
+    "quote": "Obsługa wózków widłowych i suwnic wymaga uprawnień wydanych przez Urząd Dozoru Technicznego (UDT) oraz ważnych badań lekarskich.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 8. Uprawnienia UDT i szkolenia dodatkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#5",
+    "quote": "Wózkiem kieruje tylko pracownik z ważnymi uprawnieniami (UDT) i orzeczeniem lekarskim.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 5. Ruch wózków i komunikacja piesza (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#5",
+    "quote": "Prędkość wózków na terenie zakładu nie przekracza 10 km/h",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 5. Ruch wózków i komunikacja piesza (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROG-SZK@2.0#8",
+    "quote": "pytania o badania lekarskie do Działu Kadr i Płac",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 8. Uprawnienia UDT i szkolenia dodatkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe how a new employee gets the first UDT permit or what the steps are.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#5",
+    "dense": 0.5784
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.5421
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "dense": 0.535
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.5272
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#6",
+    "dense": 0.5133
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12428,
+   "output_tokens": 1829,
+   "cost_usd": 0.00296081,
+   "model_latency_s": 8.685
+  },
+  "latency_s": 8.686,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I can't change your shift myself. Only a person can decide this. The shift master (mistrz zmiany) can change a published schedule, with the department manager's consent. They must tell you at least 3 days in advance in e-Kadry [S3]. The normal rotation goes I → II → III, and the shift changes at the start of the work week [S1]. Another option is a swap with a colleague. You both confirm the request in e-Kadry at least 24 hours before the shift, and the shift master approves it [S2]. The swap must keep the 11-hour daily rest [S2]. HR and your shift master will handle your request.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Opublikowany harmonogram może zmienić tylko mistrz zmiany, za zgodą kierownika działu."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zmiana wymaga powiadomienia pracownika z wyprzedzeniem co najmniej 3 dni. Powiadomienie jest wpisywane w e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "zmiana I, potem II, potem III, potem znów I (I → II → III)"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zmiana zmiany następuje na początku tygodnia pracy, po tygodniowym odpoczynku"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wniosek o zamianę zmiany składa się w e-Kadry co najmniej 24 godziny przed rozpoczęciem zmiany, której dotyczy zamiana."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami (każdy potwierdza wniosek w e-Kadry), oraz zatwierdzenia przez mistrza zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zamiana musi zachować odpoczynek dobowy 11 godzin dla obu pracowników."
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "The employee asks to change their own shift, which only the shift master with the department manager's consent can decide."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12529,
+  "output_tokens": 847,
+  "cost_usd": 0.0495691,
+  "latency_s": 6.005411957972683
+ },
+ "response": {
+  "question_id": "Q066",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I can't change your shift myself. Only a person can decide this. The shift master (mistrz zmiany) can change a published schedule, with the department manager's consent. They must tell you at least 3 days in advance in e-Kadry [S3]. The normal rotation goes I → II → III, and the shift changes at the start of the work week [S1]. Another option is a swap with a colleague. You both confirm the request in e-Kadry at least 24 hours before the shift, and the shift master approves it [S2]. The swap must keep the 11-hour daily rest [S2]. HR and your shift master will handle your request.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#4",
+    "quote": "Opublikowany harmonogram może zmienić tylko mistrz zmiany, za zgodą kierownika działu.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 4. Zmiany w opublikowanym harmonogramie (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#4",
+    "quote": "Zmiana wymaga powiadomienia pracownika z wyprzedzeniem co najmniej 3 dni. Powiadomienie jest wpisywane w e-Kadry.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 4. Zmiany w opublikowanym harmonogramie (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#2",
+    "quote": "zmiana I, potem II, potem III, potem znów I (I → II → III)",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 2. Rotacja zmian (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#2",
+    "quote": "Zmiana zmiany następuje na początku tygodnia pracy, po tygodniowym odpoczynku",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 2. Rotacja zmian (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Wniosek o zamianę zmiany składa się w e-Kadry co najmniej 24 godziny przed rozpoczęciem zmiany, której dotyczy zamiana.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami (każdy potwierdza wniosek w e-Kadry), oraz zatwierdzenia przez mistrza zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana musi zachować odpoczynek dobowy 11 godzin dla obu pracowników.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "The employee asks to change their own shift, which only the shift master with the department manager's consent can decide.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.5978
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.5771
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.556
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5536
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5517
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12529,
+   "output_tokens": 847,
+   "cost_usd": 0.0495691,
+   "model_latency_s": 6.005
+  },
+  "latency_s": 6.007,
+  "model_action": "escalate"
+ }
+}

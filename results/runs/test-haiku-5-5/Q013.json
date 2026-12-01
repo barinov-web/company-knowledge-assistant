@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Zgłoś to mistrzowi zmiany przed wejściem na halę. Mistrz wpisze Twoje wejście i wyjście do e-Kadry przed końcem tej samej zmiany. Ten wpis zastępuje brakujące odbicia tylko za ten jeden dzień. Jeśli zapominasz kartę kilka razy w miesiącu, mistrz może o tym z Tobą porozmawiać.",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Jeśli pracownik zapomniał karty RCP, zgłasza to mistrzowi zmiany przed wejściem na halę."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Mistrz zmiany wpisuje godzinę wejścia i wyjścia pracownika w e-Kadry przed końcem tej samej zmiany."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Wpis mistrza zastępuje brakujące odbicia tylko za ten jeden dzień."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Zapominanie karty kilka razy w miesiącu może być omawiane z pracownikiem przez mistrza."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12369,
+  "output_tokens": 1569,
+  "cost_usd": 0.0028190100000000003,
+  "latency_s": 7.708260792016517
+ },
+ "response": {
+  "question_id": "Q013",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Zgłoś to mistrzowi zmiany przed wejściem na halę. Mistrz wpisze Twoje wejście i wyjście do e-Kadry przed końcem tej samej zmiany. Ten wpis zastępuje brakujące odbicia tylko za ten jeden dzień. Jeśli zapominasz kartę kilka razy w miesiącu, mistrz może o tym z Tobą porozmawiać.",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Jeśli pracownik zapomniał karty RCP, zgłasza to mistrzowi zmiany przed wejściem na halę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Mistrz zmiany wpisuje godzinę wejścia i wyjścia pracownika w e-Kadry przed końcem tej samej zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Wpis mistrza zastępuje brakujące odbicia tylko za ten jeden dzień.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Zapominanie karty kilka razy w miesiącu może być omawiane z pracownikiem przez mistrza.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.6657
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "dense": 0.6652
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.6571
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.6528
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.62
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12369,
+   "output_tokens": 1569,
+   "cost_usd": 0.0028190100000000003,
+   "model_latency_s": 7.708
+  },
+  "latency_s": 7.71,
+  "model_action": "answer"
+ }
+}

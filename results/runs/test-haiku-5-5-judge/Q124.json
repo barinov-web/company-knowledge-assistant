@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out that the restart must follow the start-up checklist (SOP-LINIA / § 2 list) once the cause is removed."
+ },
+ "usage": {
+  "input_tokens": 12841,
+  "output_tokens": 789,
+  "cost_usd": 0.1089372,
+  "latency_s": 8.050580041017383
+ }
+}

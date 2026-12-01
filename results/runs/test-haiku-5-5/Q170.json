@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Ні, папір нести не потрібно. Лікар виписує електронний L4 (e-ZLA), і він автоматично потрапляє до відділу кадрів і оплати праці (Dział Kadr i Płac) [S5]. Майстру друк також не потрібен, він бачить у e-Kadry лише дати вашої відсутності [S1]. Щоб перевірити, що все записано, відкрийте e-Kadry, розділ «Moje nieobecności». Якщо запису немає після 2 робочих днів, повідомте відділ кадрів і оплати праці [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie musi dostarczać wydruku e-ZLA ani przesyłać go mistrzowi."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany widzi w e-Kadry wyłącznie daty nieobecności."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik sprawdza w e-Kadry"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Brak zapisu po 2 dniach roboczych zgłasza do Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S5",
+    "quote": "pracownik nie dostarcza papierowego dokumentu"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12859,
+  "output_tokens": 1585,
+  "cost_usd": 0.00292501,
+  "latency_s": 7.611677250009961
+ },
+ "response": {
+  "question_id": "Q170",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Ні, папір нести не потрібно. Лікар виписує електронний L4 (e-ZLA), і він автоматично потрапляє до відділу кадрів і оплати праці (Dział Kadr i Płac) [S5]. Майстру друк також не потрібен, він бачить у e-Kadry лише дати вашої відсутності [S1]. Щоб перевірити, що все записано, відкрийте e-Kadry, розділ «Moje nieobecności». Якщо запису немає після 2 робочих днів, повідомте відділ кадрів і оплати праці [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#3",
+    "quote": "Pracownik nie musi dostarczać wydruku e-ZLA ani przesyłać go mistrzowi.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 3. e-ZLA i dokumenty (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#3",
+    "quote": "Mistrz zmiany widzi w e-Kadry wyłącznie daty nieobecności.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 3. e-ZLA i dokumenty (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#3",
+    "quote": "Pracownik sprawdza w e-Kadry",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 3. e-ZLA i dokumenty (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#3",
+    "quote": "Brak zapisu po 2 dniach roboczych zgłasza do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 3. e-ZLA i dokumenty (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "pracownik nie dostarcza papierowego dokumentu",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#3",
+    "dense": 0.5881
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "dense": 0.5251
+   },
+   {
+    "chunk_id": "RODO-AI@1.1#4",
+    "dense": 0.5203
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.5145
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5138
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12859,
+   "output_tokens": 1585,
+   "cost_usd": 0.00292501,
+   "model_latency_s": 7.612
+  },
+  "latency_s": 7.614,
+  "model_action": "answer"
+ }
+}

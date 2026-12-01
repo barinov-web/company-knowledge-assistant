@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "W Z1 Wrocław miejsce zbiórki to parking P2 [S1]. Przerwij pracę, wyłącz maszynę, jeśli możesz to zrobić bezpiecznie, i wyjdź oznaczonymi drogami ewakuacyjnymi. Nie wracaj po rzeczy osobiste [S1]. Nie opuszczaj miejsca zbiórki bez zgody mistrza [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "w Z1 Wrocław parking P2"
+   },
+   {
+    "source_id": "S1",
+    "quote": "opuszcza halę oznaczonymi drogami ewakuacyjnymi. Nie korzysta z wind i nie wraca po rzeczy osobiste."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie opuszcza miejsca zbiórki bez zgody mistrza."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12109,
+  "output_tokens": 471,
+  "cost_usd": 0.0441291,
+  "latency_s": 4.157874041993637
+ },
+ "response": {
+  "question_id": "Q176",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "W Z1 Wrocław miejsce zbiórki to parking P2 [S1]. Przerwij pracę, wyłącz maszynę, jeśli możesz to zrobić bezpiecznie, i wyjdź oznaczonymi drogami ewakuacyjnymi. Nie wracaj po rzeczy osobiste [S1]. Nie opuszczaj miejsca zbiórki bez zgody mistrza [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#8",
+    "quote": "w Z1 Wrocław parking P2",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 8. Pożar i ewakuacja (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#8",
+    "quote": "opuszcza halę oznaczonymi drogami ewakuacyjnymi. Nie korzysta z wind i nie wraca po rzeczy osobiste.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 8. Pożar i ewakuacja (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#8",
+    "quote": "Pracownik nie opuszcza miejsca zbiórki bez zgody mistrza.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 8. Pożar i ewakuacja (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#8",
+    "dense": 0.5855
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5228
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.5151
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5137
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.5046
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12109,
+   "output_tokens": 471,
+   "cost_usd": 0.0441291,
+   "model_latency_s": 4.158
+  },
+  "latency_s": 4.159,
+  "model_action": "answer"
+ }
+}

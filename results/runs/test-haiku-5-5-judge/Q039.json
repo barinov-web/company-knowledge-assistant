@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Minor gaps only: the answer omits the HR phone extensions, citation 0 quotes only the night-shift line and not the overtime ban, and the gloss \"відділ кадрів і płac\" leaves a Polish word untranslated."
+ },
+ "usage": {
+  "input_tokens": 12316,
+  "output_tokens": 749,
+  "cost_usd": 0.10393720000000001,
+  "latency_s": 7.998620334023144
+ }
+}

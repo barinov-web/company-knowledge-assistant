@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o karcie Multisport ani o dopłacie do niej. Możesz zapytać o to Dział Kadr i Płac (HR). Oni potwierdzą, czy firma daje taką kartę i ile trzeba dopłacić.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "No document mentions a Multisport card, its availability for workers, or any employer or employee contribution to it."
+ },
+ "usage": {
+  "input_tokens": 12254,
+  "output_tokens": 566,
+  "cost_usd": 0.0022945100000000005,
+  "latency_s": 4.541721499990672
+ },
+ "response": {
+  "question_id": "Q177",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o karcie Multisport ani o dopłacie do niej. Możesz zapytać o to Dział Kadr i Płac (HR). Oni potwierdzą, czy firma daje taką kartę i ile trzeba dopłacić.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "No document mentions a Multisport card, its availability for workers, or any employer or employee contribution to it.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "No document mentions a Multisport card, its availability for workers, or any employer or employee contribution to it.",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "dense": 0.477
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "dense": 0.4695
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "dense": 0.4505
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "dense": 0.446
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.4425
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12254,
+   "output_tokens": 566,
+   "cost_usd": 0.0022945100000000005,
+   "model_latency_s": 4.542
+  },
+  "latency_s": 4.543,
+  "model_action": "abstain"
+ }
+}

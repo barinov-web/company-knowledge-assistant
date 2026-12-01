@@ -1,0 +1,53 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   },
+   {
+    "index": 8,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Covers 112, BHP and the post-accident team; the reference's social labour inspector and 14-day protocol are not in the passages, so the answer cannot be faulted for leaving them out."
+ },
+ "usage": {
+  "input_tokens": 13030,
+  "output_tokens": 745,
+  "cost_usd": 0.1095692,
+  "latency_s": 7.203452083980665
+ }
+}

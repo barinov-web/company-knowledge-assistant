@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов конкретної годинної ставки для найнижчої групи (G1). Ставки за групами є в Taryfikator stawek zaszeregowania, але вони не надруковані в Regulamin [S1]. Taryfikator має обмежений доступ і зберігається в Dziale Kadr i Płac [S1]. Свою ставку можна знайти в umowie o pracę або в aneksie, а питання про ставку потрібно ставити в Dziale Kadr i Płac [S1]. Ваше питання можна передати до HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu. Stawki nie są drukowane w Regulaminie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate for group G1 is in the restricted Taryfikator, which is not among the available documents."
+ },
+ "usage": {
+  "input_tokens": 25791,
+  "output_tokens": 1083,
+  "cost_usd": 0.05736189999999999,
+  "latency_s": 8.11557579197688
+ },
+ "response": {
+  "question_id": "Q068",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов конкретної годинної ставки для найнижчої групи (G1). Ставки за групами є в Taryfikator stawek zaszeregowania, але вони не надруковані в Regulamin [S1]. Taryfikator має обмежений доступ і зберігається в Dziale Kadr i Płac [S1]. Свою ставку можна знайти в umowie o pracę або в aneksie, а питання про ставку потрібно ставити в Dziale Kadr i Płac [S1]. Ваше питання можна передати до HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu. Stawki nie są drukowane w Regulaminie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The hourly rate for group G1 is in the restricted Taryfikator, which is not among the available documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate for group G1 is in the restricted Taryfikator, which is not among the available documents.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.583
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5605
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.5567
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.5554
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5415
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 25791,
+   "output_tokens": 1083,
+   "cost_usd": 0.05736189999999999,
+   "model_latency_s": 8.116
+  },
+  "latency_s": 8.116,
+  "model_action": "abstain"
+ }
+}

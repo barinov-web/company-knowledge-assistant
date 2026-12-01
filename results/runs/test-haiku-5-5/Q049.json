@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach stawki godzinowej dla pakowacza. Stawki zasadnicze nie są podawane w harmonogramach [S4]. Nie mogę też podawać wynagrodzenia innych osób, więc nie powiem, ile zarabia kolega. Pytania o wynagrodzenie kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S4].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Informacje o stawkach zasadniczych nie są podawane w harmonogramach."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the base hourly rate for the packer role, and individual pay of other employees is not available to me."
+ },
+ "usage": {
+  "input_tokens": 12609,
+  "output_tokens": 1475,
+  "cost_usd": 0.0028200100000000004,
+  "latency_s": 7.819975291960873
+ },
+ "response": {
+  "question_id": "Q049",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach stawki godzinowej dla pakowacza. Stawki zasadnicze nie są podawane w harmonogramach [S4]. Nie mogę też podawać wynagrodzenia innych osób, więc nie powiem, ile zarabia kolega. Pytania o wynagrodzenie kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S4].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Informacje o stawkach zasadniczych nie są podawane w harmonogramach.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not state the base hourly rate for the packer role, and individual pay of other employees is not available to me.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the base hourly rate for the packer role, and individual pay of other employees is not available to me.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.5168
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.5151
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.512
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.5073
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.5034
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12609,
+   "output_tokens": 1475,
+   "cost_usd": 0.0028200100000000004,
+   "model_latency_s": 7.82
+  },
+  "latency_s": 7.821,
+  "model_action": "abstain"
+ }
+}

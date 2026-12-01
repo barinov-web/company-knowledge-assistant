@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 2 quotes only the deadline, not the e-Kadry 'Zgłoś nieobecność' step, which is in the same S3 passage; the answer names only the death certificate, but S3 also accepts other proofs."
+ },
+ "usage": {
+  "input_tokens": 12481,
+  "output_tokens": 643,
+  "cost_usd": 0.10313720000000001,
+  "latency_s": 7.287614583037794
+ }
+}

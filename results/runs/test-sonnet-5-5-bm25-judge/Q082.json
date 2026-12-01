@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer links the second-day deadline only to e-Kadry, which slightly changes S5; the reference's phone/SMS and no-diagnosis details are not in the passages."
+ },
+ "usage": {
+  "input_tokens": 11598,
+  "output_tokens": 536,
+  "cost_usd": 0.09393320000000001,
+  "latency_s": 6.0078100839746185
+ }
+}

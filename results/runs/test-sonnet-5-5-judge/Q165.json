@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": false
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 2 misquotes S2 ('Pracownik pracownik zgłasza…') and does not cover the same-day e-Kadry entry it is attached to."
+ },
+ "usage": {
+  "input_tokens": 12158,
+  "output_tokens": 979,
+  "cost_usd": 0.10727320000000001,
+  "latency_s": 10.065187375003006
+ }
+}

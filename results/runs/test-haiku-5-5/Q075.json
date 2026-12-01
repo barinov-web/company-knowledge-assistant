@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach zasad oceny okresowej w listopadzie ani informacji, ile procent waży jakość w takiej ocenie. Znalazłem zasady premii jakościowej, którą ustala się co miesiąc. Może ona wynosić od 0% do 10% wynagrodzenia zasadniczego za dany miesiąc [S1]. Wysokość ustala kierownik działu na podstawie wyników jakości zespołu i linii, np. poziomu braków, reklamacji wewnętrznych i zewnętrznych oraz zgodności z instrukcjami [S1]. Mistrz zmiany tylko przekazuje dane i nie decyduje o wysokości premii [S1]. Możesz zapytać kierownika działu lub Dział Kadr i Płac o podstawę premii za dany miesiąc [S1]. Pytanie o ocenę okresową przekaż do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może otrzymać premię jakościową w wysokości od 0% do 10% wynagrodzenia zasadniczego za dany miesiąc."
+   },
+   {
+    "source_id": "S1",
+    "quote": "poziom braków, reklamacje wewnętrzne i zewnętrzne, zgodność z instrukcjami"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany przekazuje kierownikowi działu dane do oceny, ale nie decyduje o wysokości premii."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może zapytać kierownika działu lub Dział Kadr i Płac o podstawę ustalenia jego premii za dany miesiąc."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe a periodic evaluation (ocena okresowa) for November or a percentage weight for quality in such an evaluation."
+ },
+ "usage": {
+  "input_tokens": 12320,
+  "output_tokens": 2311,
+  "cost_usd": 0.00318021,
+  "latency_s": 10.792519042035565
+ },
+ "response": {
+  "question_id": "Q075",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach zasad oceny okresowej w listopadzie ani informacji, ile procent waży jakość w takiej ocenie. Znalazłem zasady premii jakościowej, którą ustala się co miesiąc. Może ona wynosić od 0% do 10% wynagrodzenia zasadniczego za dany miesiąc [S1]. Wysokość ustala kierownik działu na podstawie wyników jakości zespołu i linii, np. poziomu braków, reklamacji wewnętrznych i zewnętrznych oraz zgodności z instrukcjami [S1]. Mistrz zmiany tylko przekazuje dane i nie decyduje o wysokości premii [S1]. Możesz zapytać kierownika działu lub Dział Kadr i Płac o podstawę premii za dany miesiąc [S1]. Pytanie o ocenę okresową przekaż do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#4",
+    "quote": "Pracownik może otrzymać premię jakościową w wysokości od 0% do 10% wynagrodzenia zasadniczego za dany miesiąc.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 4. Premia jakościowa (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#4",
+    "quote": "poziom braków, reklamacje wewnętrzne i zewnętrzne, zgodność z instrukcjami",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 4. Premia jakościowa (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#4",
+    "quote": "Mistrz zmiany przekazuje kierownikowi działu dane do oceny, ale nie decyduje o wysokości premii.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 4. Premia jakościowa (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#4",
+    "quote": "Pracownik może zapytać kierownika działu lub Dział Kadr i Płac o podstawę ustalenia jego premii za dany miesiąc.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 4. Premia jakościowa (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not describe a periodic evaluation (ocena okresowa) for November or a percentage weight for quality in such an evaluation.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe a periodic evaluation (ocena okresowa) for November or a percentage weight for quality in such an evaluation.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "dense": 0.557
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#3",
+    "dense": 0.4448
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.4368
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#9",
+    "dense": 0.4232
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "dense": 0.4184
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12320,
+   "output_tokens": 2311,
+   "cost_usd": 0.00318021,
+   "model_latency_s": 10.793
+  },
+  "latency_s": 10.794,
+  "model_action": "abstain"
+ }
+}

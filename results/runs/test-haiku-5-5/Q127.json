@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "W pierwszym dniu pracy zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac. W Zakładzie 1 (Wrocław) biuro jest w budynku A, a w Zakładzie 2 (Legnica) i Zakładzie 3 (Oleśnica) pokój Działu Kadr i Płac jest przy bramie wjazdowej. Zabierz ze sobą dokument tożsamości, numer rachunku bankowego, na który ma być wypłacane wynagrodzenie, i ważne orzeczenie lekarskie z badań wstępnych. Bez ważnego orzeczenia nie można Cię dopuścić do pracy, a jeśli nie masz skierowania na badania wstępne, Dział Kadr i Płac wystawi je przed pierwszym dniem. Jeśli Twoja zmiana zaczyna się później niż o 7:00, po formalnościach przechodzisz na zmianę według ustaleń z mistrzem zmiany.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac"
+   },
+   {
+    "source_id": "S1",
+    "quote": "W Zakładzie 1 (Z1, Wrocław) biuro znajduje się w budynku A."
+   },
+   {
+    "source_id": "S1",
+    "quote": "pokój Działu Kadr i Płac jest przy bramie wjazdowej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "dokument tożsamości,"
+   },
+   {
+    "source_id": "S1",
+    "quote": "numer rachunku bankowego, na który ma być wypłacane wynagrodzenie,"
+   },
+   {
+    "source_id": "S1",
+    "quote": "ważne orzeczenie lekarskie z badań wstępnych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Bez ważnego orzeczenia lekarskiego nie możemy dopuścić Cię do pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli nie masz jeszcze skierowania na badania wstępne, Dział Kadr i Płac wystawi je przed pierwszym dniem pracy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli Twoja zmiana zaczyna się później niż o 7:00"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12666,
+  "output_tokens": 2798,
+  "cost_usd": 0.00349291,
+  "latency_s": 12.490743707981892
+ },
+ "response": {
+  "question_id": "Q127",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "W pierwszym dniu pracy zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac. W Zakładzie 1 (Wrocław) biuro jest w budynku A, a w Zakładzie 2 (Legnica) i Zakładzie 3 (Oleśnica) pokój Działu Kadr i Płac jest przy bramie wjazdowej. Zabierz ze sobą dokument tożsamości, numer rachunku bankowego, na który ma być wypłacane wynagrodzenie, i ważne orzeczenie lekarskie z badań wstępnych. Bez ważnego orzeczenia nie można Cię dopuścić do pracy, a jeśli nie masz skierowania na badania wstępne, Dział Kadr i Płac wystawi je przed pierwszym dniem. Jeśli Twoja zmiana zaczyna się później niż o 7:00, po formalnościach przechodzisz na zmianę według ustaleń z mistrzem zmiany.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "W Zakładzie 1 (Z1, Wrocław) biuro znajduje się w budynku A.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "pokój Działu Kadr i Płac jest przy bramie wjazdowej",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "dokument tożsamości,",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "numer rachunku bankowego, na który ma być wypłacane wynagrodzenie,",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "ważne orzeczenie lekarskie z badań wstępnych.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "Bez ważnego orzeczenia lekarskiego nie możemy dopuścić Cię do pracy",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "Jeżeli nie masz jeszcze skierowania na badania wstępne, Dział Kadr i Płac wystawi je przed pierwszym dniem pracy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "Jeżeli Twoja zmiana zaczyna się później niż o 7:00",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "dense": 0.7307
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "dense": 0.7095
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.669
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.6595
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "dense": 0.5695
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12666,
+   "output_tokens": 2798,
+   "cost_usd": 0.00349291,
+   "model_latency_s": 12.491
+  },
+  "latency_s": 12.493,
+  "model_action": "answer"
+ }
+}

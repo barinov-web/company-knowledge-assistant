@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Za polecenie nowego pracownika dostaniesz jednorazową premię 1 000 zł brutto [S1]. Premia przysługuje po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy [S1]. Wypłacą ją z najbliższym wynagrodzeniem po upływie tych 3 miesięcy [S1]. Wynagrodzenie jest wypłacane 8. dnia każdego miesiąca za miesiąc poprzedni [S5]. Pamiętaj: polecenie zgłoś do Działu Kadr i Płac przed podpisaniem umowy przez kandydata, bo późniejsze zgłoszenie nie uprawnia do premii [S1]. Musisz też być zatrudniony w dniu wypłaty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który poleci spółce nową osobę do pracy, otrzymuje jednorazową premię w wysokości 1 000 zł brutto."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Premia przysługuje po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy w spółce."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Premia jest wypłacana z najbliższym wynagrodzeniem po upływie tych 3 miesięcy."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracownik zgłasza do Działu Kadr i Płac przed podpisaniem umowy przez kandydata. Polecenie zgłoszone później nie uprawnia do premii."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Premia przysługuje, jeżeli polecający jest zatrudniony w dniu wypłaty."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12132,
+  "output_tokens": 847,
+  "cost_usd": 0.0479811,
+  "latency_s": 5.430086124979425
+ },
+ "response": {
+  "question_id": "Q077",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Za polecenie nowego pracownika dostaniesz jednorazową premię 1 000 zł brutto [S1]. Premia przysługuje po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy [S1]. Wypłacą ją z najbliższym wynagrodzeniem po upływie tych 3 miesięcy [S1]. Wynagrodzenie jest wypłacane 8. dnia każdego miesiąca za miesiąc poprzedni [S5]. Pamiętaj: polecenie zgłoś do Działu Kadr i Płac przed podpisaniem umowy przez kandydata, bo późniejsze zgłoszenie nie uprawnia do premii [S1]. Musisz też być zatrudniony w dniu wypłaty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Pracownik, który poleci spółce nową osobę do pracy, otrzymuje jednorazową premię w wysokości 1 000 zł brutto.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Premia przysługuje po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy w spółce.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Premia jest wypłacana z najbliższym wynagrodzeniem po upływie tych 3 miesięcy.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#8",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 8. Termin i sposób wypłaty (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Polecenie pracownik zgłasza do Działu Kadr i Płac przed podpisaniem umowy przez kandydata. Polecenie zgłoszone później nie uprawnia do premii.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Premia przysługuje, jeżeli polecający jest zatrudniony w dniu wypłaty.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "dense": 0.7551
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5731
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5544
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.5537
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#8",
+    "dense": 0.5496
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12132,
+   "output_tokens": 847,
+   "cost_usd": 0.0479811,
+   "model_latency_s": 5.43
+  },
+  "latency_s": 5.432,
+  "model_action": "answer"
+ }
+}

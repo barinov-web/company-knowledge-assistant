@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer covers picking up the print with the RCP card and the 24-hour removal, but it only implies the step of sending the document to the shared queue."
+ },
+ "usage": {
+  "input_tokens": 11741,
+  "output_tokens": 588,
+  "cost_usd": 0.0961172,
+  "latency_s": 6.399549541005399
+ }
+}

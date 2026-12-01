@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o zwrocie kosztów paliwa za dojazd własnym autem do Z3. Dokumenty mówią tylko, że autobus W1 jest bezpłatny, ale do Z2 i Z3 nie dojeżdża [S1]. Wjazd na parking P1 jest bezpłatny [S3]. Pytanie o zwrot za paliwo możesz przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Do Z2 i Z3 autobus W1 nie dojeżdża."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Wjazd na parking P1 jest bezpłatny."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on fuel or commuting cost reimbursement for employees driving their own car to Z3."
+ },
+ "usage": {
+  "input_tokens": 11754,
+  "output_tokens": 442,
+  "cost_usd": 0.0424191,
+  "latency_s": 5.226828166982159
+ },
+ "response": {
+  "question_id": "Q102",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o zwrocie kosztów paliwa za dojazd własnym autem do Z3. Dokumenty mówią tylko, że autobus W1 jest bezpłatny, ale do Z2 i Z3 nie dojeżdża [S1]. Wjazd na parking P1 jest bezpłatny [S3]. Pytanie o zwrot za paliwo możesz przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "quote": "Do Z2 i Z3 autobus W1 nie dojeżdża.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 2. Czy kursuje autobus do zakładu i o której godzinie? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Wjazd na parking P1 jest bezpłatny.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no rule on fuel or commuting cost reimbursement for employees driving their own car to Z3.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on fuel or commuting cost reimbursement for employees driving their own car to Z3.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.5829
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5515
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.5266
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.5084
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.4915
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11754,
+   "output_tokens": 442,
+   "cost_usd": 0.0424191,
+   "model_latency_s": 5.227
+  },
+  "latency_s": 5.228,
+  "model_action": "abstain"
+ }
+}

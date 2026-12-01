@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly sends the case to HR but leaves out the written request and the 5-working-day reply time from the reference; neither is in the passages."
+ },
+ "usage": {
+  "input_tokens": 11851,
+  "output_tokens": 370,
+  "cost_usd": 0.0926372,
+  "latency_s": 4.589241624984425
+ }
+}

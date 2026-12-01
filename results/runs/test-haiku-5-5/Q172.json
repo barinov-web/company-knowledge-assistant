@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Najpierw wyślij dokument na wspólną kolejkę wydruku [S1]. Potem podejdź do dowolnej drukarki w biurze i przyłóż kartę RCP do czytnika, żeby odebrać wydruk [S1]. Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach [S1]. Nie zostawiaj wydruków z danymi osobowymi w drukarce.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dokument wysyłasz na wspólną kolejkę wydruku"
+   },
+   {
+    "source_id": "S1",
+    "quote": "odbierasz go przy dowolnej drukarce, przykładając kartę RCP do czytnika"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12341,
+  "output_tokens": 1263,
+  "cost_usd": 0.00266041,
+  "latency_s": 6.478483666025568
+ },
+ "response": {
+  "question_id": "Q172",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Najpierw wyślij dokument na wspólną kolejkę wydruku [S1]. Potem podejdź do dowolnej drukarki w biurze i przyłóż kartę RCP do czytnika, żeby odebrać wydruk [S1]. Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach [S1]. Nie zostawiaj wydruków z danymi osobowymi w drukarce.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "Dokument wysyłasz na wspólną kolejkę wydruku",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "odbierasz go przy dowolnej drukarce, przykładając kartę RCP do czytnika",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "dense": 0.7725
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.4977
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4924
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.4918
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.4852
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12341,
+   "output_tokens": 1263,
+   "cost_usd": 0.00266041,
+   "model_latency_s": 6.478
+  },
+  "latency_s": 6.48,
+  "model_action": "answer"
+ }
+}

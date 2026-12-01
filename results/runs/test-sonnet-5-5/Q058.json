@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Grafik na kolejny miesiąc publikuje się w praktyce do 20. dnia miesiąca poprzedniego [S1]. Zobaczysz go w e-Kadry w zakładce „Mój harmonogram\" [S1]. Jest też wywieszony w szatniach i przy wejściu na hale [S1]. Sprawdź swój grafik w dniu publikacji. Jeśli widzisz błąd, zgłoś go mistrzowi zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W praktyce spółki harmonogram na kolejny miesiąc publikuje się do 20. dnia miesiąca poprzedzającego."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Harmonogram jest publikowany w e-Kadry w zakładce „Mój harmonogram\" oraz wywieszany w szatniach i przy wejściu na hale."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik sprawdza swój harmonogram w e-Kadry w dniu publikacji. Błędy w harmonogramie (np. brak odpoczynku 11 godzin) zgłasza mistrzowi zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12599,
+  "output_tokens": 570,
+  "cost_usd": 0.0470791,
+  "latency_s": 4.782853416982107
+ },
+ "response": {
+  "question_id": "Q058",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Grafik na kolejny miesiąc publikuje się w praktyce do 20. dnia miesiąca poprzedniego [S1]. Zobaczysz go w e-Kadry w zakładce „Mój harmonogram\" [S1]. Jest też wywieszony w szatniach i przy wejściu na hale [S1]. Sprawdź swój grafik w dniu publikacji. Jeśli widzisz błąd, zgłoś go mistrzowi zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "W praktyce spółki harmonogram na kolejny miesiąc publikuje się do 20. dnia miesiąca poprzedzającego.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "Harmonogram jest publikowany w e-Kadry w zakładce „Mój harmonogram\" oraz wywieszany w szatniach i przy wejściu na hale.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "Pracownik sprawdza swój harmonogram w e-Kadry w dniu publikacji. Błędy w harmonogramie (np. brak odpoczynku 11 godzin) zgłasza mistrzowi zmiany.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#3",
+    "dense": 0.4859
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.4756
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.4679
+   },
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.4658
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.4624
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12599,
+   "output_tokens": 570,
+   "cost_usd": 0.0470791,
+   "model_latency_s": 4.783
+  },
+  "latency_s": 4.784,
+  "model_action": "answer"
+ }
+}

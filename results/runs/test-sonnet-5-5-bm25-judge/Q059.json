@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The answer correctly sends the case to HR and gives no medical advice, but it does not mention the occupational doctor, which the reference requires."
+ },
+ "usage": {
+  "input_tokens": 10466,
+  "output_tokens": 301,
+  "cost_usd": 0.0801772,
+  "latency_s": 3.907367540989071
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o grupowym ubezpieczeniu na życie ani o prywatnej opiece medycznej typu Medicover. Mogę przekazać to pytanie do Działu Kadr i Płac. Z dokumentów wynika tylko, że badania lekarskie z medycyny pracy (wstępne, okresowe i kontrolne) są na koszt spółki [S2]. Wykonuje je przychodnia MedPunkt, z którą spółka ma umowę [S2].",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention group life insurance or a private medical care package."
+ },
+ "usage": {
+  "input_tokens": 26911,
+  "output_tokens": 750,
+  "cost_usd": 0.0549122,
+  "latency_s": 7.156413416960277
+ },
+ "response": {
+  "question_id": "Q121",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o grupowym ubezpieczeniu na życie ani o prywatnej opiece medycznej typu Medicover. Mogę przekazać to pytanie do Działu Kadr i Płac. Z dokumentów wynika tylko, że badania lekarskie z medycyny pracy (wstępne, okresowe i kontrolne) są na koszt spółki [S2]. Wykonuje je przychodnia MedPunkt, z którą spółka ma umowę [S2].",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not mention group life insurance or a private medical care package.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention group life insurance or a private medical care package.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.4661
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#5",
+    "dense": 0.4324
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "dense": 0.4291
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.429
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.4279
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 26911,
+   "output_tokens": 750,
+   "cost_usd": 0.0549122,
+   "model_latency_s": 7.156
+  },
+  "latency_s": 7.157,
+  "model_action": "abstain"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Są dwa terminy ustawowe. Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia [S1]. Jeżeli nieobecność pracownika uniemożliwia jego wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności. Zapisz tę okoliczność w aktach [S1]. Karę można zastosować dopiero po wysłuchaniu pracownika [S1]. Wewnętrzne terminy z § 4 muszą mieścić się w terminach ustawowych [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia (art. 109 § 1)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności (art. 109 § 3). Zapisz tę okoliczność w aktach."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Karę można zastosować po wysłuchaniu pracownika (art. 109 § 2 Kodeksu pracy)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wewnętrzne terminy z § 4 muszą mieścić się w terminach ustawowych."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12974,
+  "output_tokens": 706,
+  "cost_usd": 0.0499391,
+  "latency_s": 5.082264334021602
+ },
+ "response": {
+  "question_id": "Q046",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Są dwa terminy ustawowe. Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia [S1]. Jeżeli nieobecność pracownika uniemożliwia jego wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności. Zapisz tę okoliczność w aktach [S1]. Karę można zastosować dopiero po wysłuchaniu pracownika [S1]. Wewnętrzne terminy z § 4 muszą mieścić się w terminach ustawowych [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia (art. 109 § 1).",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności (art. 109 § 3). Zapisz tę okoliczność w aktach.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Karę można zastosować po wysłuchaniu pracownika (art. 109 § 2 Kodeksu pracy).",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Wewnętrzne terminy z § 4 muszą mieścić się w terminach ustawowych.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "DYSC@1.2#3",
+    "bm25": 17.1403
+   },
+   {
+    "chunk_id": "DYSC@1.2#4",
+    "bm25": 14.8792
+   },
+   {
+    "chunk_id": "DYSC@1.2#5",
+    "bm25": 11.3222
+   },
+   {
+    "chunk_id": "DYSC@1.2#2",
+    "bm25": 10.2678
+   },
+   {
+    "chunk_id": "DYSC@1.2#1",
+    "bm25": 9.0807
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12974,
+   "output_tokens": 706,
+   "cost_usd": 0.0499391,
+   "model_latency_s": 5.082
+  },
+  "latency_s": 5.084,
+  "model_action": "answer"
+ }
+}

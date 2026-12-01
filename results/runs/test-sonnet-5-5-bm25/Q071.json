@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki dla ustawiacza. Stawki godzinowe są w Taryfikatorze, który ma ograniczony dostęp i znajduje się w Dziale Kadr i Płac [S4]. W Regulaminie stawki nie są drukowane [S4]. Pytania o stawkę zadaje się w Dziale Kadr i Płac [S4]. Mogę przekazać to pytanie do HR. Z dokumentów wiem tylko, że przezbrojenia wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń [S1].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Stawki nie są drukowane w Regulaminie."
+   },
+   {
+    "source_id": "S4",
+    "quote": "pytania o swoją stawkę zadaje w Dziale Kadr i Płac"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate (grupa zaszeregowania) for the ustawiacz position is in the restricted Taryfikator, which is not among the available documents."
+ },
+ "usage": {
+  "input_tokens": 13033,
+  "output_tokens": 634,
+  "cost_usd": 0.0494551,
+  "latency_s": 5.01173591701081
+ },
+ "response": {
+  "question_id": "Q071",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki dla ustawiacza. Stawki godzinowe są w Taryfikatorze, który ma ograniczony dostęp i znajduje się w Dziale Kadr i Płac [S4]. W Regulaminie stawki nie są drukowane [S4]. Pytania o stawkę zadaje się w Dziale Kadr i Płac [S4]. Mogę przekazać to pytanie do HR. Z dokumentów wiem tylko, że przezbrojenia wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń [S1].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Stawki nie są drukowane w Regulaminie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "pytania o swoją stawkę zadaje w Dziale Kadr i Płac",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 7. Zmiana matrycy (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The hourly rate (grupa zaszeregowania) for the ustawiacz position is in the restricted Taryfikator, which is not among the available documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate (grupa zaszeregowania) for the ustawiacz position is in the restricted Taryfikator, which is not among the available documents.",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "bm25": 15.4768
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "bm25": 11.8273
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "bm25": 7.2569
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "bm25": 6.8398
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "bm25": 6.7883
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13033,
+   "output_tokens": 634,
+   "cost_usd": 0.0494551,
+   "model_latency_s": 5.012
+  },
+  "latency_s": 5.013,
+  "model_action": "abstain"
+ }
+}

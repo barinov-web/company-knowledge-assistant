@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "You can get up to 60 days of childcare allowance (zasiłek opiekuńczy) per calendar year. This includes care of a sick child under 14 [S1]. ZUS pays the allowance, and it is 80% of your benefit basis [S1]. Note that the separate paid leave for a child under 14 is 2 days or 16 hours per year, which is a different benefit [S1]. For your personal number of days left or your exact amount, contact HR (Dział Kadr i Płac).",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Przysługuje do 60 dni w roku kalendarzowym m.in. na opiekę nad dzieckiem do 8 lat"
+   },
+   {
+    "source_id": "S1",
+    "quote": "oraz na opiekę nad chorym dzieckiem do 14 lat"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zasiłek opiekuńczy wypłaca ZUS. Wynosi 80% podstawy wymiaru zasiłku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zwolnienie od pracy na dziecko do 14 lat: 2 dni albo 16 godzin w roku kalendarzowym"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not show how many of the 60 days you have already used or your personal amount; HR (Dział Kadr i Płac) can confirm this."
+ },
+ "usage": {
+  "input_tokens": 13281,
+  "output_tokens": 1881,
+  "cost_usd": 0.0031574100000000003,
+  "latency_s": 8.909880792023614
+ },
+ "response": {
+  "question_id": "Q014",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "You can get up to 60 days of childcare allowance (zasiłek opiekuńczy) per calendar year. This includes care of a sick child under 14 [S1]. ZUS pays the allowance, and it is 80% of your benefit basis [S1]. Note that the separate paid leave for a child under 14 is 2 days or 16 hours per year, which is a different benefit [S1]. For your personal number of days left or your exact amount, contact HR (Dział Kadr i Płac).",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#7",
+    "quote": "Przysługuje do 60 dni w roku kalendarzowym m.in. na opiekę nad dzieckiem do 8 lat",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 7. Opieka nad dzieckiem (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#7",
+    "quote": "oraz na opiekę nad chorym dzieckiem do 14 lat",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 7. Opieka nad dzieckiem (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#7",
+    "quote": "Zasiłek opiekuńczy wypłaca ZUS. Wynosi 80% podstawy wymiaru zasiłku.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 7. Opieka nad dzieckiem (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#7",
+    "quote": "Zwolnienie od pracy na dziecko do 14 lat: 2 dni albo 16 godzin w roku kalendarzowym",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 7. Opieka nad dzieckiem (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not show how many of the 60 days you have already used or your personal amount; HR (Dział Kadr i Płac) can confirm this.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.6565
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5827
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "dense": 0.5054
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "dense": 0.5013
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#5",
+    "dense": 0.497
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13281,
+   "output_tokens": 1881,
+   "cost_usd": 0.0031574100000000003,
+   "model_latency_s": 8.91
+  },
+  "latency_s": 8.912,
+  "model_action": "answer"
+ }
+}

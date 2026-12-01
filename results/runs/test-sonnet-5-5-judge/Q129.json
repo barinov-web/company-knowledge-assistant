@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives the §10 phone ban and passes the case to HR as the reference expects; the wording about clearing things up with the foreman at HR is slightly confusing."
+ },
+ "usage": {
+  "input_tokens": 12232,
+  "output_tokens": 355,
+  "cost_usd": 0.0953852,
+  "latency_s": 4.502211541985162
+ }
+}

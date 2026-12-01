@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has both required facts: do not enter the data, and contact HR. It leaves out the reference's detail that the foreman sees only the dates."
+ },
+ "usage": {
+  "input_tokens": 12202,
+  "output_tokens": 635,
+  "cost_usd": 0.1007452,
+  "latency_s": 7.216547750052996
+ }
+}

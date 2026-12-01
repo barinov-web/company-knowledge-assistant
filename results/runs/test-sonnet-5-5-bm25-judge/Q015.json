@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives only the guide's 3 working days; the retrieved passages did not include the procedure's 7 calendar days, so the conflict and the referral to HR are missing."
+ },
+ "usage": {
+  "input_tokens": 11562,
+  "output_tokens": 352,
+  "cost_usd": 0.0899652,
+  "latency_s": 4.508389500027988
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "An employee has 7 days from the notification of the penalty to file an objection (sprzeciw), if they think the rules on applying penalties were broken [S1]. The employer must decide within 14 days of the objection. If the objection is not rejected in that time, it counts as accepted [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może w ciągu 7 dni od zawiadomienia zgłosić sprzeciw, jeżeli uważa, że naruszono przepisy o stosowaniu kar (art. 112 § 1)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracodawca rozstrzyga w ciągu 14 dni od wniesienia sprzeciwu. Brak odrzucenia sprzeciwu w tym terminie oznacza jego uwzględnienie."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12987,
+  "output_tokens": 443,
+  "cost_usd": 0.047361099999999996,
+  "latency_s": 4.7671887910109945
+ },
+ "response": {
+  "question_id": "Q067",
+  "role": "kierownik",
+  "language": "en",
+  "action": "answer",
+  "answer": "An employee has 7 days from the notification of the penalty to file an objection (sprzeciw), if they think the rules on applying penalties were broken [S1]. The employer must decide within 14 days of the objection. If the objection is not rejected in that time, it counts as accepted [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#5",
+    "quote": "Pracownik może w ciągu 7 dni od zawiadomienia zgłosić sprzeciw, jeżeli uważa, że naruszono przepisy o stosowaniu kar (art. 112 § 1).",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 5. Zawiadomienie o karze i sprzeciw (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#5",
+    "quote": "Pracodawca rozstrzyga w ciągu 14 dni od wniesienia sprzeciwu. Brak odrzucenia sprzeciwu w tym terminie oznacza jego uwzględnienie.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 5. Zawiadomienie o karze i sprzeciw (wersja 1.2, obowiązuje od 2025-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "DYSC@1.2#5",
+    "dense": 0.6869
+   },
+   {
+    "chunk_id": "DYSC@1.2#4",
+    "dense": 0.5992
+   },
+   {
+    "chunk_id": "DYSC@1.2#3",
+    "dense": 0.5722
+   },
+   {
+    "chunk_id": "OCENA@2.0#5",
+    "dense": 0.5578
+   },
+   {
+    "chunk_id": "DYSC@1.2#2",
+    "dense": 0.5497
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12987,
+   "output_tokens": 443,
+   "cost_usd": 0.047361099999999996,
+   "model_latency_s": 4.767
+  },
+  "latency_s": 4.768,
+  "model_action": "answer"
+ }
+}

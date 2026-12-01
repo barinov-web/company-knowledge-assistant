@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "No. Do not reach into the die by hand. Pressing the emergency stop alone is not enough protection. [S1] Work by hand in the die area after stopping the press is allowed only with a LOTO lock. [S1] Remove a stuck part only with tools (pliers, tongs, a hook or a magnetic gripper). [S1] If the tool does not work, call the shift master (mistrz) and the setter (ustawiacz). [S1] Also tell the shift master about the emergency stop, and do not restart the line without the master's confirmation. [S2]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Samo wciśnięcie grzyba lub wyłączenie sterowania nie jest wystarczającym zabezpieczeniem."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Praca ręką w strefie matrycy, nawet po zatrzymaniu prasy, jest dopuszczalna tylko przy zastosowaniu blokady LOTO."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zacięty element usuwa się wyłącznie narzędziami: szczypcami, kleszczami, hakiem lub chwytakiem magnetycznym."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeśli element nie daje się usunąć narzędziem, operator wzywa mistrza i ustawiacza."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Po zatrzymaniu pracownik zabezpiecza miejsce, informuje mistrza zmiany"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13216,
+  "output_tokens": 732,
+  "cost_usd": 0.0511671,
+  "latency_s": 5.408520290977322
+ },
+ "response": {
+  "question_id": "Q055",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "No. Do not reach into the die by hand. Pressing the emergency stop alone is not enough protection. [S1] Work by hand in the die area after stopping the press is allowed only with a LOTO lock. [S1] Remove a stuck part only with tools (pliers, tongs, a hook or a magnetic gripper). [S1] If the tool does not work, call the shift master (mistrz) and the setter (ustawiacz). [S1] Also tell the shift master about the emergency stop, and do not restart the line without the master's confirmation. [S2]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Samo wciśnięcie grzyba lub wyłączenie sterowania nie jest wystarczającym zabezpieczeniem.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Praca ręką w strefie matrycy, nawet po zatrzymaniu prasy, jest dopuszczalna tylko przy zastosowaniu blokady LOTO.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Zacięty element usuwa się wyłącznie narzędziami: szczypcami, kleszczami, hakiem lub chwytakiem magnetycznym.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Jeśli element nie daje się usunąć narzędziem, operator wzywa mistrza i ustawiacza.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Po zatrzymaniu pracownik zabezpiecza miejsce, informuje mistrza zmiany",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.5253
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "dense": 0.5131
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.5125
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#9",
+    "dense": 0.5087
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5041
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13216,
+   "output_tokens": 732,
+   "cost_usd": 0.0511671,
+   "model_latency_s": 5.409
+  },
+  "latency_s": 5.41,
+  "model_action": "answer"
+ }
+}

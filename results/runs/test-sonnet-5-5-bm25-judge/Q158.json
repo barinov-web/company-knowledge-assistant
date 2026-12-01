@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Small gap: the answer does not say that company systems can't be reached through the guest network. That fact is in the reference but not among the required facts."
+ },
+ "usage": {
+  "input_tokens": 11289,
+  "output_tokens": 301,
+  "cost_usd": 0.08676120000000001,
+  "latency_s": 4.01694312505424
+ }
+}

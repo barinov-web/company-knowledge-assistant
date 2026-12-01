@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "S2 does not itself say that 210 is not used to report illness, but S1 and S4 support that by naming the foreman and e-Kadry as the reporting channels."
+ },
+ "usage": {
+  "input_tokens": 12221,
+  "output_tokens": 690,
+  "cost_usd": 0.1019972,
+  "latency_s": 7.603541292017326
+ }
+}

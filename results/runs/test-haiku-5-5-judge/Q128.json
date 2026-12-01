@@ -1,0 +1,55 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "Today is 1 December 2026, so the 2026 deadline has passed"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   },
+   {
+    "index": 8,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives all the facts the reference gives, but it adds the current date and says the 2026 deadline has passed, and no passage supports that."
+ },
+ "usage": {
+  "input_tokens": 12149,
+  "output_tokens": 686,
+  "cost_usd": 0.10134119999999999,
+  "latency_s": 6.974448332970496
+ }
+}

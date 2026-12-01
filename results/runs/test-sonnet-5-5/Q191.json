@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o tym, ile czasu ma HR na ocenę prawną sprawy po otrzymaniu notatki od mistrza ani gdzie przechowywana jest teczka takiej sprawy. Mogę przekazać to pytanie do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state a deadline for HR's legal assessment after a supervisor's note, nor where such a case file is kept."
+ },
+ "usage": {
+  "input_tokens": 26444,
+  "output_tokens": 634,
+  "cost_usd": 0.052574499999999996,
+  "latency_s": 5.8609043339965865
+ },
+ "response": {
+  "question_id": "Q191",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o tym, ile czasu ma HR na ocenę prawną sprawy po otrzymaniu notatki od mistrza ani gdzie przechowywana jest teczka takiej sprawy. Mogę przekazać to pytanie do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not state a deadline for HR's legal assessment after a supervisor's note, nor where such a case file is kept.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state a deadline for HR's legal assessment after a supervisor's note, nor where such a case file is kept.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.5386
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.5344
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.5328
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.5176
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "dense": 0.5134
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 26444,
+   "output_tokens": 634,
+   "cost_usd": 0.052574499999999996,
+   "model_latency_s": 5.861
+  },
+  "latency_s": 5.862,
+  "model_action": "abstain"
+ }
+}

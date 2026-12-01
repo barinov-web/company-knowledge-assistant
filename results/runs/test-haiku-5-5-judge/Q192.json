@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer only implies that the time can be worked off, through the 'termin odpracowania' in the request, and does not say it outright."
+ },
+ "usage": {
+  "input_tokens": 11946,
+  "output_tokens": 440,
+  "cost_usd": 0.0947972,
+  "latency_s": 5.103256791015156
+ }
+}

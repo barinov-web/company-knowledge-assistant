@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": false
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The two S1 citations are swapped: the quote about the special act is attached to the work-permit sentence, and the work-permit quote is attached to the special-act sentence."
+ },
+ "usage": {
+  "input_tokens": 12170,
+  "output_tokens": 856,
+  "cost_usd": 0.10490920000000001,
+  "latency_s": 8.619120749994181
+ }
+}

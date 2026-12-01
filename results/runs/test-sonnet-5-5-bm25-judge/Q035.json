@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer includes both required facts (the foreman and ext. 500), but it offers Helpdesk only for access help rather than for reporting the broken kiosk, and it leaves out the other-kiosk option."
+ },
+ "usage": {
+  "input_tokens": 11564,
+  "output_tokens": 707,
+  "cost_usd": 0.09708119999999999,
+  "latency_s": 7.100339624972548
+ }
+}

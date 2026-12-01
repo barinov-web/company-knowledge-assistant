@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії порядку переведення з одного заводу на інший (зі Вроцлава до Леґніци). Це питання можна передати до HR (Dział Kadr i Płac).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe any procedure or conditions for transferring an employee between plants."
+ },
+ "usage": {
+  "input_tokens": 25903,
+  "output_tokens": 666,
+  "cost_usd": 0.0535775,
+  "latency_s": 8.630174125020858
+ },
+ "response": {
+  "question_id": "Q198",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії порядку переведення з одного заводу на інший (зі Вроцлава до Леґніци). Це питання можна передати до HR (Dział Kadr i Płac).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not describe any procedure or conditions for transferring an employee between plants.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe any procedure or conditions for transferring an employee between plants.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "dense": 0.5596
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.534
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5149
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.4998
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "dense": 0.4941
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 25903,
+   "output_tokens": 666,
+   "cost_usd": 0.0535775,
+   "model_latency_s": 8.63
+  },
+  "latency_s": 8.631,
+  "model_action": "abstain"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has six [S1] markers but only four quotes are listed. Matched by content, each quote supports its sentence."
+ },
+ "usage": {
+  "input_tokens": 12724,
+  "output_tokens": 671,
+  "cost_usd": 0.10564119999999999,
+  "latency_s": 7.098785833979491
+ }
+}

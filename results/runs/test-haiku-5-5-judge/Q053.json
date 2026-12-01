@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out that the 14-day rule starts in the year after turning 50, but this doesn't change the answer for a 52-year-old; it correctly hands the case to HR."
+ },
+ "usage": {
+  "input_tokens": 12848,
+  "output_tokens": 492,
+  "cost_usd": 0.1030532,
+  "latency_s": 5.539904542034492
+ }
+}

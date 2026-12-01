@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and fully supported by S2. Citation 5 quotes only the no-spare-keys rule. The withdrawn lock and the new lock come from the uncited rest of S2 §6.6."
+ },
+ "usage": {
+  "input_tokens": 12588,
+  "output_tokens": 697,
+  "cost_usd": 0.1050732,
+  "latency_s": 7.8752771250437945
+ }
+}

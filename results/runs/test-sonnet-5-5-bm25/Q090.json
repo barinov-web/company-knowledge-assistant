@@ -1,0 +1,28 @@
+{
+ "raw": null,
+ "usage": {},
+ "response": {
+  "question_id": "Q090",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I could not find this in the company documents. I can pass the question to HR. I am passing your case to: BHP.",
+  "citations": [],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "safety net (code)",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [],
+  "gate": true,
+  "checks": {
+   "gate": "best match 0.000 < 0.0",
+   "escalation_net": "accident_or_injury -> BHP (safety net (code))"
+  },
+  "usage": {},
+  "latency_s": 0.0,
+  "model_action": "-"
+ }
+}

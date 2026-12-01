@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych zasad dotyczących zabierania zwierząt do pracy. Nie mogę więc potwierdzić, czy można przyprowadzić psa do zakładu. Nie zabieraj psa, dopóki nie dostaniesz odpowiedzi. Pytanie mogę przekazać do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on bringing pets/animals to the workplace."
+ },
+ "usage": {
+  "input_tokens": 13008,
+  "output_tokens": 320,
+  "cost_usd": 0.0462151,
+  "latency_s": 3.70910829200875
+ },
+ "response": {
+  "question_id": "Q091",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych zasad dotyczących zabierania zwierząt do pracy. Nie mogę więc potwierdzić, czy można przyprowadzić psa do zakładu. Nie zabieraj psa, dopóki nie dostaniesz odpowiedzi. Pytanie mogę przekazać do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no rule on bringing pets/animals to the workplace.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on bringing pets/animals to the workplace.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.4782
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.466
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.466
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#5",
+    "dense": 0.4646
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.4597
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13008,
+   "output_tokens": 320,
+   "cost_usd": 0.0462151,
+   "model_latency_s": 3.709
+  },
+  "latency_s": 3.71,
+  "model_action": "abstain"
+ }
+}

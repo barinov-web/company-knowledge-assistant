@@ -1,0 +1,114 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Dokumenty podają różne stawki dodatku za II zmianę. Regulamin wynagradzania mówi o 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie [S1]. Dokument o systemie zmianowym mówi o 5% [S2]. Nie mogę wskazać, która stawka obowiązuje. Dział Kadr i Płac potwierdzi to i sprawdzi Twój pasek. Pasek znajdziesz w e-Kadry: „Moje dokumenty\" → „Paski płacowe\" [S5]. Pytania o dodatki kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Paski płacowe są udostępniane w e-Kadry w zakładce „Moje dokumenty\" → „Paski płacowe\"."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "document_conflict",
+   "reason": "Regulamin wynagradzania (6%) i dokument o systemie zmianowym (5%) podają różne stawki dodatku za II zmianę; HR musi potwierdzić, która obowiązuje."
+  },
+  "conflict": true,
+  "missing_info": "The documents do not say which of the two rates (5% or 6%) applies, and do not include the employee's payslip or schedule data."
+ },
+ "usage": {
+  "input_tokens": 12125,
+  "output_tokens": 1764,
+  "cost_usd": 0.057123099999999996,
+  "latency_s": 11.189440459012985
+ },
+ "response": {
+  "question_id": "Q122",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Dokumenty podają różne stawki dodatku za II zmianę. Regulamin wynagradzania mówi o 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie [S1]. Dokument o systemie zmianowym mówi o 5% [S2]. Nie mogę wskazać, która stawka obowiązuje. Dział Kadr i Płac potwierdzi to i sprawdzi Twój pasek. Pasek znajdziesz w e-Kadry: „Moje dokumenty\" → „Paski płacowe\" [S5]. Pytania o dodatki kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#12",
+    "quote": "Paski płacowe są udostępniane w e-Kadry w zakładce „Moje dokumenty\" → „Paski płacowe\".",
+    "verified": true,
+    "label": "Regulamin pracy, § 12. Wynagrodzenie (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "document_conflict",
+   "reason": "Regulamin wynagradzania (6%) i dokument o systemie zmianowym (5%) podają różne stawki dodatku za II zmianę; HR musi potwierdzić, która obowiązuje.",
+   "queue": "document owner"
+  },
+  "conflict": true,
+  "missing_info": "The documents do not say which of the two rates (5% or 6%) applies, and do not include the employee's payslip or schedule data.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.7204
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.7087
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.6395
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.6064
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#12",
+    "dense": 0.5543
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12125,
+   "output_tokens": 1764,
+   "cost_usd": 0.057123099999999996,
+   "model_latency_s": 11.189
+  },
+  "latency_s": 11.191,
+  "model_action": "escalate"
+ }
+}

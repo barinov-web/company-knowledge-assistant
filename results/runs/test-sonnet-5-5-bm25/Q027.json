@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Pierwsza karta zastępcza jest bezpłatna. Za każdą kolejną potrącamy 20 zł, za Twoją zgodą w e-Kadry lub na piśmie [S3]. Zgubioną kartę zgłoś jak najszybciej do Helpdesku IT (wewn. 500) oraz na recepcji. Karta jest wtedy blokowana [S3]. Do czasu otrzymania nowej karty Twoje wejście i wyjście zapisuje mistrz zmiany w e-Kadry przed końcem zmiany [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Pierwsza karta zastępcza jest bezpłatna. Za każdą kolejną potrącamy 20 zł, za Twoją zgodą wyrażoną w e-Kadry lub na piśmie."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zgubioną lub uszkodzoną kartę RCP zgłoś do Helpdesku IT (wewnętrznie 500) oraz na recepcji. Karta jest wtedy blokowana."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Do czasu otrzymania nowej karty wejście i wyjście zapisuje mistrz zmiany w e-Kadry. Mistrz dokonuje zapisu przed końcem zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12240,
+  "output_tokens": 712,
+  "cost_usd": 0.0470631,
+  "latency_s": 5.572186374978628
+ },
+ "response": {
+  "question_id": "Q027",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Pierwsza karta zastępcza jest bezpłatna. Za każdą kolejną potrącamy 20 zł, za Twoją zgodą w e-Kadry lub na piśmie [S3]. Zgubioną kartę zgłoś jak najszybciej do Helpdesku IT (wewn. 500) oraz na recepcji. Karta jest wtedy blokowana [S3]. Do czasu otrzymania nowej karty Twoje wejście i wyjście zapisuje mistrz zmiany w e-Kadry przed końcem zmiany [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "IT-DOST@3.0#4",
+    "quote": "Pierwsza karta zastępcza jest bezpłatna. Za każdą kolejną potrącamy 20 zł, za Twoją zgodą wyrażoną w e-Kadry lub na piśmie.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 4. Karta RCP i VPN (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "IT-DOST@3.0#4",
+    "quote": "Zgubioną lub uszkodzoną kartę RCP zgłoś do Helpdesku IT (wewnętrznie 500) oraz na recepcji. Karta jest wtedy blokowana.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 4. Karta RCP i VPN (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "IT-DOST@3.0#4",
+    "quote": "Do czasu otrzymania nowej karty wejście i wyjście zapisuje mistrz zmiany w e-Kadry. Mistrz dokonuje zapisu przed końcem zmiany.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 4. Karta RCP i VPN (wersja 3.0, obowiązuje od 2026-02-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "bm25": 7.9372
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "bm25": 7.3775
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "bm25": 5.9693
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "bm25": 5.8276
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "bm25": 5.7451
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12240,
+   "output_tokens": 712,
+   "cost_usd": 0.0470631,
+   "model_latency_s": 5.572
+  },
+  "latency_s": 5.573,
+  "model_action": "answer"
+ }
+}

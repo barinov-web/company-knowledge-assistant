@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find the hourly base rate for a shift foreman in the company documents. The rates are kept in the pay grade table (Taryfikator), which is a restricted document held by HR and Payroll. [S1] Your own rate is given in your employment contract or an annex, and questions about it go to HR and Payroll: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210. [S1][S4] Please ask HR and Payroll for the rate for your position.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The pay grade table (Taryfikator) with the hourly rate for shift foreman is not in the available documents."
+ },
+ "usage": {
+  "input_tokens": 12075,
+  "output_tokens": 1805,
+  "cost_usd": 0.00287821,
+  "latency_s": 8.472965124994516
+ },
+ "response": {
+  "question_id": "Q188",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find the hourly base rate for a shift foreman in the company documents. The rates are kept in the pay grade table (Taryfikator), which is a restricted document held by HR and Payroll. [S1] Your own rate is given in your employment contract or an annex, and questions about it go to HR and Payroll: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210. [S1][S4] Please ask HR and Payroll for the rate for your position.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-WYN@2.0#1",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 1. Postanowienia ogólne i składniki wynagrodzenia (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The pay grade table (Taryfikator) with the hourly rate for shift foreman is not in the available documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The pay grade table (Taryfikator) with the hourly rate for shift foreman is not in the available documents.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.571
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.5236
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.5195
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "dense": 0.505
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "dense": 0.5014
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12075,
+   "output_tokens": 1805,
+   "cost_usd": 0.00287821,
+   "model_latency_s": 8.473
+  },
+  "latency_s": 8.475,
+  "model_action": "abstain"
+ }
+}

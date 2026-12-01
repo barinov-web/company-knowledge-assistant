@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 4 is labeled S2, but the quoted text about extension 300 comes from S4, and S2 does not support it; the citation markers also do not line up with the quotes for the 3-year and e-Kadry sentences."
+ },
+ "usage": {
+  "input_tokens": 12597,
+  "output_tokens": 891,
+  "cost_usd": 0.1090252,
+  "latency_s": 9.171968249953352
+ }
+}

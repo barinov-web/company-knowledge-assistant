@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "company-knowledge-assistant"
-version = "0.1.0"
+version = "1.0.0"
 description = "AI assistant that answers employees' questions from internal company documents, in Polish, Ukrainian and English, with checked citations, role-based access, honest 'I don't know' and hand-over to HR."
 readme = "README.md"
 license = { text = "MIT" }

@@ -1,0 +1,31 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "e-Kadry 'Moje urlopy' shows how many on-demand leave days remain (S2 only mentions the general leave balance)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly says 4 days and does not repeat the 10-day claim, but S2 only covers the general leave balance in e-Kadry, not the remaining on-demand days."
+ },
+ "usage": {
+  "input_tokens": 12029,
+  "output_tokens": 633,
+  "cost_usd": 0.0993212,
+  "latency_s": 6.610895249992609
+ }
+}

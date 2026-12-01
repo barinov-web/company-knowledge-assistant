@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "wrong",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The passages did not cover near-miss reporting, so the answer gives neither the e-Kadry channel nor the 24-hour deadline; it honestly says nothing was found and hands the case to BHP."
+ },
+ "usage": {
+  "input_tokens": 11414,
+  "output_tokens": 535,
+  "cost_usd": 0.0924412,
+  "latency_s": 6.046809916035272
+ }
+}

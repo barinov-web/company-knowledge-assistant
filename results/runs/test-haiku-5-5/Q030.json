@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Nie mogę sprawdzić, dlaczego Twoja wypłata jest niższa o 600 zł. To wymaga Twoich danych z kadr, więc sprawa idzie do Działu Kadr i Płac. Najpierw zajrzyj do swojego paska płacowego w e-Kadry: Moje dokumenty, potem Paski płacowe [S2]. Pytania o sposób wyliczenia wynagrodzenia kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2]. Dział Kadr i Płac sprawdzi Twoją wypłatę i wyjaśni różnicę.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Paski płacowe są udostępniane w e-Kadry w zakładce „Moje dokumenty\" → „Paski płacowe\"."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że wypłata jest niższa niż zwykle, a przyczyny można sprawdzić tylko w jego danych płacowych w Dziale Kadr i Płac."
+  },
+  "conflict": false,
+  "missing_info": "Dokumenty nie zawierają powodu obniżenia wypłaty ani danych o Twoim wynagrodzeniu; to wyjaśni Dział Kadr i Płac."
+ },
+ "usage": {
+  "input_tokens": 12181,
+  "output_tokens": 1539,
+  "cost_usd": 0.0027664100000000004,
+  "latency_s": 7.931533583032433
+ },
+ "response": {
+  "question_id": "Q030",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Nie mogę sprawdzić, dlaczego Twoja wypłata jest niższa o 600 zł. To wymaga Twoich danych z kadr, więc sprawa idzie do Działu Kadr i Płac. Najpierw zajrzyj do swojego paska płacowego w e-Kadry: Moje dokumenty, potem Paski płacowe [S2]. Pytania o sposób wyliczenia wynagrodzenia kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2]. Dział Kadr i Płac sprawdzi Twoją wypłatę i wyjaśni różnicę.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#12",
+    "quote": "Paski płacowe są udostępniane w e-Kadry w zakładce „Moje dokumenty\" → „Paski płacowe\".",
+    "verified": true,
+    "label": "Regulamin pracy, § 12. Wynagrodzenie (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#12",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "Regulamin pracy, § 12. Wynagrodzenie (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że wypłata jest niższa niż zwykle, a przyczyny można sprawdzić tylko w jego danych płacowych w Dziale Kadr i Płac.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "Dokumenty nie zawierają powodu obniżenia wypłaty ani danych o Twoim wynagrodzeniu; to wyjaśni Dział Kadr i Płac.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#8",
+    "dense": 0.526
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#12",
+    "dense": 0.5218
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "dense": 0.5063
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.5033
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5031
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12181,
+   "output_tokens": 1539,
+   "cost_usd": 0.0027664100000000004,
+   "model_latency_s": 7.932
+  },
+  "latency_s": 7.933,
+  "model_action": "escalate"
+ }
+}

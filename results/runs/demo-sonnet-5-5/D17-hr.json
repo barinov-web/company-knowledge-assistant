@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Stawka zasadnicza brutto dla operatora prasy w grupie G3 w 2026 r. wynosi 35,10 zł za godzinę [S1]. Dodatki i premie (frekwencyjna, jakościowa, za II zmianę, nocny) są naliczane od stawki zasadniczej, ale Taryfikator nie podaje ich wysokości [S1]. Nowo zatrudniony pracownik przez pierwsze 3 miesiące jest w niższej grupie ze swojego stanowiska [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Taryfikator nie określa ich wysokości."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nowo zatrudniony pracownik rozpoczyna pracę w niższej grupie zaszeregowania z grup przewidzianych dla jego stanowiska"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The amounts of allowances and bonuses are not in the available documents."
+ },
+ "usage": {
+  "input_tokens": 12701,
+  "output_tokens": 519,
+  "cost_usd": 0.0469771,
+  "latency_s": 4.887255957990419
+ },
+ "response": {
+  "question_id": "D17-hr",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Stawka zasadnicza brutto dla operatora prasy w grupie G3 w 2026 r. wynosi 35,10 zł za godzinę [S1]. Dodatki i premie (frekwencyjna, jakościowa, za II zmianę, nocny) są naliczane od stawki zasadniczej, ale Taryfikator nie podaje ich wysokości [S1]. Nowo zatrudniony pracownik przez pierwsze 3 miesiące jest w niższej grupie ze swojego stanowiska [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "Taryfikator nie określa ich wysokości.",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "TARYF@2026#4",
+    "quote": "Nowo zatrudniony pracownik rozpoczyna pracę w niższej grupie zaszeregowania z grup przewidzianych dla jego stanowiska",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 4. Nowi pracownicy i przegląd Taryfikatora (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The amounts of allowances and bonuses are not in the available documents.",
+  "retrieved": [
+   {
+    "chunk_id": "TARYF@2026#2",
+    "dense": 0.5956
+   },
+   {
+    "chunk_id": "TARYF@2026#4",
+    "dense": 0.4797
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.4787
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4626
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.4382
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12701,
+   "output_tokens": 519,
+   "cost_usd": 0.0469771,
+   "model_latency_s": 4.887
+  },
+  "latency_s": 4.888,
+  "model_action": "answer"
+ }
+}

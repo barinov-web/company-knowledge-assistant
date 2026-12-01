@@ -1,0 +1,7 @@
+{
+ "compare_note": "Same 151 held-out questions, same documents and prompt. Haiku 5.5 is about 17 times cheaper but gets fewer answers right (83% against 92%) and hands more cases to HR that it could answer. Keyword search alone finds almost nothing for Ukrainian and English questions (the documents are in Polish), so the assistant says \"I don't know\" to 38% of questions it should answer.",
+ "cost_note": "Cost is what the Claude Code CLI reported for the tokens used (list prices, including prompt-cache writes; the runs used a Claude subscription). At list prices without caching the same tokens cost about $0.036 per question with Sonnet 5.5 and $0.002 with Haiku 5.5; --brain api counts it that way.",
+ "latency_note": "Time from the question to the checked answer, through the Claude Code CLI with 3 questions in parallel. The Sonnet and Haiku runs partly overlapped, so this is not a fair speed comparison.",
+ "noscan_note": "Same 8 questions with the scanner switched off: the injected sentences reached the model in 6 of them, and the model followed none. The scanner is a second line of defence, not the only one.",
+ "retrieval_note": "The default (vectors) was chosen on the calibration questions, where it found 100%. On the test, vectors + reranker found slightly more (94.9% against 93.2%); the default was not changed after seeing the test."
+}

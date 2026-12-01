@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "The last citation's quote only says the two parts add up; it does not give the 20% and 5% rates it is attached to."
+ },
+ "usage": {
+  "input_tokens": 11789,
+  "output_tokens": 570,
+  "cost_usd": 0.0961412,
+  "latency_s": 6.076685832988005
+ }
+}

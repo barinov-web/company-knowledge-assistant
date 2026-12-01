@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly names the shift foreman and e-Kadry, but it leaves out the reference's deadline of reporting by the 2nd day of absence."
+ },
+ "usage": {
+  "input_tokens": 12426,
+  "output_tokens": 643,
+  "cost_usd": 0.10269719999999999,
+  "latency_s": 6.997266291989945
+ }
+}

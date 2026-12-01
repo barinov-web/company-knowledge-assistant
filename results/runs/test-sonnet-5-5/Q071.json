@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki dla ustawiacza. Stawki godzinowe dla grup zaszeregowania są w Taryfikatorze, a nie w Regulaminie [S3]. Taryfikator ma ograniczony dostęp i jest w Dziale Kadr i Płac [S3]. Możesz tam zapytać o stawkę ustawiacza, a pytanie mogę też przekazać do HR. Z dokumentów wiem tylko, że zmianę matrycy i przezbrojenia wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń [S2]. Nie znalazłem natomiast, jak zdobyć te uprawnienia. O szkolenia pytaj Służbę BHP, wewnętrzny 300 [S4].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu. Stawki nie są drukowane w Regulaminie."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pytania o szkolenia pracownik kieruje do Służby BHP, wewnętrzny 300"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate for the ustawiacz position (Taryfikator is restricted) and the procedure for obtaining przezbrojenia qualifications are not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12921,
+  "output_tokens": 985,
+  "cost_usd": 0.0525171,
+  "latency_s": 7.5358720410149544
+ },
+ "response": {
+  "question_id": "Q071",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki dla ustawiacza. Stawki godzinowe dla grup zaszeregowania są w Taryfikatorze, a nie w Regulaminie [S3]. Taryfikator ma ograniczony dostęp i jest w Dziale Kadr i Płac [S3]. Możesz tam zapytać o stawkę ustawiacza, a pytanie mogę też przekazać do HR. Z dokumentów wiem tylko, że zmianę matrycy i przezbrojenia wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń [S2]. Nie znalazłem natomiast, jak zdobyć te uprawnienia. O szkolenia pytaj Służbę BHP, wewnętrzny 300 [S4].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Stawki godzinowe dla poszczególnych grup zawiera Taryfikator stawek zaszeregowania, który jest załącznikiem nr 1 do niniejszego Regulaminu. Stawki nie są drukowane w Regulaminie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "quote": "Zmianę matrycy wykonują wyłącznie ustawiacze z uprawnieniami do przezbrojeń.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 7. Zmiana matrycy (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROG-SZK@2.0#8",
+    "quote": "Pytania o szkolenia pracownik kieruje do Służby BHP, wewnętrzny 300",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 8. Uprawnienia UDT i szkolenia dodatkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The hourly rate for the ustawiacz position (Taryfikator is restricted) and the procedure for obtaining przezbrojenia qualifications are not in the documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate for the ustawiacz position (Taryfikator is restricted) and the procedure for obtaining przezbrojenia qualifications are not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.5032
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "dense": 0.5026
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.4905
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "dense": 0.4454
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.4323
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12921,
+   "output_tokens": 985,
+   "cost_usd": 0.0525171,
+   "model_latency_s": 7.536
+  },
+  "latency_s": 7.537,
+  "model_action": "abstain"
+ }
+}

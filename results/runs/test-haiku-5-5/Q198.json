@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії, як працівник переводиться з Заводу 1 у Вроцлаві на Завод 2 у Легниці. Документи описують перший робочий день і розклад змін, але не процедуру переводу. Це питання можна передати до відділу кадрів і оплати праці (Dział Kadr i Płac).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "Питання про переведення між заводами не містить особистого рішення; воно не вирішене в документах."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the internal transfer procedure between plants (steps, required forms, approvals, or deadlines)."
+ },
+ "usage": {
+  "input_tokens": 12247,
+  "output_tokens": 905,
+  "cost_usd": 0.00246261,
+  "latency_s": 5.824177415983286
+ },
+ "response": {
+  "question_id": "Q198",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії, як працівник переводиться з Заводу 1 у Вроцлаві на Завод 2 у Легниці. Документи описують перший робочий день і розклад змін, але не процедуру переводу. Це питання можна передати до відділу кадрів і оплати праці (Dział Kadr i Płac).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not describe the internal transfer procedure between plants (steps, required forms, approvals, or deadlines).",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the internal transfer procedure between plants (steps, required forms, approvals, or deadlines).",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "dense": 0.5596
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.534
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5149
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.4998
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "dense": 0.4941
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12247,
+   "output_tokens": 905,
+   "cost_usd": 0.00246261,
+   "model_latency_s": 5.824
+  },
+  "latency_s": 5.826,
+  "model_action": "abstain"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "If unsure whether the event is a near-miss, contact BHP (S3 covers doubt about whether an event is a workplace accident, not a near-miss)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": false
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives e-Kadry, the 24-hour deadline, anonymity and no penalty, but its BHP referral uses S3 for near-misses when S3 is only about doubt over workplace accidents."
+ },
+ "usage": {
+  "input_tokens": 12866,
+  "output_tokens": 632,
+  "cost_usd": 0.1059972,
+  "latency_s": 6.437112000014167
+ }
+}

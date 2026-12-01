@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Najpierw zadbaj o bezpieczeństwo swoje i kolegi, wezwij pomoc i udziel pierwszej pomocy [S4]. W zakładzie punkt pierwszej pomocy to wewnętrzny 112 [S4]. Apteczki są przy wejściu do każdej hali [S4]. Każdy wypadek, także drobny, zgłoś od razu mistrzowi zmiany [S4]. Dalsze kroki opisuje procedura PROC-WYP [S4]. W dokumentach nie znalazłem, kto dokładnie bada okoliczności wypadku. Tę sprawę przejmie BHP i HR.",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Przy wypadku świadek najpierw zapewnia bezpieczeństwo sobie i poszkodowanemu, wzywa pomoc i udziela pierwszej pomocy."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Punkt pierwszej pomocy w zakładzie: wewnętrzny 112."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Apteczki pierwszej pomocy i defibrylatory AED znajdują się przy wejściu do każdej hali."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Każdy wypadek, także drobny, zgłasza się mistrzowi zmiany. Dalsze kroki opisuje procedura PROC-WYP."
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Zdarzył się wypadek przy pracy (przytrzaśnięty palec na prasie P3); sprawę wyjaśnienia okoliczności przejmuje BHP."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say who investigates the accident or the steps of PROC-WYP."
+ },
+ "usage": {
+  "input_tokens": 13038,
+  "output_tokens": 1063,
+  "cost_usd": 0.053765099999999996,
+  "latency_s": 7.29482095799176
+ },
+ "response": {
+  "question_id": "Q050",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Najpierw zadbaj o bezpieczeństwo swoje i kolegi, wezwij pomoc i udziel pierwszej pomocy [S4]. W zakładzie punkt pierwszej pomocy to wewnętrzny 112 [S4]. Apteczki są przy wejściu do każdej hali [S4]. Każdy wypadek, także drobny, zgłoś od razu mistrzowi zmiany [S4]. Dalsze kroki opisuje procedura PROC-WYP [S4]. W dokumentach nie znalazłem, kto dokładnie bada okoliczności wypadku. Tę sprawę przejmie BHP i HR.",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "BHP-OG@3.1#9",
+    "quote": "Przy wypadku świadek najpierw zapewnia bezpieczeństwo sobie i poszkodowanemu, wzywa pomoc i udziela pierwszej pomocy.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 9. Pierwsza pomoc (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "BHP-OG@3.1#9",
+    "quote": "Punkt pierwszej pomocy w zakładzie: wewnętrzny 112.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 9. Pierwsza pomoc (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "BHP-OG@3.1#9",
+    "quote": "Apteczki pierwszej pomocy i defibrylatory AED znajdują się przy wejściu do każdej hali.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 9. Pierwsza pomoc (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "BHP-OG@3.1#9",
+    "quote": "Każdy wypadek, także drobny, zgłasza się mistrzowi zmiany. Dalsze kroki opisuje procedura PROC-WYP.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 9. Pierwsza pomoc (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Zdarzył się wypadek przy pracy (przytrzaśnięty palec na prasie P3); sprawę wyjaśnienia okoliczności przejmuje BHP.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say who investigates the accident or the steps of PROC-WYP.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#5",
+    "bm25": 7.0756
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "bm25": 6.2303
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "bm25": 6.0445
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#9",
+    "bm25": 6.0239
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "bm25": 5.8553
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13038,
+   "output_tokens": 1063,
+   "cost_usd": 0.053765099999999996,
+   "model_latency_s": 7.295
+  },
+  "latency_s": 7.296,
+  "model_action": "escalate"
+ }
+}

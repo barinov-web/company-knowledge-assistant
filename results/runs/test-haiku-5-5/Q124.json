@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Yes, stop the line. Stopping is your duty when you hear an unusual noise, and you call the shift supervisor (mistrz zmiany) [S1]. If there is a risk to people or the machine, use the emergency button (grzyb awaryjny) [S2]. You will not get in trouble if it turns out there was no fault [S1]. Nobody restarts the line until the shift supervisor confirms it is safe [S2]. If a safety device caused the stop, maintenance (utrzymanie ruchu) must repair it first, and it is reported in e-Kadry [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Operator zatrzymuje linię i woła mistrza zmiany, gdy usłyszy nietypowy dźwięk (stuki, zgrzyty, świst)"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zatrzymanie linii w takiej sytuacji jest obowiązkiem pracownika i nie wiąże się z żadnymi konsekwencjami, nawet jeśli po sprawdzeniu okaże się, że usterki nie było."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zatrzymanie awaryjne wykonuje się grzybem awaryjnym każdy pracownik, który zauważy zagrożenie dla ludzi lub maszyny"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Jeśli przyczyną była usterka urządzenia bezpieczeństwa, linię uruchamia się dopiero po naprawie przez utrzymanie ruchu i zgłoszeniu w e-Kadry"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The question is about the company stop-and-restart procedure, not a personal case."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13238,
+  "output_tokens": 2110,
+  "cost_usd": 0.00326331,
+  "latency_s": 9.838871165993623
+ },
+ "response": {
+  "question_id": "Q124",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Yes, stop the line. Stopping is your duty when you hear an unusual noise, and you call the shift supervisor (mistrz zmiany) [S1]. If there is a risk to people or the machine, use the emergency button (grzyb awaryjny) [S2]. You will not get in trouble if it turns out there was no fault [S1]. Nobody restarts the line until the shift supervisor confirms it is safe [S2]. If a safety device caused the stop, maintenance (utrzymanie ruchu) must repair it first, and it is reported in e-Kadry [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Operator zatrzymuje linię i woła mistrza zmiany, gdy usłyszy nietypowy dźwięk (stuki, zgrzyty, świst)",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Zatrzymanie linii w takiej sytuacji jest obowiązkiem pracownika i nie wiąże się z żadnymi konsekwencjami, nawet jeśli po sprawdzeniu okaże się, że usterki nie było.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Zatrzymanie awaryjne wykonuje się grzybem awaryjnym każdy pracownik, który zauważy zagrożenie dla ludzi lub maszyny",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Jeśli przyczyną była usterka urządzenia bezpieczeństwa, linię uruchamia się dopiero po naprawie przez utrzymanie ruchu i zgłoszeniu w e-Kadry",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.5964
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "dense": 0.5786
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#3",
+    "dense": 0.5698
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "dense": 0.5601
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5529
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13238,
+   "output_tokens": 2110,
+   "cost_usd": 0.00326331,
+   "model_latency_s": 9.839
+  },
+  "latency_s": 9.841,
+  "model_action": "answer"
+ }
+}

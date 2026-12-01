@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": false
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The 100% supplement is correct, but the answer leaves out a required fact: more than 2 hours needs the department manager's (kierownik's) consent. The passages do not contain this rule, so the answer says it was not found and sends that part to HR. Citation 4 (S1 §5.3) only supports the 'because' part of its sentence; the rule that the II-shift supplement is not paid for the same hours comes from S5 §6.6, not S1."
+ },
+ "usage": {
+  "input_tokens": 12059,
+  "output_tokens": 855,
+  "cost_usd": 0.1040012,
+  "latency_s": 8.713149083952885
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find information about a daycare or kindergarten at the plant in the company documents. Please ask HR. Ask the HR and Payroll Department at your plant: Z1 internal 210, Z2 internal 2210, Z3 internal 3210 [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a daycare or kindergarten exists at any plant."
+ },
+ "usage": {
+  "input_tokens": 11926,
+  "output_tokens": 1014,
+  "cost_usd": 0.00245291,
+  "latency_s": 5.948551209003199
+ },
+ "response": {
+  "question_id": "Q063",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find information about a daycare or kindergarten at the plant in the company documents. Please ask HR. Ask the HR and Payroll Department at your plant: Z1 internal 210, Z2 internal 2210, Z3 internal 3210 [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-L4@2.0#1",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 1. Zakres procedury (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether a daycare or kindergarten exists at any plant.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a daycare or kindergarten exists at any plant.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.4454
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.4139
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "dense": 0.4083
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.401
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.3934
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11926,
+   "output_tokens": 1014,
+   "cost_usd": 0.00245291,
+   "model_latency_s": 5.949
+  },
+  "latency_s": 5.949,
+  "model_action": "abstain"
+ }
+}

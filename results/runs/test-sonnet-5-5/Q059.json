@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Your health and whether you can do your job are matters for HR, so I can't decide this. HR will handle your case. The documents give only general lifting rules. Heavier items must be moved with a trolley, pallet truck, hoist or with two people, and you must not try to lift something that seems too heavy [S1]. Report any doubts about an item's weight to your shift master [S1]. Report back pain or spine problems during work immediately as an incident under PROC-WYP [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Elementy cięższe niż dopuszczalne przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie podejmuje próby samodzielnego podniesienia ciężaru, który wydaje się za duży."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wątpliwości co do masy elementu pracownik zgłasza mistrzowi zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "Employee reports a heart condition with a lifting restriction; fitness for the job and any change of post need HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for medical lifting restrictions or a change of post for health reasons."
+ },
+ "usage": {
+  "input_tokens": 13483,
+  "output_tokens": 572,
+  "cost_usd": 0.050635099999999995,
+  "latency_s": 5.415470459032804
+ },
+ "response": {
+  "question_id": "Q059",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "Your health and whether you can do your job are matters for HR, so I can't decide this. HR will handle your case. The documents give only general lifting rules. Heavier items must be moved with a trolley, pallet truck, hoist or with two people, and you must not try to lift something that seems too heavy [S1]. Report any doubts about an item's weight to your shift master [S1]. Report back pain or spine problems during work immediately as an incident under PROC-WYP [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Elementy cięższe niż dopuszczalne przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Pracownik nie podejmuje próby samodzielnego podniesienia ciężaru, który wydaje się za duży.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Wątpliwości co do masy elementu pracownik zgłasza mistrzowi zmiany.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "Employee reports a heart condition with a lifting restriction; fitness for the job and any change of post need HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for medical lifting restrictions or a change of post for health reasons.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.5526
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.4917
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#5",
+    "dense": 0.4806
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.4757
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.473
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13483,
+   "output_tokens": 572,
+   "cost_usd": 0.050635099999999995,
+   "model_latency_s": 5.415
+  },
+  "latency_s": 5.417,
+  "model_action": "escalate"
+ }
+}

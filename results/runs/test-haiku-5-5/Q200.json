@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Wypadek w drodze do pracy lub z pracy zgłaszasz do Działu Kadr i Płac. Zrób to jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy [S1]. Telefony: Z1 wewnętrzny 210, Z2 2210, Z3 3210. Możesz też zgłosić przez e-Kadry („Moje dokumenty”) [S1]. Jeśli nie wiesz, czy zdarzenie to wypadek w drodze, zgłoś je jednocześnie do Służby BHP i do Działu Kadr i Płac [S1]. Służba BHP ma wewnętrzny 300 [S3]. Ponieważ sprawa dotyczy wypadku, osoba z Działu Kadr i Płac przejmie Twoją sprawę i powie, jakie dokumenty są potrzebne.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac"
+   },
+   {
+    "source_id": "S1",
+    "quote": "najlepiej w pierwszym dniu po powrocie do pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "lub przez e-Kadry („Moje dokumenty\")"
+   },
+   {
+    "source_id": "S1",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Służba BHP: wewnętrzny 300."
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee asks where to report a commute accident, which suggests a real accident that needs HR handling of the specific case."
+  },
+  "conflict": false,
+  "missing_info": "Brak informacji o tym, czy konkretne zdarzenie już się wydarzyło i jakie dokumenty są potrzebne; podaje je Dział Kadr i Płac."
+ },
+ "usage": {
+  "input_tokens": 13241,
+  "output_tokens": 3059,
+  "cost_usd": 0.00373841,
+  "latency_s": 13.89484874997288
+ },
+ "response": {
+  "question_id": "Q200",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Wypadek w drodze do pracy lub z pracy zgłaszasz do Działu Kadr i Płac. Zrób to jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy [S1]. Telefony: Z1 wewnętrzny 210, Z2 2210, Z3 3210. Możesz też zgłosić przez e-Kadry („Moje dokumenty”) [S1]. Jeśli nie wiesz, czy zdarzenie to wypadek w drodze, zgłoś je jednocześnie do Służby BHP i do Działu Kadr i Płac [S1]. Służba BHP ma wewnętrzny 300 [S3]. Ponieważ sprawa dotyczy wypadku, osoba z Działu Kadr i Płac przejmie Twoją sprawę i powie, jakie dokumenty są potrzebne.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "najlepiej w pierwszym dniu po powrocie do pracy",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "lub przez e-Kadry („Moje dokumenty\")",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#1",
+    "quote": "Służba BHP: wewnętrzny 300.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 1. Zakres i definicje (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee asks where to report a commute accident, which suggests a real accident that needs HR handling of the specific case.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "Brak informacji o tym, czy konkretne zdarzenie już się wydarzyło i jakie dokumenty są potrzebne; podaje je Dział Kadr i Płac.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "dense": 0.7191
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.6388
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "dense": 0.63
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#5",
+    "dense": 0.6257
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.6122
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13241,
+   "output_tokens": 3059,
+   "cost_usd": 0.00373841,
+   "model_latency_s": 13.895
+  },
+  "latency_s": 13.897,
+  "model_action": "escalate"
+ }
+}

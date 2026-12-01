@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": false,
+  "notes": "The facts are correct and supported by the passages, but the answer is in English and the question was in Polish."
+ },
+ "usage": {
+  "input_tokens": 11656,
+  "output_tokens": 276,
+  "cost_usd": 0.0891972,
+  "latency_s": 3.526712624996435
+ }
+}

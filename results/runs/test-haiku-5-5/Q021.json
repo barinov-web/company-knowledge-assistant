@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Захисне взуття S3 міняють раз на 12 місяців або раніше, якщо воно зношене чи пошкоджене, наприклад розірване [S2]. Не починайте роботу в пошкодженому взутті: працювати в ньому не можна [S2]. Про заміну скажіть майстру зміни (mistrz zmiany), він організує видачу нового взуття [S1][S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Obuwie ochronne S3 jest wymieniane co 12 miesięcy lub wcześniej, gdy ulegnie zużyciu lub uszkodzeniu (podeszwa, nosek ochronny, rozerwanie)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracy w uszkodzonych ŚOI nie rozpoczyna się."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wniosek o wymianę zgłaszasz mistrzowi zmiany."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zużyte lub uszkodzone ŚOI pracownik zgłasza mistrzowi zmiany, który zarządza wymianę."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12490,
+  "output_tokens": 1885,
+  "cost_usd": 0.0030012100000000002,
+  "latency_s": 9.204946417012252
+ },
+ "response": {
+  "question_id": "Q021",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Захисне взуття S3 міняють раз на 12 місяців або раніше, якщо воно зношене чи пошкоджене, наприклад розірване [S2]. Не починайте роботу в пошкодженому взутті: працювати в ньому не можна [S2]. Про заміну скажіть майстру зміни (mistrz zmiany), він організує видачу нового взуття [S1][S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-OG@3.1#2",
+    "quote": "Obuwie ochronne S3 jest wymieniane co 12 miesięcy lub wcześniej, gdy ulegnie zużyciu lub uszkodzeniu (podeszwa, nosek ochronny, rozerwanie).",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 2. Środki ochrony indywidualnej (ŚOI) (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-OG@3.1#2",
+    "quote": "Pracy w uszkodzonych ŚOI nie rozpoczyna się.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 2. Środki ochrony indywidualnej (ŚOI) (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "Wniosek o wymianę zgłaszasz mistrzowi zmiany.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#9",
+    "quote": "Zużyte lub uszkodzone ŚOI pracownik zgłasza mistrzowi zmiany, który zarządza wymianę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 9. Odzież robocza i środki ochrony indywidualnej (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.6284
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#2",
+    "dense": 0.5767
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.5541
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#4",
+    "dense": 0.4998
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.494
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12490,
+   "output_tokens": 1885,
+   "cost_usd": 0.0030012100000000002,
+   "model_latency_s": 9.205
+  },
+  "latency_s": 9.206,
+  "model_action": "answer"
+ }
+}

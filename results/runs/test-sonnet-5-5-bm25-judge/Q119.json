@@ -1,0 +1,35 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "e-Kadry 'Moje urlopy' shows how many on-demand leave days the employee has used at the company (S2 only says the employee checks their leave balance there)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives the correct 4 days and does not repeat the '10 days' claim, but S2 does not say that e-Kadry shows how many on-demand days were used."
+ },
+ "usage": {
+  "input_tokens": 12165,
+  "output_tokens": 638,
+  "cost_usd": 0.1005092,
+  "latency_s": 6.242057292023674
+ }
+}

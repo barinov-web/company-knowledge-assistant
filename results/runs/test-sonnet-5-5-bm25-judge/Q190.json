@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly points to e-Kadry but leaves out the required fact that periodic BHP training happens at least every 3 years; the assistant says honestly that the passages it saw do not cover this."
+ },
+ "usage": {
+  "input_tokens": 12045,
+  "output_tokens": 476,
+  "cost_usd": 0.0963092,
+  "latency_s": 5.180544042028487
+ }
+}

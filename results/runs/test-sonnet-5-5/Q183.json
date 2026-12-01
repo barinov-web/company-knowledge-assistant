@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Go to your mistrz zmiany (shift supervisor). S3 safety shoes are replaced every 12 months, or sooner if they are worn out. The company gives them to you free of charge [S1]. You report the need for replacement to the mistrz zmiany, and he orders the issue of new shoes [S2]. Worn or damaged protective equipment must be replaced before you start work. Do not start work in damaged protective equipment [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Buty robocze (S3) wydaje spółka bezpłatnie. Wymiana następuje co 12 miesięcy albo wcześniej, jeśli buty są zużyte. Wniosek o wymianę zgłaszasz mistrzowi zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik zgłasza potrzebę wymiany mistrzowi zmiany, który zleca wydanie nowego obuwia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zniszczone, uszkodzone lub niekompletne ŚOI pracownik wymienia przed rozpoczęciem pracy. Pracy w uszkodzonych ŚOI nie rozpoczyna się."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12256,
+  "output_tokens": 714,
+  "cost_usd": 0.047147100000000004,
+  "latency_s": 5.688782040961087
+ },
+ "response": {
+  "question_id": "Q183",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Go to your mistrz zmiany (shift supervisor). S3 safety shoes are replaced every 12 months, or sooner if they are worn out. The company gives them to you free of charge [S1]. You report the need for replacement to the mistrz zmiany, and he orders the issue of new shoes [S2]. Worn or damaged protective equipment must be replaced before you start work. Do not start work in damaged protective equipment [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "Buty robocze (S3) wydaje spółka bezpłatnie. Wymiana następuje co 12 miesięcy albo wcześniej, jeśli buty są zużyte. Wniosek o wymianę zgłaszasz mistrzowi zmiany.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-OG@3.1#2",
+    "quote": "Pracownik zgłasza potrzebę wymiany mistrzowi zmiany, który zleca wydanie nowego obuwia.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 2. Środki ochrony indywidualnej (ŚOI) (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-OG@3.1#2",
+    "quote": "Zniszczone, uszkodzone lub niekompletne ŚOI pracownik wymienia przed rozpoczęciem pracy. Pracy w uszkodzonych ŚOI nie rozpoczyna się.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 2. Środki ochrony indywidualnej (ŚOI) (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.6391
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#2",
+    "dense": 0.5085
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.4765
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#3",
+    "dense": 0.4579
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "dense": 0.4268
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12256,
+   "output_tokens": 714,
+   "cost_usd": 0.047147100000000004,
+   "model_latency_s": 5.689
+  },
+  "latency_s": 5.69,
+  "model_action": "answer"
+ }
+}

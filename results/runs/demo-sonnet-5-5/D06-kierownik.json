@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Mistrz zmiany może polecić nadgodziny tylko do 2 godzin na zmianę. Trzy godziny to więcej, więc wymagają zgody kierownika działu [S1][S2]. Kierownik działu może jej udzielić telefonicznie. Mistrz zapisuje w e-Kadry, kto i kiedy dał zgodę [S1]. Decyzji ustnych bez zapisu nie uznajemy [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Więcej niż 2 godziny albo praca nadliczbowa w dniu wolnym wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kierownik działu może wyrazić zgodę telefonicznie. Mistrz zmiany zapisuje w e-Kadry, kto i kiedy udzielił zgody."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Decyzji ustnych bez zapisu nie uznajemy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12787,
+  "output_tokens": 570,
+  "cost_usd": 0.0478311,
+  "latency_s": 4.461507291009184
+ },
+ "response": {
+  "question_id": "D06-kierownik",
+  "role": "kierownik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Mistrz zmiany może polecić nadgodziny tylko do 2 godzin na zmianę. Trzy godziny to więcej, więc wymagają zgody kierownika działu [S1][S2]. Kierownik działu może jej udzielić telefonicznie. Mistrz zapisuje w e-Kadry, kto i kiedy dał zgodę [S1]. Decyzji ustnych bez zapisu nie uznajemy [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "quote": "Więcej niż 2 godziny albo praca nadliczbowa w dniu wolnym wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 4. Godziny nadliczbowe: limity mistrza (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Kierownik działu może wyrazić zgodę telefonicznie. Mistrz zmiany zapisuje w e-Kadry, kto i kiedy udzielił zgody.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "INSTR-MISTRZ@1.3#1",
+    "quote": "Decyzji ustnych bez zapisu nie uznajemy.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 1. Zakres uprawnień mistrza zmiany (wersja 1.3, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5942
+   },
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "dense": 0.5887
+   },
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#1",
+    "dense": 0.5703
+   },
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#2",
+    "dense": 0.5678
+   },
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#3",
+    "dense": 0.5581
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12787,
+   "output_tokens": 570,
+   "cost_usd": 0.0478311,
+   "model_latency_s": 4.462
+  },
+  "latency_s": 4.463,
+  "model_action": "answer"
+ }
+}

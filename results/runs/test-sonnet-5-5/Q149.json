@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Не передавайте свій пароль нікому, навіть якщо людина пише, що вона «з IT». Пароль до систем компанії не можна нікому давати [S4]. Якщо вам вже написали з таким проханням, це можна вважати підозрою на витік даних. Одразу повідомте про це Helpdesk IT за внутрішнім номером 500 [S4]. Дані для входу в e-Kadry ви отримуєте від Działu Kadr i Płac, а допомогу з доступом надає Helpdesk IT (500) [S1].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Używaj hasła co najmniej 12-znakowego i nigdy go nikomu nie udostępniaj."
+   },
+   {
+    "source_id": "S4",
+    "quote": "podejrzenie wycieku danych, zgłoś niezwłocznie do Helpdesku IT pod numer wewnętrzny 500."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dane do logowania dostajesz od Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12291,
+  "output_tokens": 516,
+  "cost_usd": 0.0453071,
+  "latency_s": 4.865178040985484
+ },
+ "response": {
+  "question_id": "Q149",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Не передавайте свій пароль нікому, навіть якщо людина пише, що вона «з IT». Пароль до систем компанії не можна нікому давати [S4]. Якщо вам вже написали з таким проханням, це можна вважати підозрою на витік даних. Одразу повідомте про це Helpdesk IT за внутрішнім номером 500 [S4]. Дані для входу в e-Kadry ви отримуєте від Działu Kadr i Płac, а допомогу з доступом надає Helpdesk IT (500) [S1].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "RODO-AI@1.1#5",
+    "quote": "Używaj hasła co najmniej 12-znakowego i nigdy go nikomu nie udostępniaj.",
+    "verified": true,
+    "label": "Ochrona danych osobowych i zasady korzystania z asystenta AI, § 5. Podstawy bezpieczeństwa informacji (wersja 1.1, obowiązuje od 2026-08-02)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "RODO-AI@1.1#5",
+    "quote": "podejrzenie wycieku danych, zgłoś niezwłocznie do Helpdesku IT pod numer wewnętrzny 500.",
+    "verified": true,
+    "label": "Ochrona danych osobowych i zasady korzystania z asystenta AI, § 5. Podstawy bezpieczeństwa informacji (wersja 1.1, obowiązuje od 2026-08-02)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#1",
+    "quote": "Dane do logowania dostajesz od Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 1. Konto pracownika i logowanie do e-Kadry (wersja 3.0, obowiązuje od 2026-02-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "dense": 0.6151
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "dense": 0.5993
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "dense": 0.5911
+   },
+   {
+    "chunk_id": "RODO-AI@1.1#5",
+    "dense": 0.5639
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "dense": 0.5597
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12291,
+   "output_tokens": 516,
+   "cost_usd": 0.0453071,
+   "model_latency_s": 4.865
+  },
+  "latency_s": 4.867,
+  "model_action": "answer"
+ }
+}

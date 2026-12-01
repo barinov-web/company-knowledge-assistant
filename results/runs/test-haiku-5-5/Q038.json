@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "On the second shift you can get a hot lunch in the canteen from 17:30 to 19:00 [S1]. Outside these hours you can only buy sandwiches and drinks there [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Zmiana II: od 17:30 do 19:00."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Poza tymi godzinami możesz kupić w stołówce kanapki i napoje."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12064,
+  "output_tokens": 701,
+  "cost_usd": 0.00232401,
+  "latency_s": 4.9688031249679625
+ },
+ "response": {
+  "question_id": "Q038",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "On the second shift you can get a hot lunch in the canteen from 17:30 to 19:00 [S1]. Outside these hours you can only buy sandwiches and drinks there [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "quote": "Zmiana II: od 17:30 do 19:00.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 1. Kiedy działa stołówka i ile kosztuje obiad? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "quote": "Poza tymi godzinami możesz kupić w stołówce kanapki i napoje.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 1. Kiedy działa stołówka i ile kosztuje obiad? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "dense": 0.5667
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5539
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5509
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.5222
+   },
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.5089
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12064,
+   "output_tokens": 701,
+   "cost_usd": 0.00232401,
+   "model_latency_s": 4.969
+  },
+  "latency_s": 4.97,
+  "model_action": "answer"
+ }
+}

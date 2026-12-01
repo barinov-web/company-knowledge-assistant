@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": false
+   },
+   {
+    "index": 4,
+    "supports": false
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives the general rules and hands the case to HR, but it never applies them: it does not say technikum counts as 5 years, so 5 + 7 years likely reaches 10+ years and 26 days; citations 3 and 4 are swapped (the e-Kadry balance quote is on the HR documents sentence and the documents quote is on the balance sentence)."
+ },
+ "usage": {
+  "input_tokens": 12742,
+  "output_tokens": 1242,
+  "cost_usd": 0.11720520000000001,
+  "latency_s": 12.82575091702165
+ }
+}

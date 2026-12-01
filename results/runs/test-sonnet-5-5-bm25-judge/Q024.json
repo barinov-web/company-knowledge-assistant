@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 1's quote covers only the 2-hours-per-shift rule; the day-off rule comes from the next sentence of S1 §4 pt 1, which was not quoted."
+ },
+ "usage": {
+  "input_tokens": 12134,
+  "output_tokens": 579,
+  "cost_usd": 0.09908120000000001,
+  "latency_s": 6.68428045802284
+ }
+}

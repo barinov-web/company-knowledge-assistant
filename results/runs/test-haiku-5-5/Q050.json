@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Najpierw pomóż koledze. Jeśli możesz to zrobić bezpiecznie, zatrzymaj prasę i wyłącz źródło zagrożenia [S2]. Udziel pierwszej pomocy i wezwij pomoc: wewnętrzny 112 [S2]. Nie zmieniaj ustawień maszyny i nie sprzątaj miejsca zdarzenia [S2]. Natychmiast zgłoś zdarzenie mistrzowi zmiany [S2]. Mistrz informuje Służbę BHP (wewnętrzny 300) i kierownika działu oraz zapisuje zgłoszenie w e-Kadry tego samego dnia [S1]. Sprawdzeniem zajmuje się Służba BHP, która wzywa zespół powypadkowy [S1]. Kolega może w każdej chwili zapytać Służbę BHP o stan sprawy, a odpowiedź dostanie w ciągu 3 dni roboczych [S3]. Sprawę przekazuję do Służby BHP, która ją prowadzi.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Świadek lub poszkodowany, jeżeli jest w stanie, natychmiast zatrzymuje maszynę i wyłącza źródło zagrożenia"
+   },
+   {
+    "source_id": "S2",
+    "quote": "wewnętrzny 112 w zakładzie albo 112 poza zakładem"
+   },
+   {
+    "source_id": "S2",
+    "quote": "nie zmienia ustawienia maszyn, narzędzi i elementów i nie sprząta"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Niezwłocznie informuje mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany po otrzymaniu zgłoszenia niezwłocznie informuje Służbę BHP (wewnętrzny 300) oraz kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zapisuje zgłoszenie w e-Kadry"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Służba BHP przejmuje sprawę, sprawdza miejsce zdarzenia i wzywa zespół powypadkowy."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik poszkodowany w wypadku może w każdej chwili zapytać Służbę BHP (wewnętrzny 300)"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Służba BHP odpowiada w ciągu 3 dni roboczych."
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Kolega został ranny w zdarzeniu przy prasie, więc sprawę prowadzi Służba BHP, a ocenę stanu zdrowia i okoliczności zdarzenia robi zespół powypadkowy."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13225,
+  "output_tokens": 3626,
+  "cost_usd": 0.00401871,
+  "latency_s": 15.157194500032347
+ },
+ "response": {
+  "question_id": "Q050",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Najpierw pomóż koledze. Jeśli możesz to zrobić bezpiecznie, zatrzymaj prasę i wyłącz źródło zagrożenia [S2]. Udziel pierwszej pomocy i wezwij pomoc: wewnętrzny 112 [S2]. Nie zmieniaj ustawień maszyny i nie sprzątaj miejsca zdarzenia [S2]. Natychmiast zgłoś zdarzenie mistrzowi zmiany [S2]. Mistrz informuje Służbę BHP (wewnętrzny 300) i kierownika działu oraz zapisuje zgłoszenie w e-Kadry tego samego dnia [S1]. Sprawdzeniem zajmuje się Służba BHP, która wzywa zespół powypadkowy [S1]. Kolega może w każdej chwili zapytać Służbę BHP o stan sprawy, a odpowiedź dostanie w ciągu 3 dni roboczych [S3]. Sprawę przekazuję do Służby BHP, która ją prowadzi.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Świadek lub poszkodowany, jeżeli jest w stanie, natychmiast zatrzymuje maszynę i wyłącza źródło zagrożenia",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "wewnętrzny 112 w zakładzie albo 112 poza zakładem",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "nie zmienia ustawienia maszyn, narzędzi i elementów i nie sprząta",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Niezwłocznie informuje mistrza zmiany.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#3",
+    "quote": "Mistrz zmiany po otrzymaniu zgłoszenia niezwłocznie informuje Służbę BHP (wewnętrzny 300) oraz kierownika działu.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 3. Powiadomienia wewnętrzne i zewnętrzne (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#3",
+    "quote": "Mistrz zapisuje zgłoszenie w e-Kadry",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 3. Powiadomienia wewnętrzne i zewnętrzne (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#3",
+    "quote": "Służba BHP przejmuje sprawę, sprawdza miejsce zdarzenia i wzywa zespół powypadkowy.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 3. Powiadomienia wewnętrzne i zewnętrzne (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Pracownik poszkodowany w wypadku może w każdej chwili zapytać Służbę BHP (wewnętrzny 300)",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Służba BHP odpowiada w ciągu 3 dni roboczych.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Kolega został ranny w zdarzeniu przy prasie, więc sprawę prowadzi Służba BHP, a ocenę stanu zdrowia i okoliczności zdarzenia robi zespół powypadkowy.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.544
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5352
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.5262
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "dense": 0.5247
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "dense": 0.5219
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13225,
+   "output_tokens": 3626,
+   "cost_usd": 0.00401871,
+   "model_latency_s": 15.157
+  },
+  "latency_s": 15.16,
+  "model_action": "escalate"
+ }
+}

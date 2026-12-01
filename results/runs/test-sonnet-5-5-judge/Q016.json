@@ -1,0 +1,53 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   },
+   {
+    "index": 8,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Every required fact is there (ZUS, 24 months, study time) and the answer sends individual cases to HR (Dział Kadr i Płac), but it leaves out the 1 May 2026 date."
+ },
+ "usage": {
+  "input_tokens": 13344,
+  "output_tokens": 790,
+  "cost_usd": 0.1129812,
+  "latency_s": 8.055167584039737
+ }
+}

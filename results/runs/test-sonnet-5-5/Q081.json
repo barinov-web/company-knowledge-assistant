@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wózkiem widłowym może kierować tylko pracownik z ważnymi uprawnieniami UDT i orzeczeniem lekarskim [S1]. Obsługa wózków widłowych wymaga uprawnień wydanych przez Urząd Dozoru Technicznego oraz ważnych badań lekarskich [S3]. Maksymalna prędkość wózków na terenie zakładu to 10 km/h. Na skrzyżowaniach i przy bramach trzeba zwolnić i sygnalizować swoją obecność [S1]. Pytania o szkolenia kieruj do Służby BHP, wewnętrzny 300 [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wózkiem kieruje tylko pracownik z ważnymi uprawnieniami (UDT) i orzeczeniem lekarskim."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Obsługa wózków widłowych i suwnic wymaga uprawnień wydanych przez Urząd Dozoru Technicznego (UDT) oraz ważnych badań lekarskich."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Prędkość wózków na terenie zakładu nie przekracza 10 km/h, a w strefach skrzyżowań i przy bramach pojazd zwalnia i sygnalizuje swoją obecność."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pytania o szkolenia pracownik kieruje do Służby BHP, wewnętrzny 300"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12407,
+  "output_tokens": 682,
+  "cost_usd": 0.047431100000000004,
+  "latency_s": 4.817502374993637
+ },
+ "response": {
+  "question_id": "Q081",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wózkiem widłowym może kierować tylko pracownik z ważnymi uprawnieniami UDT i orzeczeniem lekarskim [S1]. Obsługa wózków widłowych wymaga uprawnień wydanych przez Urząd Dozoru Technicznego oraz ważnych badań lekarskich [S3]. Maksymalna prędkość wózków na terenie zakładu to 10 km/h. Na skrzyżowaniach i przy bramach trzeba zwolnić i sygnalizować swoją obecność [S1]. Pytania o szkolenia kieruj do Służby BHP, wewnętrzny 300 [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#5",
+    "quote": "Wózkiem kieruje tylko pracownik z ważnymi uprawnieniami (UDT) i orzeczeniem lekarskim.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 5. Ruch wózków i komunikacja piesza (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROG-SZK@2.0#8",
+    "quote": "Obsługa wózków widłowych i suwnic wymaga uprawnień wydanych przez Urząd Dozoru Technicznego (UDT) oraz ważnych badań lekarskich.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 8. Uprawnienia UDT i szkolenia dodatkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#5",
+    "quote": "Prędkość wózków na terenie zakładu nie przekracza 10 km/h, a w strefach skrzyżowań i przy bramach pojazd zwalnia i sygnalizuje swoją obecność.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 5. Ruch wózków i komunikacja piesza (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROG-SZK@2.0#8",
+    "quote": "Pytania o szkolenia pracownik kieruje do Służby BHP, wewnętrzny 300",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 8. Uprawnienia UDT i szkolenia dodatkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#5",
+    "dense": 0.5784
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.5421
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "dense": 0.535
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "dense": 0.5272
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#6",
+    "dense": 0.5133
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12407,
+   "output_tokens": 682,
+   "cost_usd": 0.047431100000000004,
+   "model_latency_s": 4.818
+  },
+  "latency_s": 4.819,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "No problems: the answer gives all the reference facts, and S1 supports every statement. Some quoted snippets are shorter than the sentences they are attached to."
+ },
+ "usage": {
+  "input_tokens": 12235,
+  "output_tokens": 678,
+  "cost_usd": 0.1018692,
+  "latency_s": 7.205027999996673
+ }
+}

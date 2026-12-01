@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and well supported, but its Ukrainian has small flaws: the Polish word \"płac\" is mixed in and \"стенобов'язку\" is a garbled word."
+ },
+ "usage": {
+  "input_tokens": 12057,
+  "output_tokens": 343,
+  "cost_usd": 0.0937452,
+  "latency_s": 4.48637408396462
+ }
+}

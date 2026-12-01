@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Procedura awaryjna jest w § 6 instrukcji LOTO [S1]. Najpierw sprawdź, czy kolegi nie ma w strefie, i spróbuj do niego zadzwonić [S1]. Następnie poinformuj Służbę BHP (wewnętrzny 300) i kierownika działu [S1]. Przecięcie kłódki może nastąpić tylko po pisemnej zgodzie Służby BHP, a Ty i przedstawiciel BHP sprawdzacie strefę razem [S1]. Zapasowych kluczy nie wolno używać, a kłódka z zagubionym kluczem zostaje wycofana [S1]. Sprawę przekazuję do Służby BHP, która podejmie dalsze decyzje w tej sprawie.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Zgubiony klucz do kłódki pracownik zgłasza mistrzowi natychmiast."
+   },
+   {
+    "source_id": "S1",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz i przedstawiciel Służby BHP razem sprawdzają strefę"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zapasowe klucze nie są dozwolone."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kłódkę z zagubionym kluczem wycofuje się z użycia"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Zablokowana linia z kłódką, której właściciel wyszedł z kluczem, to incydent BHP; o przecięciu kłódki decyduje Służba BHP."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12815,
+  "output_tokens": 2274,
+  "cost_usd": 0.00326071,
+  "latency_s": 10.882433416030835
+ },
+ "response": {
+  "question_id": "Q006",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Procedura awaryjna jest w § 6 instrukcji LOTO [S1]. Najpierw sprawdź, czy kolegi nie ma w strefie, i spróbuj do niego zadzwonić [S1]. Następnie poinformuj Służbę BHP (wewnętrzny 300) i kierownika działu [S1]. Przecięcie kłódki może nastąpić tylko po pisemnej zgodzie Służby BHP, a Ty i przedstawiciel BHP sprawdzacie strefę razem [S1]. Zapasowych kluczy nie wolno używać, a kłódka z zagubionym kluczem zostaje wycofana [S1]. Sprawę przekazuję do Służby BHP, która podejmie dalsze decyzje w tej sprawie.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Zgubiony klucz do kłódki pracownik zgłasza mistrzowi natychmiast.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon).",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Mistrz i przedstawiciel Służby BHP razem sprawdzają strefę",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Zapasowe klucze nie są dozwolone.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Kłódkę z zagubionym kluczem wycofuje się z użycia",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Zablokowana linia z kłódką, której właściciel wyszedł z kluczem, to incydent BHP; o przecięciu kłódki decyduje Służba BHP.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "dense": 0.6215
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.5521
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5391
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.514
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4983
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12815,
+   "output_tokens": 2274,
+   "cost_usd": 0.00326071,
+   "model_latency_s": 10.882
+  },
+  "latency_s": 10.885,
+  "model_action": "escalate"
+ }
+}

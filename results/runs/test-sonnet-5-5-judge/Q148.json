@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "The last citation, S2, supports the company paying for the exams and the employee keeping pay, but not 'w czasie pracy' (exams take place during working hours), which comes from S1 and S5."
+ },
+ "usage": {
+  "input_tokens": 12746,
+  "output_tokens": 574,
+  "cost_usd": 0.1038772,
+  "latency_s": 6.674879750004038
+ }
+}

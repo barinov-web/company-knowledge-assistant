@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Nie mogę sprawdzić, dlaczego Twoja wypłata jest niższa o 600 zł. Do tego potrzebne są Twoje dane płacowe. Sprawę musi wyjaśnić Dział Kadr i Płac. Możesz zadzwonić pod numer wewnętrzny 210 (Z1), 2210 (Z2) lub 3210 (Z3) [S5]. Dział Kadr i Płac przejmie Twoje zgłoszenie i wyjaśni różnicę.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "quote": "Dział Kadr i Płac: 210 (Z1), 2210 (Z2), 3210 (Z3)."
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że wypłata jest niższa o 600 zł bez wyjaśnienia; wymaga to sprawdzenia jego indywidualnych danych płacowych przez Dział Kadr i Płac."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain the employee's individual pay data or the reason for the 600 zł difference."
+ },
+ "usage": {
+  "input_tokens": 12636,
+  "output_tokens": 521,
+  "cost_usd": 0.046737100000000004,
+  "latency_s": 4.716867541952524
+ },
+ "response": {
+  "question_id": "Q030",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Nie mogę sprawdzić, dlaczego Twoja wypłata jest niższa o 600 zł. Do tego potrzebne są Twoje dane płacowe. Sprawę musi wyjaśnić Dział Kadr i Płac. Możesz zadzwonić pod numer wewnętrzny 210 (Z1), 2210 (Z2) lub 3210 (Z3) [S5]. Dział Kadr i Płac przejmie Twoje zgłoszenie i wyjaśni różnicę.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "quote": "Dział Kadr i Płac: 210 (Z1), 2210 (Z2), 3210 (Z3).",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 3. Jakie są numery telefonów wewnętrznych? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że wypłata jest niższa o 600 zł bez wyjaśnienia; wymaga to sprawdzenia jego indywidualnych danych płacowych przez Dział Kadr i Płac.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain the employee's individual pay data or the reason for the 600 zł difference.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "bm25": 7.1898
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "bm25": 6.854
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "bm25": 6.4225
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "bm25": 5.7993
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "bm25": 4.9996
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12636,
+   "output_tokens": 521,
+   "cost_usd": 0.046737100000000004,
+   "model_latency_s": 4.717
+  },
+  "latency_s": 4.718,
+  "model_action": "escalate"
+ }
+}

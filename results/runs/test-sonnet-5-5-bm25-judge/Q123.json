@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The assistant correctly declined to answer and passed the case to HR. It also correctly said the ZFŚS appeal rule does not apply to disciplinary penalties."
+ },
+ "usage": {
+  "input_tokens": 12187,
+  "output_tokens": 350,
+  "cost_usd": 0.0949252,
+  "latency_s": 4.2857663329923525
+ }
+}

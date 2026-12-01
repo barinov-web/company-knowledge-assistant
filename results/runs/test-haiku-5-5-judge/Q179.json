@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": false
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 2 quotes only the subject of the excused-absence rule and leaves out the part that says these absences do not remove the bonus."
+ },
+ "usage": {
+  "input_tokens": 11824,
+  "output_tokens": 1041,
+  "cost_usd": 0.1058412,
+  "latency_s": 10.798031708982307
+ }
+}

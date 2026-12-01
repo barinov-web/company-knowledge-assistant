@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, nie możesz od razu wrócić na halę. Po L4 dłuższym niż 30 dni (u Ciebie 6 tygodni) musisz przed powrotem przejść badania kontrolne u lekarza medycyny pracy [S1]. Skierowanie wystawia Dział Kadr i Płac po otrzymaniu informacji o końcu zwolnienia z e-ZLA. Termin badania ustala z Tobą, najlepiej na ostatni lub pierwszy dzień po zwolnieniu [S1]. Badania są w przychodni MedPunkt, na koszt spółki, a za ich czas zachowujesz wynagrodzenie [S1]. Bez aktualnego orzeczenia lekarskiego o braku przeciwwskazań nie wrócisz na stanowisko, a mistrz zmiany nie wpisze Cię do grafiku [S1]. Pytania o badania kieruj do Działu Kadr i Płac [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli niezdolność do pracy spowodowana chorobą trwała dłużej niż 30 dni, pracownik przed powrotem do pracy przechodzi badania lekarskie kontrolne u lekarza medycyny pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dział Kadr i Płac wystawia skierowanie na badania kontrolne po otrzymaniu informacji o końcu zwolnienia z e-ZLA."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Termin badania ustala z pracownikiem, najlepiej na ostatni lub pierwszy dzień po zwolnieniu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Badania kontrolne są na koszt spółki. Za czas badań pracownik zachowuje wynagrodzenie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie może wrócić na stanowisko bez aktualnego orzeczenia lekarskiego o braku przeciwwskazań do pracy."
+   },
+   {
+    "source_id": "S4",
+    "quote": "a pytania o badania lekarskie do Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12706,
+  "output_tokens": 904,
+  "cost_usd": 0.0508471,
+  "latency_s": 5.886876208009198
+ },
+ "response": {
+  "question_id": "Q009",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, nie możesz od razu wrócić na halę. Po L4 dłuższym niż 30 dni (u Ciebie 6 tygodni) musisz przed powrotem przejść badania kontrolne u lekarza medycyny pracy [S1]. Skierowanie wystawia Dział Kadr i Płac po otrzymaniu informacji o końcu zwolnienia z e-ZLA. Termin badania ustala z Tobą, najlepiej na ostatni lub pierwszy dzień po zwolnieniu [S1]. Badania są w przychodni MedPunkt, na koszt spółki, a za ich czas zachowujesz wynagrodzenie [S1]. Bez aktualnego orzeczenia lekarskiego o braku przeciwwskazań nie wrócisz na stanowisko, a mistrz zmiany nie wpisze Cię do grafiku [S1]. Pytania o badania kieruj do Działu Kadr i Płac [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Jeżeli niezdolność do pracy spowodowana chorobą trwała dłużej niż 30 dni, pracownik przed powrotem do pracy przechodzi badania lekarskie kontrolne u lekarza medycyny pracy",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Dział Kadr i Płac wystawia skierowanie na badania kontrolne po otrzymaniu informacji o końcu zwolnienia z e-ZLA.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Termin badania ustala z pracownikiem, najlepiej na ostatni lub pierwszy dzień po zwolnieniu.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Badania kontrolne są na koszt spółki. Za czas badań pracownik zachowuje wynagrodzenie.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Pracownik nie może wrócić na stanowisko bez aktualnego orzeczenia lekarskiego o braku przeciwwskazań do pracy.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROG-SZK@2.0#8",
+    "quote": "a pytania o badania lekarskie do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 8. Uprawnienia UDT i szkolenia dodatkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#6",
+    "bm25": 8.7429
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "bm25": 5.3856
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "bm25": 5.3547
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "bm25": 5.3382
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "bm25": 5.04
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12706,
+   "output_tokens": 904,
+   "cost_usd": 0.0508471,
+   "model_latency_s": 5.887
+  },
+  "latency_s": 5.889,
+  "model_action": "answer"
+ }
+}

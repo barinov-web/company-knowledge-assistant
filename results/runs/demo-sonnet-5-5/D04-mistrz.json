@@ -1,0 +1,92 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "The two documents give different rates for the second shift (14:00–22:00) allowance. The Regulamin wynagradzania says 6% of base rate per hour worked [S1]. The System zmianowy document says 5% of base rate per hour worked [S2]. Both versions are effective from 2025-10-01. I can't say which one applies, so HR (Dział Kadr i Płac) will confirm. Both agree the allowance is paid only for hours actually worked on the second shift.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie"
+   },
+   {
+    "source_id": "S2",
+    "quote": "dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12172,
+  "output_tokens": 439,
+  "cost_usd": 0.0440611,
+  "latency_s": 3.926198166969698
+ },
+ "response": {
+  "question_id": "D04-mistrz",
+  "role": "mistrz",
+  "language": "en",
+  "action": "answer",
+  "answer": "The two documents give different rates for the second shift (14:00–22:00) allowance. The Regulamin wynagradzania says 6% of base rate per hour worked [S1]. The System zmianowy document says 5% of base rate per hour worked [S2]. Both versions are effective from 2025-10-01. I can't say which one applies, so HR (Dział Kadr i Płac) will confirm. Both agree the allowance is paid only for hours actually worked on the second shift.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.6762
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.6389
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5971
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5919
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5405
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12172,
+   "output_tokens": 439,
+   "cost_usd": 0.0440611,
+   "model_latency_s": 3.926
+  },
+  "latency_s": 3.927,
+  "model_action": "answer"
+ }
+}

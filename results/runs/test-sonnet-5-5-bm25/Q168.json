@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Dodatek: II zmiana kończy się o 22:00, więc 3 godziny po niej to godziny nadliczbowe w porze nocnej. Za te godziny jest dodatek za nadgodziny 100% [S3]. Do tego dochodzi dodatek nocny: 20% stawki z minimalnego wynagrodzenia oraz 5% stawki zasadniczej od spółki [S5]. Dodatek za nadgodziny jest liczony obok dodatku nocnego za tę samą godzinę [S3]. Dodatek za II zmianę nie jest liczony za te same godziny, bo po 22:00 przysługuje dodatek nocny [S1]. Zamiast dodatku za nadgodziny możesz wnioskować o czas wolny [S3]. Dokładną kwotę wyliczy Dział Kadr i Płac. Nie ma w dostępnych dokumentach informacji, czy mistrz może sam zlecić pracę w nadgodzinach. Tę część pytania możesz skierować do HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Nadgodziny na zmianie III oraz godziny nadliczbowe po 22:00 na zmianie II są więc rozliczane dodatkiem 100%."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę (art. 151⁸ Kodeksu pracy)."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Dodatek za nadgodziny jest naliczany obok składników opisanych w Regulaminie wynagradzania (np. dodatku nocnego za tę samą godzinę)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli II zmiana jest przedłużona o pracę w godzinach nadliczbowych po 22:00, za godziny po 22:00 przysługuje dodatek nocny (zob. § 6)."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik może zamiast dodatku wnioskować o czas wolny (zob. § 6)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a shift master (mistrz) may order overtime on their own or what approval is required."
+ },
+ "usage": {
+  "input_tokens": 12228,
+  "output_tokens": 2149,
+  "cost_usd": 0.0613851,
+  "latency_s": 14.80727491696598
+ },
+ "response": {
+  "question_id": "Q168",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Dodatek: II zmiana kończy się o 22:00, więc 3 godziny po niej to godziny nadliczbowe w porze nocnej. Za te godziny jest dodatek za nadgodziny 100% [S3]. Do tego dochodzi dodatek nocny: 20% stawki z minimalnego wynagrodzenia oraz 5% stawki zasadniczej od spółki [S5]. Dodatek za nadgodziny jest liczony obok dodatku nocnego za tę samą godzinę [S3]. Dodatek za II zmianę nie jest liczony za te same godziny, bo po 22:00 przysługuje dodatek nocny [S1]. Zamiast dodatku za nadgodziny możesz wnioskować o czas wolny [S3]. Dokładną kwotę wyliczy Dział Kadr i Płac. Nie ma w dostępnych dokumentach informacji, czy mistrz może sam zlecić pracę w nadgodzinach. Tę część pytania możesz skierować do HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Nadgodziny na zmianie III oraz godziny nadliczbowe po 22:00 na zmianie II są więc rozliczane dodatkiem 100%.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę (art. 151⁸ Kodeksu pracy).",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Dodatek za nadgodziny jest naliczany obok składników opisanych w Regulaminie wynagradzania (np. dodatku nocnego za tę samą godzinę).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "Jeżeli II zmiana jest przedłużona o pracę w godzinach nadliczbowych po 22:00, za godziny po 22:00 przysługuje dodatek nocny (zob. § 6).",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Pracownik może zamiast dodatku wnioskować o czas wolny (zob. § 6).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a shift master (mistrz) may order overtime on their own or what approval is required.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "bm25": 16.2875
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "bm25": 14.6636
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "bm25": 12.5429
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "bm25": 11.9222
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "bm25": 10.355
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12228,
+   "output_tokens": 2149,
+   "cost_usd": 0.0613851,
+   "model_latency_s": 14.807
+  },
+  "latency_s": 14.809,
+  "model_action": "answer"
+ }
+}

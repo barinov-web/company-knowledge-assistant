@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Що робити:\n1. Повідомте про хворобу негайно, найпізніше у другий день відсутності [S1].\n2. Якщо можете, зробіть це до початку своєї зміни. Зателефонуйте або надішліть SMS до mistrza zmiany [S1].\n3. Можна також подати заявку в e-Kadry, у вкладці „Zgłoś nieobecność\". Це можна зробити з телефону, комп'ютера або кіоска [S1].\n4. Назвіть лише те, що ви хворі, і очікуваний час відсутності. Діагноз і назву хвороби не повідомляйте [S1].\n5. Лікар видає e-ZLA в електронній формі. Воно автоматично потрапляє до Działu Kadr i Płac, паперовий документ нести не треба [S2].\n\nБез своєчасного повідомлення відсутність вважається неусправедливленою. Це впливає на премію за відвідуваність [S1].\n\nУ документах немає окремого порядку повідомлення саме для керівників. Описано правило для працівників, яке йде через mistrza zmiany.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik zawiadamia pracodawcę o przyczynie nieobecności i przewidywanym czasie jej trwania niezwłocznie, najpóźniej w drugim dniu nieobecności"
+   },
+   {
+    "source_id": "S1",
+    "quote": "jeżeli to możliwe, przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie można też zrobić w e-Kadry, w zakładce „Zgłoś nieobecność\", z telefonu, komputera lub kiosku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności. Nie podaje rozpoznania ani nazwy choroby."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zaświadczenie lekarskie o czasowej niezdolności do pracy (e-ZLA) wystawia lekarz w formie elektronicznej. Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Brak zgłoszenia w terminie i brak usprawiedliwienia oznacza nieobecność nieusprawiedliwioną, co ma skutki opisane w Regulaminie pracy i w Regulaminie wynagradzania (utrata premii frekwencyjnej)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents give no separate notification procedure for a kierownik (manager); only the employee procedure via mistrz zmiany."
+ },
+ "usage": {
+  "input_tokens": 13151,
+  "output_tokens": 2330,
+  "cost_usd": 0.0668871,
+  "latency_s": 14.262704749999102
+ },
+ "response": {
+  "question_id": "D08-kierownik",
+  "role": "kierownik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Що робити:\n1. Повідомте про хворобу негайно, найпізніше у другий день відсутності [S1].\n2. Якщо можете, зробіть це до початку своєї зміни. Зателефонуйте або надішліть SMS до mistrza zmiany [S1].\n3. Можна також подати заявку в e-Kadry, у вкладці „Zgłoś nieobecność\". Це можна зробити з телефону, комп'ютера або кіоска [S1].\n4. Назвіть лише те, що ви хворі, і очікуваний час відсутності. Діагноз і назву хвороби не повідомляйте [S1].\n5. Лікар видає e-ZLA в електронній формі. Воно автоматично потрапляє до Działu Kadr i Płac, паперовий документ нести не треба [S2].\n\nБез своєчасного повідомлення відсутність вважається неусправедливленою. Це впливає на премію за відвідуваність [S1].\n\nУ документах немає окремого порядку повідомлення саме для керівників. Описано правило для працівників, яке йде через mistrza zmiany.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Pracownik zawiadamia pracodawcę o przyczynie nieobecności i przewidywanym czasie jej trwania niezwłocznie, najpóźniej w drugim dniu nieobecności",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "jeżeli to możliwe, przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Zgłoszenie można też zrobić w e-Kadry, w zakładce „Zgłoś nieobecność\", z telefonu, komputera lub kiosku.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności. Nie podaje rozpoznania ani nazwy choroby.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zaświadczenie lekarskie o czasowej niezdolności do pracy (e-ZLA) wystawia lekarz w formie elektronicznej. Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Brak zgłoszenia w terminie i brak usprawiedliwienia oznacza nieobecność nieusprawiedliwioną, co ma skutki opisane w Regulaminie pracy i w Regulaminie wynagradzania (utrata premii frekwencyjnej).",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents give no separate notification procedure for a kierownik (manager); only the employee procedure via mistrz zmiany.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.6551
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5791
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.5731
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5613
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.5602
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13151,
+   "output_tokens": 2330,
+   "cost_usd": 0.0668871,
+   "model_latency_s": 14.263
+  },
+  "latency_s": 14.264,
+  "model_action": "answer"
+ }
+}

@@ -112,7 +112,8 @@ def build_site(kb: KnowledgeBase) -> dict:
     write("quality", {"summary": main["summary"], "retrieval": _eval("retrieval-test"), "mode_names": MODE_NAMES,
                       "compare_cols": cols, "compare": rows, "injection_noscan": noscan,
                       "compare_note": meta_q.get("compare_note", ""), "cost_note": meta_q.get("cost_note", ""),
-                      "latency_note": meta_q.get("latency_note", "")})
+                      "latency_note": meta_q.get("latency_note", ""), "noscan_note": meta_q.get("noscan_note", ""),
+                      "retrieval_note": meta_q.get("retrieval_note", "")})
 
     report = json.loads((RESULTS_DIR / "reports" / f"hr-report-{TODAY.isoformat()}.json").read_text(encoding="utf-8"))
     write("report", report)

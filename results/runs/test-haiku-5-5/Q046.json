@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Kary porządkowej nie można zastosować po upływie 2 tygodni od dnia, w którym dowiedziano się o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia [S2]. Jeśli nieobecność pracownika uniemożliwia wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności, a fakt trzeba zapisać w aktach [S2]. Wysłuchanie pracownika przed karą jest obowiązkowe [S2]. Wewnętrznie notatka służbowa DYS-01 powstaje w ciągu 3 dni roboczych, a ocena prawna Działu Kadr i Płac w ciągu 5 dni roboczych od otrzymania notatki [S4].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia"
+   },
+   {
+    "source_id": "S2",
+    "quote": "bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zapisz tę okoliczność w aktach."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wysłuchanie jest obowiązkowe."
+   },
+   {
+    "source_id": "S4",
+    "quote": "sporządza w ciągu 3 dni roboczych dokument o nazwie notatka służbowa DYS-01"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Dział Kadr i Płac dokonuje oceny prawnej sprawy w ciągu 5 dni roboczych od otrzymania notatki."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12995,
+  "output_tokens": 2379,
+  "cost_usd": 0.00334921,
+  "latency_s": 10.430078791978303
+ },
+ "response": {
+  "question_id": "Q046",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Kary porządkowej nie można zastosować po upływie 2 tygodni od dnia, w którym dowiedziano się o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia [S2]. Jeśli nieobecność pracownika uniemożliwia wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności, a fakt trzeba zapisać w aktach [S2]. Wysłuchanie pracownika przed karą jest obowiązkowe [S2]. Wewnętrznie notatka służbowa DYS-01 powstaje w ciągu 3 dni roboczych, a ocena prawna Działu Kadr i Płac w ciągu 5 dni roboczych od otrzymania notatki [S4].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Zapisz tę okoliczność w aktach.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Wysłuchanie jest obowiązkowe.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "DYSC@1.2#4",
+    "quote": "sporządza w ciągu 3 dni roboczych dokument o nazwie notatka służbowa DYS-01",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 4. Wewnętrzne kroki postępowania (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "DYSC@1.2#4",
+    "quote": "Dział Kadr i Płac dokonuje oceny prawnej sprawy w ciągu 5 dni roboczych od otrzymania notatki.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 4. Wewnętrzne kroki postępowania (wersja 1.2, obowiązuje od 2025-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "DYSC@1.2#2",
+    "dense": 0.6618
+   },
+   {
+    "chunk_id": "DYSC@1.2#3",
+    "dense": 0.6465
+   },
+   {
+    "chunk_id": "DYSC@1.2#5",
+    "dense": 0.6406
+   },
+   {
+    "chunk_id": "DYSC@1.2#4",
+    "dense": 0.6322
+   },
+   {
+    "chunk_id": "DYSC@1.2#1",
+    "dense": 0.6285
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12995,
+   "output_tokens": 2379,
+   "cost_usd": 0.00334921,
+   "model_latency_s": 10.43
+  },
+  "latency_s": 10.433,
+  "model_action": "answer"
+ }
+}

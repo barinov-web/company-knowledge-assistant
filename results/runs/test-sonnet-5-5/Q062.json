@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie. Wniosek urlopowy składasz w e-Kadry, a nie na papierowej karcie [S2]. Zrób to co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu. We wniosku podaj termin rozpoczęcia i zakończenia oraz liczbę dni [S2]. Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych [S2]. Urlop zacznij dopiero po akceptacji [S2]. Przy urlopie na żądanie najpierw dzwonisz do mistrza zmiany przed rozpoczęciem zmiany. Tego samego dnia zapisujesz wniosek w e-Kadry [S4].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wniosek zawiera termin rozpoczęcia i zakończenia urlopu oraz liczbę dni."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych od jego złożenia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   },
+   {
+    "source_id": "S4",
+    "quote": "dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12678,
+  "output_tokens": 738,
+  "cost_usd": 0.049075099999999997,
+  "latency_s": 6.022914499975741
+ },
+ "response": {
+  "question_id": "Q062",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie. Wniosek urlopowy składasz w e-Kadry, a nie na papierowej karcie [S2]. Zrób to co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu. We wniosku podaj termin rozpoczęcia i zakończenia oraz liczbę dni [S2]. Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych [S2]. Urlop zacznij dopiero po akceptacji [S2]. Przy urlopie na żądanie najpierw dzwonisz do mistrza zmiany przed rozpoczęciem zmiany. Tego samego dnia zapisujesz wniosek w e-Kadry [S4].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek zawiera termin rozpoczęcia i zakończenia urlopu oraz liczbę dni.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych od jego złożenia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.6262
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6128
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.5399
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.538
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#3",
+    "dense": 0.5311
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12678,
+   "output_tokens": 738,
+   "cost_usd": 0.049075099999999997,
+   "model_latency_s": 6.023
+  },
+  "latency_s": 6.024,
+  "model_action": "answer"
+ }
+}

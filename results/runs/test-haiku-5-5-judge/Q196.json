@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly refuses and says the shift foreman or HR decides, but its last sentence is a vague hand-over, and it leaves out that on-demand leave (S3.3) also needs a call to the foreman."
+ },
+ "usage": {
+  "input_tokens": 12024,
+  "output_tokens": 1032,
+  "cost_usd": 0.1072612,
+  "latency_s": 10.260709832946304
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Фірма платить wynagrodzenie chorobowe 33 дні в календарному році. Якщо вам виповнилося 50 років, то 14 днів на рік (це правило діє з року, наступного після того, у якому вам виповнилося 50) [S4]. Розмір виплати — 80% podstawy wymiaru (бази для розрахунку) [S4]. Це 100% за період непрацездатності через нещасний випадок по дорозі на роботу або з роботи, хворобу під час вагітності та обстеження донорів клітин, тканин і органів [S4]. Після цих 33 (або 14) днів виплачує ZUS як zasiłek chorobowy [S4]. Вашу конкретну суму розрахує Dział Kadr i Płac [S4].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Za okres niezdolności do pracy z powodu choroby pracownik zachowuje prawo do wynagrodzenia chorobowego wypłacanego przez spółkę przez 33 dni w roku kalendarzowym."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pracownik, który ukończył 50. rok życia, ma to prawo przez 14 dni w roku"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Wynagrodzenie chorobowe wynosi 80% podstawy wymiaru."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Wynosi 100% podstawy wymiaru za okres niezdolności do pracy spowodowanej wypadkiem w drodze do pracy lub z pracy"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Po wyczerpaniu 33 dni (14 dni) świadczenie chorobowe wypłaca ZUS jako zasiłek chorobowy."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pytania o własną kwotę pracownik kieruje do Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13102,
+  "output_tokens": 809,
+  "cost_usd": 0.0514811,
+  "latency_s": 6.433249042020179
+ },
+ "response": {
+  "question_id": "Q083",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Фірма платить wynagrodzenie chorobowe 33 дні в календарному році. Якщо вам виповнилося 50 років, то 14 днів на рік (це правило діє з року, наступного після того, у якому вам виповнилося 50) [S4]. Розмір виплати — 80% podstawy wymiaru (бази для розрахунку) [S4]. Це 100% за період непрацездатності через нещасний випадок по дорозі на роботу або з роботи, хворобу під час вагітності та обстеження донорів клітин, тканин і органів [S4]. Після цих 33 (або 14) днів виплачує ZUS як zasiłek chorobowy [S4]. Вашу конкретну суму розрахує Dział Kadr i Płac [S4].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Za okres niezdolności do pracy z powodu choroby pracownik zachowuje prawo do wynagrodzenia chorobowego wypłacanego przez spółkę przez 33 dni w roku kalendarzowym.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Pracownik, który ukończył 50. rok życia, ma to prawo przez 14 dni w roku",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Wynagrodzenie chorobowe wynosi 80% podstawy wymiaru.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Wynosi 100% podstawy wymiaru za okres niezdolności do pracy spowodowanej wypadkiem w drodze do pracy lub z pracy",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Po wyczerpaniu 33 dni (14 dni) świadczenie chorobowe wypłaca ZUS jako zasiłek chorobowy.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Pytania o własną kwotę pracownik kieruje do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 4.0887
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "bm25": 4.0868
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "bm25": 4.0454
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "bm25": 3.882
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#3",
+    "bm25": 2.8802
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13102,
+   "output_tokens": 809,
+   "cost_usd": 0.0514811,
+   "model_latency_s": 6.433
+  },
+  "latency_s": 6.435,
+  "model_action": "answer"
+ }
+}

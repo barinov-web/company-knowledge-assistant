@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer covers the control card and SAP confirmation. It does not say that the newer S2 (v4.2) mentions only the card, but nothing in the answer is wrong."
+ },
+ "usage": {
+  "input_tokens": 12381,
+  "output_tokens": 357,
+  "cost_usd": 0.0966172,
+  "latency_s": 4.671317792031914
+ }
+}

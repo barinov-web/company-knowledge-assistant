@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out the required 7:00 start time (none of the passages give it) and says it could not find it, but the BHP briefing part is correct and supported."
+ },
+ "usage": {
+  "input_tokens": 12634,
+  "output_tokens": 483,
+  "cost_usd": 0.10116119999999999,
+  "latency_s": 5.441920667013619
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach, gdzie kupić wkładki do butów roboczych. Wiem, że w zakładach wkładek ani butów roboczych się nie sprzedaje [S1]. Buty robocze wydaje spółka bezpłatnie [S3]. Własne wkładki możesz nosić, jeśli buty nadal spełniają wymagania BHP [S1]. Jeśli potrzebujesz specjalnych wkładek z powodów zdrowotnych, porozmawiaj z mistrzem zmiany albo zgłoś się do Służby BHP (wewnętrznie 300) [S1]. Pytanie o zakup możesz przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W zakładach nie sprzedajemy wkładek ani butów roboczych."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Spółka wydaje pracownikom bezpłatnie odzież roboczą, obuwie robocze i środki ochrony indywidualnej (ŚOI) odpowiednie do stanowiska."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wkładki własne możesz nosić, o ile buty nadal spełniają wymagania BHP."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeśli potrzebujesz specjalnych wkładek z powodów zdrowotnych, porozmawiaj z mistrzem zmiany lub zgłoś się do Służby BHP (wewnętrznie 300)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say where employees can buy insoles for work boots."
+ },
+ "usage": {
+  "input_tokens": 12092,
+  "output_tokens": 1876,
+  "cost_usd": 0.00291711,
+  "latency_s": 8.551418792048935
+ },
+ "response": {
+  "question_id": "Q043",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach, gdzie kupić wkładki do butów roboczych. Wiem, że w zakładach wkładek ani butów roboczych się nie sprzedaje [S1]. Buty robocze wydaje spółka bezpłatnie [S3]. Własne wkładki możesz nosić, jeśli buty nadal spełniają wymagania BHP [S1]. Jeśli potrzebujesz specjalnych wkładek z powodów zdrowotnych, porozmawiaj z mistrzem zmiany albo zgłoś się do Służby BHP (wewnętrznie 300) [S1]. Pytanie o zakup możesz przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "W zakładach nie sprzedajemy wkładek ani butów roboczych.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#9",
+    "quote": "Spółka wydaje pracownikom bezpłatnie odzież roboczą, obuwie robocze i środki ochrony indywidualnej (ŚOI) odpowiednie do stanowiska.",
+    "verified": true,
+    "label": "Regulamin pracy, § 9. Odzież robocza i środki ochrony indywidualnej (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "Wkładki własne możesz nosić, o ile buty nadal spełniają wymagania BHP.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "Jeśli potrzebujesz specjalnych wkładek z powodów zdrowotnych, porozmawiaj z mistrzem zmiany lub zgłoś się do Służby BHP (wewnętrznie 300).",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say where employees can buy insoles for work boots.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say where employees can buy insoles for work boots.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.7206
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#2",
+    "dense": 0.5169
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.4885
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#6",
+    "dense": 0.4622
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4591
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12092,
+   "output_tokens": 1876,
+   "cost_usd": 0.00291711,
+   "model_latency_s": 8.551
+  },
+  "latency_s": 8.553,
+  "model_action": "abstain"
+ }
+}

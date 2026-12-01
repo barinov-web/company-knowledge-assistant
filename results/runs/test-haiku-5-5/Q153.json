@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wynik kontroli prasy przed zmianą wpisujesz w karcie kontroli, która znajduje się przy prasie [S1][S2]. Potem potwierdzasz kontrolę w SAP w ramach listy uruchomieniowej (SOP-LINIA) [S1]. Jeśli któreś zabezpieczenie nie działa, nie uruchamiaj prasy, oznacz ją tabliczką „Nie używać\" i od razu powiadom mistrza zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wynik kontroli operator wpisuje w karcie kontroli przy prasie i potwierdza w SAP w ramach listy uruchomieniowej (SOP-LINIA)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wynik kontroli operator wpisuje w karcie kontroli przy prasie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "operator nie uruchamia prasy, oznacza ją tabliczką „Nie używać” i natychmiast informuje mistrza zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13008,
+  "output_tokens": 999,
+  "cost_usd": 0.0026618099999999997,
+  "latency_s": 5.785977541003376
+ },
+ "response": {
+  "question_id": "Q153",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wynik kontroli prasy przed zmianą wpisujesz w karcie kontroli, która znajduje się przy prasie [S1][S2]. Potem potwierdzasz kontrolę w SAP w ramach listy uruchomieniowej (SOP-LINIA) [S1]. Jeśli któreś zabezpieczenie nie działa, nie uruchamiaj prasy, oznacz ją tabliczką „Nie używać\" i od razu powiadom mistrza zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "quote": "Wynik kontroli operator wpisuje w karcie kontroli przy prasie i potwierdza w SAP w ramach listy uruchomieniowej (SOP-LINIA).",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 2. Kontrola przed rozpoczęciem pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "quote": "Wynik kontroli operator wpisuje w karcie kontroli przy prasie.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 2. Uruchomienie linii: lista kontrolna (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "quote": "operator nie uruchamia prasy, oznacza ją tabliczką „Nie używać” i natychmiast informuje mistrza zmiany.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 2. Kontrola przed rozpoczęciem pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "dense": 0.5949
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5736
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5621
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.5409
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#3",
+    "dense": 0.5102
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13008,
+   "output_tokens": 999,
+   "cost_usd": 0.0026618099999999997,
+   "model_latency_s": 5.786
+  },
+  "latency_s": 5.788,
+  "model_action": "answer"
+ }
+}

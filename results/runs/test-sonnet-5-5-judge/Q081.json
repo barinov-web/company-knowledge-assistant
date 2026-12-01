@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives both required facts (UDT and 10 km/h) but leaves out that the company pays for renewal, which is optional detail."
+ },
+ "usage": {
+  "input_tokens": 11904,
+  "output_tokens": 348,
+  "cost_usd": 0.0926212,
+  "latency_s": 4.074858499981929
+ }
+}

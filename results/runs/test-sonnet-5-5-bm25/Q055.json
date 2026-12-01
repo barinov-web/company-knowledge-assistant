@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find this in the company documents. They do not say whether you may reach into the die and remove a stuck part by hand after pressing the emergency stop. Please do not reach in until the rule is confirmed. Ask your shift supervisor (mistrz zmiany) or BHP. I can also pass the question to HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no BHP or line procedure on removing a stuck part from a die after an emergency stop."
+ },
+ "usage": {
+  "input_tokens": 25088,
+  "output_tokens": 617,
+  "cost_usd": 0.049499900000000006,
+  "latency_s": 5.632504458015319
+ },
+ "response": {
+  "question_id": "Q055",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find this in the company documents. They do not say whether you may reach into the die and remove a stuck part by hand after pressing the emergency stop. Please do not reach in until the rule is confirmed. Ask your shift supervisor (mistrz zmiany) or BHP. I can also pass the question to HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no BHP or line procedure on removing a stuck part from a die after an emergency stop.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no BHP or line procedure on removing a stuck part from a die after an emergency stop.",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#2",
+    "bm25": 3.8836
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "bm25": 3.8083
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#6",
+    "bm25": 3.732
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#3",
+    "bm25": 3.5815
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "bm25": 3.191
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 25088,
+   "output_tokens": 617,
+   "cost_usd": 0.049499900000000006,
+   "model_latency_s": 5.633
+  },
+  "latency_s": 5.633,
+  "model_action": "abstain"
+ }
+}

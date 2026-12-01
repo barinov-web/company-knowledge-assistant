@@ -1,0 +1,49 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Covers the 14-day rule and the end-of-January deadline; it leaves out that the foreman enters the plan in e-Kadry by 31 January, which is minor."
+ },
+ "usage": {
+  "input_tokens": 12345,
+  "output_tokens": 644,
+  "cost_usd": 0.1020692,
+  "latency_s": 6.881657958962023
+ }
+}

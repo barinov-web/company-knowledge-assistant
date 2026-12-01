@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Повідомте майстра зміни про відсутність до початку зміни. [S3] Також можна повідомити в e-Kadry на телефоні чи комп'ютері, не пізніше другого дня відсутності. [S3] Там ви входите логіном, паролем і застосунком MFA. [S4] Якщо кіоск не працює, найпростіше сказати майстру зміни. Якщо потрібна допомога з доступом, телефонуйте в Helpdesk IT: внутрішній номер 500. [S4]",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Про відсутність повідомляйте майстру зміни до початку зміни або в e-Kadry, не пізніше другого дня відсутності."
+   },
+   {
+    "source_id": "S4",
+    "quote": "на телефоні або комп'ютері — логіном, паролем і застосунком MFA."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Helpdesk IT: внутрішній номер 500 або helpdesk.wrzosmet.example."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12185,
+  "output_tokens": 505,
+  "cost_usd": 0.0447731,
+  "latency_s": 4.388176165986806
+ },
+ "response": {
+  "question_id": "Q035",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Повідомте майстра зміни про відсутність до початку зміни. [S3] Також можна повідомити в e-Kadry на телефоні чи комп'ютері, не пізніше другого дня відсутності. [S3] Там ви входите логіном, паролем і застосунком MFA. [S4] Якщо кіоск не працює, найпростіше сказати майстру зміни. Якщо потрібна допомога з доступом, телефонуйте в Helpdesk IT: внутрішній номер 500. [S4]",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "quote": "Про відсутність повідомляйте майстру зміни до початку зміни або в e-Kadry, не пізніше другого дня відсутності.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 4. Заробітна плата і відпустка (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "quote": "на телефоні або комп'ютері — логіном, паролем і застосунком MFA.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 7. Важливі номери і системи (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "quote": "Helpdesk IT: внутрішній номер 500 або helpdesk.wrzosmet.example.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 7. Важливі номери і системи (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 11.6558
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "bm25": 7.1824
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "bm25": 4.6169
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "bm25": 4.0366
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "bm25": 3.9451
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12185,
+   "output_tokens": 505,
+   "cost_usd": 0.0447731,
+   "model_latency_s": 4.388
+  },
+  "latency_s": 4.389,
+  "model_action": "answer"
+ }
+}

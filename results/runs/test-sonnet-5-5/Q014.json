@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Zasiłek opiekuńczy (paid by ZUS) is available for up to 60 days per calendar year. This includes care of a sick child up to 14 years old. It is 80% of the base for calculating the allowance [S1]. Separately, you can get time off work for a child up to 14: 2 days or 16 hours per year, with pay kept. You choose days or hours at your first request of the year and cannot change it later that year [S1]. For other cases and limits, ask the HR and Payroll department (Dział Kadr i Płac) [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Przysługuje do 60 dni w roku kalendarzowym m.in. na opiekę nad dzieckiem do 8 lat w razie nieprzewidzianego zamknięcia żłobka, przedszkola lub szkoły oraz na opiekę nad chorym dzieckiem do 14 lat."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zwolnienie od pracy na dziecko do 14 lat: 2 dni albo 16 godzin w roku kalendarzowym, z zachowaniem prawa do wynagrodzenia (art. 188 Kodeksu pracy)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Inne przypadki i limity (dziecko niepełnosprawne, inni członkowie rodziny) podaje Dział Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13260,
+  "output_tokens": 635,
+  "cost_usd": 0.050373100000000004,
+  "latency_s": 5.4666843339800835
+ },
+ "response": {
+  "question_id": "Q014",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Zasiłek opiekuńczy (paid by ZUS) is available for up to 60 days per calendar year. This includes care of a sick child up to 14 years old. It is 80% of the base for calculating the allowance [S1]. Separately, you can get time off work for a child up to 14: 2 days or 16 hours per year, with pay kept. You choose days or hours at your first request of the year and cannot change it later that year [S1]. For other cases and limits, ask the HR and Payroll department (Dział Kadr i Płac) [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#7",
+    "quote": "Przysługuje do 60 dni w roku kalendarzowym m.in. na opiekę nad dzieckiem do 8 lat w razie nieprzewidzianego zamknięcia żłobka, przedszkola lub szkoły oraz na opiekę nad chorym dzieckiem do 14 lat.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 7. Opieka nad dzieckiem (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#7",
+    "quote": "Zwolnienie od pracy na dziecko do 14 lat: 2 dni albo 16 godzin w roku kalendarzowym, z zachowaniem prawa do wynagrodzenia (art. 188 Kodeksu pracy).",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 7. Opieka nad dzieckiem (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#7",
+    "quote": "Inne przypadki i limity (dziecko niepełnosprawne, inni członkowie rodziny) podaje Dział Kadr i Płac.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 7. Opieka nad dzieckiem (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.6565
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5827
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "dense": 0.5054
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "dense": 0.5013
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#5",
+    "dense": 0.497
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13260,
+   "output_tokens": 635,
+   "cost_usd": 0.050373100000000004,
+   "model_latency_s": 5.467
+  },
+  "latency_s": 5.468,
+  "model_action": "answer"
+ }
+}

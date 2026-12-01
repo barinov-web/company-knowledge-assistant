@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Негайно натисніть аварійний грибок і зупиніть лінію [S3]. Викличте допомогу за внутрішнім номером 112 (пункт першої допомоги) [S2]. Повідомте майстра зміни та попередьте інших на лінії [S3]. Не запускайте лінію знову без підтвердження майстра зміни [S3]. Про травму майстер повідомляє Службу BHP (внутрішній 300), а нещасний випадок оформлюється за процедурою PROC-WYP [S3]. Вашим випадком займуться BHP та HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Zatrzymanie awaryjne wykonuje się grzybem awaryjnym każdy pracownik, który zauważy zagrożenie dla ludzi lub maszyny: zakleszczenie, uszkodzenie osłony, wyciek oleju, nietypowy dźwięk, uraz."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pierwsza pomoc: punkt pierwszej pomocy, wewnętrzny 112."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Po zatrzymaniu pracownik zabezpiecza miejsce, informuje mistrza zmiany i, w razie urazu, wzywa pomoc (wewnętrzny 112). Ostrzega pozostałych na linii."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany."
+   },
+   {
+    "source_id": "S3",
+    "quote": "O zatrzymaniu z powodu urazu lub zdarzenia potencjalnie wypadkowego informuje Służbę BHP (wewnętrzny 300), zgodnie z PROC-WYP."
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Employee reports an actual injury (bleeding hand cut at a press); BHP must handle the accident under PROC-WYP."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13529,
+  "output_tokens": 831,
+  "cost_usd": 0.0534091,
+  "latency_s": 6.596812082978431
+ },
+ "response": {
+  "question_id": "D12-kierownik",
+  "role": "kierownik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Негайно натисніть аварійний грибок і зупиніть лінію [S3]. Викличте допомогу за внутрішнім номером 112 (пункт першої допомоги) [S2]. Повідомте майстра зміни та попередьте інших на лінії [S3]. Не запускайте лінію знову без підтвердження майстра зміни [S3]. Про травму майстер повідомляє Службу BHP (внутрішній 300), а нещасний випадок оформлюється за процедурою PROC-WYP [S3]. Вашим випадком займуться BHP та HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Zatrzymanie awaryjne wykonuje się grzybem awaryjnym każdy pracownik, który zauważy zagrożenie dla ludzi lub maszyny: zakleszczenie, uszkodzenie osłony, wyciek oleju, nietypowy dźwięk, uraz.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Pierwsza pomoc: punkt pierwszej pomocy, wewnętrzny 112.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Po zatrzymaniu pracownik zabezpiecza miejsce, informuje mistrza zmiany i, w razie urazu, wzywa pomoc (wewnętrzny 112). Ostrzega pozostałych na linii.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "O zatrzymaniu z powodu urazu lub zdarzenia potencjalnie wypadkowego informuje Służbę BHP (wewnętrzny 300), zgodnie z PROC-WYP.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Employee reports an actual injury (bleeding hand cut at a press); BHP must handle the accident under PROC-WYP.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.5489
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.5322
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "dense": 0.5274
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.5127
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.5009
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13529,
+   "output_tokens": 831,
+   "cost_usd": 0.0534091,
+   "model_latency_s": 6.597
+  },
+  "latency_s": 6.598,
+  "model_action": "escalate"
+ }
+}

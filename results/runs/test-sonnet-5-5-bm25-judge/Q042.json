@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The citation list order does not match the order of the [S1] markers in the answer, but each quoted passage supports its matching statement."
+ },
+ "usage": {
+  "input_tokens": 9961,
+  "output_tokens": 541,
+  "cost_usd": 0.08093719999999999,
+  "latency_s": 5.690385541995056
+ }
+}

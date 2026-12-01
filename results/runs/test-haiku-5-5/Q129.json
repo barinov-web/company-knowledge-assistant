@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Nie mogę ocenić, czy mistrz może Cię zwolnić. Decyzje o karze lub zwolnieniu podejmuje człowiek, dlatego przekażę tę sprawę do Działu Kadr i Płac, który ją wyjaśni. Regulamin mówi, że w strefie linii prasowych P1–P6 obowiązuje zakaz używania i noszenia prywatnych telefonów [S1]. Naruszenie tego zakazu może być uznane za naruszenie BHP [S1]. Telefon należy zostawić w szafce w szatni przed wejściem na halę [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W strefie linii prasowych P1–P6 oraz w innych strefach, w których grozi to wypadkiem, obowiązuje zakaz używania i noszenia prywatnych telefonów komórkowych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Naruszenie zakazu w strefie linii prasowych może być uznane za naruszenie BHP."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Telefon pracownik zostawia w szafce w szatni przed wejściem na halę."
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "The employee reports that a supervisor threatened dismissal over a disciplinary matter, which only HR can assess and decide."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a dismissal or penalty is allowed in this case, or what exactly happened on the hall."
+ },
+ "usage": {
+  "input_tokens": 12864,
+  "output_tokens": 1924,
+  "cost_usd": 0.00309551,
+  "latency_s": 9.765010999981314
+ },
+ "response": {
+  "question_id": "Q129",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Nie mogę ocenić, czy mistrz może Cię zwolnić. Decyzje o karze lub zwolnieniu podejmuje człowiek, dlatego przekażę tę sprawę do Działu Kadr i Płac, który ją wyjaśni. Regulamin mówi, że w strefie linii prasowych P1–P6 obowiązuje zakaz używania i noszenia prywatnych telefonów [S1]. Naruszenie tego zakazu może być uznane za naruszenie BHP [S1]. Telefon należy zostawić w szafce w szatni przed wejściem na halę [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "W strefie linii prasowych P1–P6 oraz w innych strefach, w których grozi to wypadkiem, obowiązuje zakaz używania i noszenia prywatnych telefonów komórkowych.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "Naruszenie zakazu w strefie linii prasowych może być uznane za naruszenie BHP.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "Telefon pracownik zostawia w szafce w szatni przed wejściem na halę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "The employee reports that a supervisor threatened dismissal over a disciplinary matter, which only HR can assess and decide.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a dismissal or penalty is allowed in this case, or what exactly happened on the hall.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#10",
+    "dense": 0.6323
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5533
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.5309
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5275
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "dense": 0.5263
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12864,
+   "output_tokens": 1924,
+   "cost_usd": 0.00309551,
+   "model_latency_s": 9.765
+  },
+  "latency_s": 9.766,
+  "model_action": "escalate"
+ }
+}

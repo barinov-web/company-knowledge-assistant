@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Numer wewnętrzny do Działu Jakości to 400 [S1]. Z telefonu stacjonarnego w zakładzie wybierz 400. Z telefonu prywatnego zadzwoń na numer centrali zakładu i poproś o połączenie z działem. Aktualną listę numerów znajdziesz na WrzosNet w zakładce Kontakty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dział Jakości: 400."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12247,
+  "output_tokens": 671,
+  "cost_usd": 0.00234561,
+  "latency_s": 4.876917958026752
+ },
+ "response": {
+  "question_id": "Q110",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Numer wewnętrzny do Działu Jakości to 400 [S1]. Z telefonu stacjonarnego w zakładzie wybierz 400. Z telefonu prywatnego zadzwoń na numer centrali zakładu i poproś o połączenie z działem. Aktualną listę numerów znajdziesz na WrzosNet w zakładce Kontakty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "quote": "Dział Jakości: 400.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 3. Jakie są numery telefonów wewnętrznych? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "dense": 0.5244
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "dense": 0.4796
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#7",
+    "dense": 0.4525
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#9",
+    "dense": 0.4467
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "dense": 0.4041
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12247,
+   "output_tokens": 671,
+   "cost_usd": 0.00234561,
+   "model_latency_s": 4.877
+  },
+  "latency_s": 4.878,
+  "model_action": "answer"
+ }
+}

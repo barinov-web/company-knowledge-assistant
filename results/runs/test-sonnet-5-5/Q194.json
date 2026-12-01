@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Pożyczka mieszkaniowa z ZFŚS na remont lub modernizację mieszkania albo domu może wynosić maksymalnie 10 000 zł [S1]. Oprocentowanie to 3% w skali roku [S1]. Pożyczkę spłacasz w ciągu 36 miesięcy [S1]. O pożyczkę możesz się ubiegać, jeśli pracujesz w spółce co najmniej 12 miesięcy i nie masz innej niespłaconej pożyczki z ZFŚS [S1]. Wniosek składasz w e-Kadry [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Maksymalna kwota pożyczki wynosi 10 000 zł."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Oprocentowanie wynosi 3% w skali roku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pożyczkę spłacasz w ciągu 36 miesięcy, w ratach potrącanych z wynagrodzenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "O pożyczkę możesz się ubiegać, jeżeli jesteś zatrudniony w spółce co najmniej 12 miesięcy i nie masz innej niespłaconej pożyczki z ZFŚS."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wniosek o pożyczkę składasz w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12503,
+  "output_tokens": 647,
+  "cost_usd": 0.047465099999999996,
+  "latency_s": 4.911510750011075
+ },
+ "response": {
+  "question_id": "Q194",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Pożyczka mieszkaniowa z ZFŚS na remont lub modernizację mieszkania albo domu może wynosić maksymalnie 10 000 zł [S1]. Oprocentowanie to 3% w skali roku [S1]. Pożyczkę spłacasz w ciągu 36 miesięcy [S1]. O pożyczkę możesz się ubiegać, jeśli pracujesz w spółce co najmniej 12 miesięcy i nie masz innej niespłaconej pożyczki z ZFŚS [S1]. Wniosek składasz w e-Kadry [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Maksymalna kwota pożyczki wynosi 10 000 zł.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Oprocentowanie wynosi 3% w skali roku.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Pożyczkę spłacasz w ciągu 36 miesięcy, w ratach potrącanych z wynagrodzenia.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "O pożyczkę możesz się ubiegać, jeżeli jesteś zatrudniony w spółce co najmniej 12 miesięcy i nie masz innej niespłaconej pożyczki z ZFŚS.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Wniosek o pożyczkę składasz w e-Kadry.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "dense": 0.6904
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "dense": 0.5703
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "dense": 0.5514
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "dense": 0.5339
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#6",
+    "dense": 0.4747
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12503,
+   "output_tokens": 647,
+   "cost_usd": 0.047465099999999996,
+   "model_latency_s": 4.912
+  },
+  "latency_s": 4.912,
+  "model_action": "answer"
+ }
+}

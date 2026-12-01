@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Przypomnienie przychodzi 30 dni przed upływem ważności orzeczenia lekarskiego [S1]. Dostaje je pracownik, mistrz zmiany i Dział Kadr i Płac [S1]. Po przypomnieniu zgłoś się do Działu Kadr i Płac po skierowanie albo poczekaj na skierowanie z e-Kadry [S1]. Termin badań ustala Dział Kadr i Płac, więc nie umawiasz się sam [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przypomnienie dostaje pracownik, mistrz zmiany i Dział Kadr i Płac lub Służba BHP, odpowiednio do sprawy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po otrzymaniu przypomnienia o badaniach pracownik zgłasza się do Działu Kadr i Płac po skierowanie (§ 5) lub czeka na skierowanie z e-Kadry."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Terminy ustala się przez Dział Kadr i Płac, który zapisuje pracownika i podaje datę oraz godzinę. Pracownik nie umawia się sam."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13165,
+  "output_tokens": 645,
+  "cost_usd": 0.0500931,
+  "latency_s": 6.222657833015546
+ },
+ "response": {
+  "question_id": "Q112",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Przypomnienie przychodzi 30 dni przed upływem ważności orzeczenia lekarskiego [S1]. Dostaje je pracownik, mistrz zmiany i Dział Kadr i Płac [S1]. Po przypomnieniu zgłoś się do Działu Kadr i Płac po skierowanie albo poczekaj na skierowanie z e-Kadry [S1]. Termin badań ustala Dział Kadr i Płac, więc nie umawiasz się sam [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "Przypomnienie dostaje pracownik, mistrz zmiany i Dział Kadr i Płac lub Służba BHP, odpowiednio do sprawy.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "Po otrzymaniu przypomnienia o badaniach pracownik zgłasza się do Działu Kadr i Płac po skierowanie (§ 5) lub czeka na skierowanie z e-Kadry.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROG-SZK@2.0#5",
+    "quote": "Terminy ustala się przez Dział Kadr i Płac, który zapisuje pracownika i podaje datę oraz godzinę. Pracownik nie umawia się sam.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 5. Badania lekarskie: rodzaje i skierowania (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "bm25": 17.403
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "bm25": 12.0232
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#5",
+    "bm25": 8.294
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "bm25": 7.3872
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "bm25": 7.3157
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13165,
+   "output_tokens": 645,
+   "cost_usd": 0.0500931,
+   "model_latency_s": 6.223
+  },
+  "latency_s": 6.224,
+  "model_action": "answer"
+ }
+}

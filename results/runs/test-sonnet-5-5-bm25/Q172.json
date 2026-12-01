@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wydruk odbierasz przy dowolnej drukarce w biurze, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku [S1]. Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach [S1]. Odbieraj wydruki od razu i nie zostawiaj w drukarce dokumentów z danymi osobowymi [S2]. Pracownicy produkcji nie mają własnych komputerów w biurze, więc o wydruk, np. zaświadczenie, poproś w Dziale Kadr i Płac albo u mistrza zmiany [S1]. Awarię drukarki zgłoś do Helpdesku IT [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "odbierasz go przy dowolnej drukarce, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nie zostawiaj wydruków z danymi osobowymi w drukarce. Odbieraj je od razu po wydrukowaniu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "poproś o niego w Dziale Kadr i Płac albo u mistrza zmiany. Awarię drukarki zgłoś do Helpdesku IT."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12259,
+  "output_tokens": 692,
+  "cost_usd": 0.0469391,
+  "latency_s": 5.9138099160045385
+ },
+ "response": {
+  "question_id": "Q172",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wydruk odbierasz przy dowolnej drukarce w biurze, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku [S1]. Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach [S1]. Odbieraj wydruki od razu i nie zostawiaj w drukarce dokumentów z danymi osobowymi [S2]. Pracownicy produkcji nie mają własnych komputerów w biurze, więc o wydruk, np. zaświadczenie, poproś w Dziale Kadr i Płac albo u mistrza zmiany [S1]. Awarię drukarki zgłoś do Helpdesku IT [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "odbierasz go przy dowolnej drukarce, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "RODO-AI@1.1#5",
+    "quote": "Nie zostawiaj wydruków z danymi osobowymi w drukarce. Odbieraj je od razu po wydrukowaniu.",
+    "verified": true,
+    "label": "Ochrona danych osobowych i zasady korzystania z asystenta AI, § 5. Podstawy bezpieczeństwa informacji (wersja 1.1, obowiązuje od 2026-08-02)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "poproś o niego w Dziale Kadr i Płac albo u mistrza zmiany. Awarię drukarki zgłoś do Helpdesku IT.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "bm25": 20.6293
+   },
+   {
+    "chunk_id": "RODO-AI@1.1#5",
+    "bm25": 9.1236
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "bm25": 3.5345
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#3",
+    "bm25": 3.461
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "bm25": 3.4359
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12259,
+   "output_tokens": 692,
+   "cost_usd": 0.0469391,
+   "model_latency_s": 5.914
+  },
+  "latency_s": 5.915,
+  "model_action": "answer"
+ }
+}

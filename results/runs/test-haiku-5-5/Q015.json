@@ -1,0 +1,103 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Документи розходяться. Процедура відпусток (версія 3.0, чинна з 01.01.2026) каже подати заяву в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S1]. Довідник для нових працівників (версія 2.1, від 01.09.2024) каже подати заяву щонайменше за 3 робочі дні до відпустки [S2][S3]. Я не можу визначити, яке правило діє, тому HR має підтвердити. Поки що безпечніше подати заяву за 7 календарних днів, бо це виконує обидві вимоги.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки"
+   },
+   {
+    "source_id": "S3",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents conflict on the deadline (7 calendar days vs. 3 working days); HR needs to confirm which rule applies."
+ },
+ "usage": {
+  "input_tokens": 12409,
+  "output_tokens": 1967,
+  "cost_usd": 0.00302601,
+  "latency_s": 9.32326491700951
+ },
+ "response": {
+  "question_id": "Q015",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Документи розходяться. Процедура відпусток (версія 3.0, чинна з 01.01.2026) каже подати заяву в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S1]. Довідник для нових працівників (версія 2.1, від 01.09.2024) каже подати заяву щонайменше за 3 робочі дні до відпустки [S2][S3]. Я не можу визначити, яке правило діє, тому HR має підтвердити. Поки що безпечніше подати заяву за 7 календарних днів, бо це виконує обидві вимоги.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "quote": "заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 4. Заробітна плата і відпустка (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 4. Wynagrodzenie i urlop (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents conflict on the deadline (7 calendar days vs. 3 working days); HR needs to confirm which rule applies.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6769
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.6175
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.6147
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5997
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.5927
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12409,
+   "output_tokens": 1967,
+   "cost_usd": 0.00302601,
+   "model_latency_s": 9.323
+  },
+  "latency_s": 9.325,
+  "model_action": "answer"
+ }
+}

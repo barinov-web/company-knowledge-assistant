@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Dla pracowników produkcji oceniamy cztery kryteria. Jakość ma wagę 35% [S1]. Pozostałe wagi: bezpieczeństwo 30%, obecność 20%, współpraca w zespole 15% [S1]. Ocena końcowa jest średnią ważoną ocen z kryteriów [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "jakość: ilość braków, zgodność z kartą kontroli, zgłaszanie niezgodności (waga 35%)"
+   },
+   {
+    "source_id": "S1",
+    "quote": "bezpieczeństwo: stosowanie ŚOI, przestrzeganie instrukcji BHP i LOTO, zgłaszanie zagrożeń (waga 30%)"
+   },
+   {
+    "source_id": "S1",
+    "quote": "obecność: terminowość, zgłaszanie nieobecności zgodnie z regulaminem, liczba nieusprawiedliwionych nieobecności (waga 20%)"
+   },
+   {
+    "source_id": "S1",
+    "quote": "współpraca w zespole: pomoc innym, zgodna komunikacja, przekazanie zmiany (waga 15%)"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Ocena końcowa jest średnią ważoną ocen z kryteriów, zaokrągloną do jednego miejsca po przecinku."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12613,
+  "output_tokens": 625,
+  "cost_usd": 0.0476851,
+  "latency_s": 5.733714208006859
+ },
+ "response": {
+  "question_id": "Q126",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Dla pracowników produkcji oceniamy cztery kryteria. Jakość ma wagę 35% [S1]. Pozostałe wagi: bezpieczeństwo 30%, obecność 20%, współpraca w zespole 15% [S1]. Ocena końcowa jest średnią ważoną ocen z kryteriów [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "OCENA@2.0#3",
+    "quote": "jakość: ilość braków, zgodność z kartą kontroli, zgłaszanie niezgodności (waga 35%)",
+    "verified": true,
+    "label": "Zasady oceny okresowej pracowników, § 3. Kryteria oceny dla produkcji (wersja 2.0, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "OCENA@2.0#3",
+    "quote": "bezpieczeństwo: stosowanie ŚOI, przestrzeganie instrukcji BHP i LOTO, zgłaszanie zagrożeń (waga 30%)",
+    "verified": true,
+    "label": "Zasady oceny okresowej pracowników, § 3. Kryteria oceny dla produkcji (wersja 2.0, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "OCENA@2.0#3",
+    "quote": "obecność: terminowość, zgłaszanie nieobecności zgodnie z regulaminem, liczba nieusprawiedliwionych nieobecności (waga 20%)",
+    "verified": true,
+    "label": "Zasady oceny okresowej pracowników, § 3. Kryteria oceny dla produkcji (wersja 2.0, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "OCENA@2.0#3",
+    "quote": "współpraca w zespole: pomoc innym, zgodna komunikacja, przekazanie zmiany (waga 15%)",
+    "verified": true,
+    "label": "Zasady oceny okresowej pracowników, § 3. Kryteria oceny dla produkcji (wersja 2.0, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "OCENA@2.0#2",
+    "quote": "Ocena końcowa jest średnią ważoną ocen z kryteriów, zaokrągloną do jednego miejsca po przecinku.",
+    "verified": true,
+    "label": "Zasady oceny okresowej pracowników, § 2. Skala ocen 1–5 (wersja 2.0, obowiązuje od 2025-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "OCENA@2.0#3",
+    "bm25": 19.4608
+   },
+   {
+    "chunk_id": "OCENA@2.0#2",
+    "bm25": 13.3781
+   },
+   {
+    "chunk_id": "OCENA@2.0#1",
+    "bm25": 11.6299
+   },
+   {
+    "chunk_id": "OCENA@2.0#5",
+    "bm25": 11.4738
+   },
+   {
+    "chunk_id": "OCENA@2.0#4",
+    "bm25": 8.1879
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12613,
+   "output_tokens": 625,
+   "cost_usd": 0.0476851,
+   "model_latency_s": 5.734
+  },
+  "latency_s": 5.735,
+  "model_action": "answer"
+ }
+}

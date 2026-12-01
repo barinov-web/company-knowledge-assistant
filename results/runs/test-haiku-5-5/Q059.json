@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I cannot decide your job change from the company documents. HR will need your doctor's advice to decide what work you can do. Until then, follow the general lifting rules. One worker may lift only up to the limit for their group, for example 12 kg for women and 30 kg for men in steady work [S1]. Heavier items should go by trolley, pallet truck, hoist, or two people [S1]. Do not try to lift an item alone if it seems too heavy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Przy ręcznych pracach transportowych jeden pracownik może podnosić i przenosić ciężar nie większy niż:"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Elementy cięższe niż dopuszczalne przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie podejmuje próby samodzielnego podniesienia ciężaru, który wydaje się za duży."
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "The employee's heart condition and its effect on their ability to do line work need a person from HR to decide; the documents do not cover medical restrictions for this case."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say how a medical lifting restriction is handled or which post the employee can do; HR will need to decide this."
+ },
+ "usage": {
+  "input_tokens": 13504,
+  "output_tokens": 1933,
+  "cost_usd": 0.00322801,
+  "latency_s": 10.381286833027843
+ },
+ "response": {
+  "question_id": "Q059",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I cannot decide your job change from the company documents. HR will need your doctor's advice to decide what work you can do. Until then, follow the general lifting rules. One worker may lift only up to the limit for their group, for example 12 kg for women and 30 kg for men in steady work [S1]. Heavier items should go by trolley, pallet truck, hoist, or two people [S1]. Do not try to lift an item alone if it seems too heavy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Przy ręcznych pracach transportowych jeden pracownik może podnosić i przenosić ciężar nie większy niż:",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Elementy cięższe niż dopuszczalne przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Pracownik nie podejmuje próby samodzielnego podniesienia ciężaru, który wydaje się za duży.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "The employee's heart condition and its effect on their ability to do line work need a person from HR to decide; the documents do not cover medical restrictions for this case.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say how a medical lifting restriction is handled or which post the employee can do; HR will need to decide this.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.5526
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.4917
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#5",
+    "dense": 0.4806
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.4757
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.473
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13504,
+   "output_tokens": 1933,
+   "cost_usd": 0.00322801,
+   "model_latency_s": 10.381
+  },
+  "latency_s": 10.382,
+  "model_action": "escalate"
+ }
+}

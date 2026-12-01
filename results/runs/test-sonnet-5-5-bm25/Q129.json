@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Czy mistrz może Cię zwolnić dyscyplinarnie, tego nie znalazłem w przepisach spółki. Tę sprawę oceni HR. Ogólna zasada jest taka: w strefie linii prasowych P1–P6 obowiązuje zakaz używania i noszenia prywatnych telefonów [S5]. Telefon zostawia się w szafce w szatni przed wejściem na halę [S5]. Naruszenie tego zakazu może być uznane za naruszenie BHP [S5]. Z telefonu możesz korzystać w pomieszczeniach socjalnych i na przerwach [S5]. W pilnej sprawie rodzinnej możesz poprosić mistrza o chwilowe zwolnienie ze stanowiska na rozmowę poza strefą zakazu [S5]. Twoją sprawę i ewentualną karę rozpatrzy HR.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "quote": "W strefie linii prasowych P1–P6 oraz w innych strefach, w których grozi to wypadkiem, obowiązuje zakaz używania i noszenia prywatnych telefonów komórkowych."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Telefon pracownik zostawia w szafce w szatni przed wejściem na halę."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Naruszenie zakazu w strefie linii prasowych może być uznane za naruszenie BHP."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Z telefonów prywatnych wolno korzystać w pomieszczeniach socjalnych, na przerwach i poza halami produkcyjnymi."
+   },
+   {
+    "source_id": "S5",
+    "quote": "W pilnych sprawach rodzinnych pracownik może poprosić mistrza zmiany o chwilowe zwolnienie ze stanowiska na rozmowę telefoniczną poza strefą zakazu."
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Pracownik pyta o groźbę zwolnienia dyscyplinarnego ze strony przełożonego; ocenę i decyzję podejmuje HR, nie asystent."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the disciplinary procedure or whether a phone violation can lead to dismissal."
+ },
+ "usage": {
+  "input_tokens": 12477,
+  "output_tokens": 1033,
+  "cost_usd": 0.0512211,
+  "latency_s": 7.590964375005569
+ },
+ "response": {
+  "question_id": "Q129",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Czy mistrz może Cię zwolnić dyscyplinarnie, tego nie znalazłem w przepisach spółki. Tę sprawę oceni HR. Ogólna zasada jest taka: w strefie linii prasowych P1–P6 obowiązuje zakaz używania i noszenia prywatnych telefonów [S5]. Telefon zostawia się w szafce w szatni przed wejściem na halę [S5]. Naruszenie tego zakazu może być uznane za naruszenie BHP [S5]. Z telefonu możesz korzystać w pomieszczeniach socjalnych i na przerwach [S5]. W pilnej sprawie rodzinnej możesz poprosić mistrza o chwilowe zwolnienie ze stanowiska na rozmowę poza strefą zakazu [S5]. Twoją sprawę i ewentualną karę rozpatrzy HR.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "W strefie linii prasowych P1–P6 oraz w innych strefach, w których grozi to wypadkiem, obowiązuje zakaz używania i noszenia prywatnych telefonów komórkowych.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "Telefon pracownik zostawia w szafce w szatni przed wejściem na halę.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "Naruszenie zakazu w strefie linii prasowych może być uznane za naruszenie BHP.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "Z telefonów prywatnych wolno korzystać w pomieszczeniach socjalnych, na przerwach i poza halami produkcyjnymi.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#10",
+    "quote": "W pilnych sprawach rodzinnych pracownik może poprosić mistrza zmiany o chwilowe zwolnienie ze stanowiska na rozmowę telefoniczną poza strefą zakazu.",
+    "verified": true,
+    "label": "Regulamin pracy, § 10. Telefony prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Pracownik pyta o groźbę zwolnienia dyscyplinarnego ze strony przełożonego; ocenę i decyzję podejmuje HR, nie asystent.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the disciplinary procedure or whether a phone violation can lead to dismissal.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "bm25": 13.1355
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "bm25": 10.8611
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "bm25": 10.7677
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "bm25": 7.9633
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#10",
+    "bm25": 7.7117
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12477,
+   "output_tokens": 1033,
+   "cost_usd": 0.0512211,
+   "model_latency_s": 7.591
+  },
+  "latency_s": 7.593,
+  "model_action": "escalate"
+ }
+}

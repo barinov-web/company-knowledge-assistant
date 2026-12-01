@@ -1,0 +1,115 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Dokumenty podają różne terminy, więc nie mogę jednoznacznie powiedzieć, czy zdążysz. Procedura urlopów mówi, że wniosek składa się w e-Kadry co najmniej 7 dni kalendarzowych przed urlopem [S1]. Przy 5 dniach to byłoby za późno. Informator dla nowych pracowników podaje inaczej: co najmniej 3 dni robocze przed urlopem [S5]. Według tego terminu mógłbyś zdążyć. HR potwierdzi, który termin obowiązuje. Możesz też skorzystać z urlopu na żądanie (4 dni w roku). Zgłaszasz go przed rozpoczęciem zmiany telefonem do mistrza i tego samego dnia zapisujesz wniosek w e-Kadry [S2]. Urlop zaczynasz dopiero po akceptacji wniosku [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S5",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "Which deadline (7 calendar days or 3 working days) currently applies is not clarified in the documents."
+ },
+ "usage": {
+  "input_tokens": 12523,
+  "output_tokens": 918,
+  "cost_usd": 0.050255100000000004,
+  "latency_s": 7.142098249983974
+ },
+ "response": {
+  "question_id": "Q165",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Dokumenty podają różne terminy, więc nie mogę jednoznacznie powiedzieć, czy zdążysz. Procedura urlopów mówi, że wniosek składa się w e-Kadry co najmniej 7 dni kalendarzowych przed urlopem [S1]. Przy 5 dniach to byłoby za późno. Informator dla nowych pracowników podaje inaczej: co najmniej 3 dni robocze przed urlopem [S5]. Według tego terminu mógłbyś zdążyć. HR potwierdzi, który termin obowiązuje. Możesz też skorzystać z urlopu na żądanie (4 dni w roku). Zgłaszasz go przed rozpoczęciem zmiany telefonem do mistrza i tego samego dnia zapisujesz wniosek w e-Kadry [S2]. Urlop zaczynasz dopiero po akceptacji wniosku [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 4. Wynagrodzenie i urlop (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany.",
+    "verified": false,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "Which deadline (7 calendar days or 3 working days) currently applies is not clarified in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.7094
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.6985
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.6432
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.628
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.6204
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "unverified_quotes": 1,
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12523,
+   "output_tokens": 918,
+   "cost_usd": 0.050255100000000004,
+   "model_latency_s": 7.142
+  },
+  "latency_s": 7.144,
+  "model_action": "answer"
+ }
+}

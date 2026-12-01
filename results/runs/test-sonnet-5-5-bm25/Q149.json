@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Не давайте пароль нікому. Працівник IT ніколи не просить пароль, навіть по телефону чи в месенджері [S2]. Пароль не можна передавати колегам, майстру зміни, працівникам відділу IT і відділу кадрів [S2]. Якщо підозрюєте, що хтось знає ваш пароль, змініть його одразу і повідомте Helpdesk IT як інцидент [S2]. Helpdesk IT: внутрішній номер 500 [S1].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Pracownik Działu IT nigdy nie prosi o hasło, także przez telefon czy komunikator."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nigdy nie udostępniaj hasła: kolegom, mistrzowi zmiany, pracownikom Działu IT ani Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Jeżeli podejrzewasz, że ktoś zna Twoje hasło, zmień je od razu i zgłoś sprawę do Helpdesku IT jako incydent."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Helpdesku IT (wewnętrznie 500)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12272,
+  "output_tokens": 579,
+  "cost_usd": 0.0458611,
+  "latency_s": 5.623871041985694
+ },
+ "response": {
+  "question_id": "Q149",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Не давайте пароль нікому. Працівник IT ніколи не просить пароль, навіть по телефону чи в месенджері [S2]. Пароль не можна передавати колегам, майстру зміни, працівникам відділу IT і відділу кадрів [S2]. Якщо підозрюєте, що хтось знає ваш пароль, змініть його одразу і повідомте Helpdesk IT як інцидент [S2]. Helpdesk IT: внутрішній номер 500 [S1].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "IT-DOST@3.0#2",
+    "quote": "Pracownik Działu IT nigdy nie prosi o hasło, także przez telefon czy komunikator.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 2. Hasło: długość i zmiana co 90 dni (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "IT-DOST@3.0#2",
+    "quote": "Nigdy nie udostępniaj hasła: kolegom, mistrzowi zmiany, pracownikom Działu IT ani Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 2. Hasło: długość i zmiana co 90 dni (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "IT-DOST@3.0#2",
+    "quote": "Jeżeli podejrzewasz, że ktoś zna Twoje hasło, zmień je od razu i zgłoś sprawę do Helpdesku IT jako incydent.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 2. Hasło: długość i zmiana co 90 dni (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#1",
+    "quote": "Helpdesku IT (wewnętrznie 500)",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 1. Konto pracownika i logowanie do e-Kadry (wersja 3.0, obowiązuje od 2026-02-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "bm25": 4.8451
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#2",
+    "bm25": 4.6605
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "bm25": 4.4255
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "bm25": 4.3412
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 4.0887
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12272,
+   "output_tokens": 579,
+   "cost_usd": 0.0458611,
+   "model_latency_s": 5.624
+  },
+  "latency_s": 5.625,
+  "model_action": "answer"
+ }
+}

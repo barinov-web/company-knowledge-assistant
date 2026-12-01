@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out that the first periodic training happens within 12 months of starting work, but that fact is not on the required list."
+ },
+ "usage": {
+  "input_tokens": 12770,
+  "output_tokens": 546,
+  "cost_usd": 0.1035092,
+  "latency_s": 5.87467245903099
+ }
+}

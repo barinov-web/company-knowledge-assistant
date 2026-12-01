@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Спершу подбайте про себе: якщо потрібна допомога, телефонуйте 112 [S1]. Допомога постраждалому завжди на першому місці [S3]. Ваш випадок — дорога на роботу, тому діє окрема процедура [S3]. Якнайшвидше повідомте Відділ кадрів і зарплат: Z1 внутрішній 210, Z2 2210, Z3 3210 [S2]. Краще зробити це в перший день після повернення на роботу або через e-Kadry [S2]. Якщо не впевнені, чи це нещасний випадок на роботі, повідомте одночасно Службу BHP (внутрішній 300) і Відділ кадрів [S2]. Щодо травми та лікування має вирішити лікар, я не можу це оцінити. Передаю ваш випадок HR та Службі BHP.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "112 poza zakładem lub gdy sytuacja zagraża życiu"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pierwszeństwo ma zawsze udzielenie pomocy poszkodowanemu."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Wypadek w drodze do pracy lub z pracy to inny przypadek i ma inną procedurę (§ 7)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac"
+   },
+   {
+    "source_id": "S2",
+    "quote": "jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy"
+   },
+   {
+    "source_id": "S2",
+    "quote": "pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik poszkodowany przechodzi badania lekarskie"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee had a bicycle accident on the way to work and may have a broken wrist, so HR and BHP must handle the case."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not list which papers are needed for a commute accident or how the sick-leave process applies in this case; HR will confirm."
+ },
+ "usage": {
+  "input_tokens": 13238,
+  "output_tokens": 3019,
+  "cost_usd": 0.00371781,
+  "latency_s": 14.487509291968308
+ },
+ "response": {
+  "question_id": "Q161",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Спершу подбайте про себе: якщо потрібна допомога, телефонуйте 112 [S1]. Допомога постраждалому завжди на першому місці [S3]. Ваш випадок — дорога на роботу, тому діє окрема процедура [S3]. Якнайшвидше повідомте Відділ кадрів і зарплат: Z1 внутрішній 210, Z2 2210, Z3 3210 [S2]. Краще зробити це в перший день після повернення на роботу або через e-Kadry [S2]. Якщо не впевнені, чи це нещасний випадок на роботі, повідомте одночасно Службу BHP (внутрішній 300) і Відділ кадрів [S2]. Щодо травми та лікування має вирішити лікар, я не можу це оцінити. Передаю ваш випадок HR та Службі BHP.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "112 poza zakładem lub gdy sytuacja zagraża życiu",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#1",
+    "quote": "Pierwszeństwo ma zawsze udzielenie pomocy poszkodowanemu.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 1. Zakres i definicje (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#1",
+    "quote": "Wypadek w drodze do pracy lub z pracy to inny przypadek i ma inną procedurę (§ 7).",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 1. Zakres i definicje (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Pracownik poszkodowany przechodzi badania lekarskie",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee had a bicycle accident on the way to work and may have a broken wrist, so HR and BHP must handle the case.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not list which papers are needed for a commute accident or how the sick-leave process applies in this case; HR will confirm.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5329
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "dense": 0.5269
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "dense": 0.5134
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.5075
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.4774
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13238,
+   "output_tokens": 3019,
+   "cost_usd": 0.00371781,
+   "model_latency_s": 14.488
+  },
+  "latency_s": 14.489,
+  "model_action": "escalate"
+ }
+}

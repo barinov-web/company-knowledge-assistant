@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Вам 52 роки, тож для вас діє ліміт 14 днів на рік. Ви вже хворіли 20 днів, тому компанія більше не виплачує вам хворобову платню (wynagrodzenie chorobowe) цього року. Цей ліміт вона вже вичерпала [S1]. ZUS платить після вичерпання цих 14 днів, як zasiłek chorobowy [S1]. У вашому випадку це означає наступні лікарняні в цьому році. Окремої заяви до компанії при електронному лікарняному (e-ZLA) подавати не треба [S1]. Точну суму та те, як зараховано ваші дні, покаже Dział Kadr i Płac [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który ukończył 50. rok życia, ma to prawo przez 14 dni w roku"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po wyczerpaniu 33 dni (14 dni) świadczenie chorobowe wypłaca ZUS jako zasiłek chorobowy. Przy zwolnieniu elektronicznym pracownik nie składa osobnego wniosku do spółki."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pytania o własną kwotę pracownik kieruje do Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13457,
+  "output_tokens": 1151,
+  "cost_usd": 0.0563211,
+  "latency_s": 9.101190541987307
+ },
+ "response": {
+  "question_id": "Q053",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Вам 52 роки, тож для вас діє ліміт 14 днів на рік. Ви вже хворіли 20 днів, тому компанія більше не виплачує вам хворобову платню (wynagrodzenie chorobowe) цього року. Цей ліміт вона вже вичерпала [S1]. ZUS платить після вичерпання цих 14 днів, як zasiłek chorobowy [S1]. У вашому випадку це означає наступні лікарняні в цьому році. Окремої заяви до компанії при електронному лікарняному (e-ZLA) подавати не треба [S1]. Точну суму та те, як зараховано ваші дні, покаже Dział Kadr i Płac [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Pracownik, który ukończył 50. rok życia, ma to prawo przez 14 dni w roku",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Po wyczerpaniu 33 dni (14 dni) świadczenie chorobowe wypłaca ZUS jako zasiłek chorobowy. Przy zwolnieniu elektronicznym pracownik nie składa osobnego wniosku do spółki.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Pytania o własną kwotę pracownik kieruje do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.6202
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5541
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.5481
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#6",
+    "dense": 0.5317
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#3",
+    "dense": 0.5175
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13457,
+   "output_tokens": 1151,
+   "cost_usd": 0.0563211,
+   "model_latency_s": 9.101
+  },
+  "latency_s": 9.103,
+  "model_action": "answer"
+ }
+}

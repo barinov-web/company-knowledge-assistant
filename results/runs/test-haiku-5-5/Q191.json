@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy terminu, w jakim HR wykonuje ocenę prawną sprawy po notatce od mistrza. Nie znalazłem też informacji, gdzie przechowywana jest teczka takiej sprawy. Z dokumentów wynika tylko, że mistrz zapisuje zgłoszenie w e-Kadry w zakładce „Zgłoś zdarzenie\" tego samego dnia [S1]. Potem Służba BHP przejmuje sprawę i wzywa zespół powypadkowy [S1]. Pytanie można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zapisuje zgłoszenie w e-Kadry w zakładce „Zgłoś zdarzenie\" tego samego dnia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Służba BHP przejmuje sprawę, sprawdza miejsce zdarzenia i wzywa zespół powypadkowy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give HR's deadline for a legal assessment after the foreman's note, or where the case file is stored."
+ },
+ "usage": {
+  "input_tokens": 12977,
+  "output_tokens": 1084,
+  "cost_usd": 0.00269811,
+  "latency_s": 6.212920624995604
+ },
+ "response": {
+  "question_id": "Q191",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy terminu, w jakim HR wykonuje ocenę prawną sprawy po notatce od mistrza. Nie znalazłem też informacji, gdzie przechowywana jest teczka takiej sprawy. Z dokumentów wynika tylko, że mistrz zapisuje zgłoszenie w e-Kadry w zakładce „Zgłoś zdarzenie\" tego samego dnia [S1]. Potem Służba BHP przejmuje sprawę i wzywa zespół powypadkowy [S1]. Pytanie można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#3",
+    "quote": "Mistrz zapisuje zgłoszenie w e-Kadry w zakładce „Zgłoś zdarzenie\" tego samego dnia.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 3. Powiadomienia wewnętrzne i zewnętrzne (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#3",
+    "quote": "Służba BHP przejmuje sprawę, sprawdza miejsce zdarzenia i wzywa zespół powypadkowy.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 3. Powiadomienia wewnętrzne i zewnętrzne (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not give HR's deadline for a legal assessment after the foreman's note, or where the case file is stored.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give HR's deadline for a legal assessment after the foreman's note, or where the case file is stored.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.5386
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.5344
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.5328
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.5176
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "dense": 0.5134
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12977,
+   "output_tokens": 1084,
+   "cost_usd": 0.00269811,
+   "model_latency_s": 6.213
+  },
+  "latency_s": 6.215,
+  "model_action": "abstain"
+ }
+}

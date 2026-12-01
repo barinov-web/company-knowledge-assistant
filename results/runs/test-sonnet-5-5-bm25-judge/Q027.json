@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "All required facts are given and supported by S3; \"jak najszybciej\" is only urging speed and is not a factual claim."
+ },
+ "usage": {
+  "input_tokens": 11687,
+  "output_tokens": 408,
+  "cost_usd": 0.09208519999999999,
+  "latency_s": 5.3319288329803385
+ }
+}

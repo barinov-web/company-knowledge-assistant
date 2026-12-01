@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": false
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": false
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and every claim is in S2, but the first three quoted citations are in the wrong order: each is attached to a different claim from the one it supports."
+ },
+ "usage": {
+  "input_tokens": 11931,
+  "output_tokens": 791,
+  "cost_usd": 0.10169720000000002,
+  "latency_s": 8.167665832967032
+ }
+}

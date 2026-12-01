@@ -1,0 +1,75 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find in the company documents which government websites HR uses to check the current rules for employing foreigners. The documents only say that the Dział Kadr i Płac (HR) notifies the powiatowy urząd pracy about work given to Ukrainian citizens [S1]. I can pass your question to HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not list any government websites HR uses to check rules on employing foreigners."
+ },
+ "usage": {
+  "input_tokens": 12320,
+  "output_tokens": 383,
+  "cost_usd": 0.0440931,
+  "latency_s": 5.598536624980625
+ },
+ "response": {
+  "question_id": "Q079",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find in the company documents which government websites HR uses to check the current rules for employing foreigners. The documents only say that the Dział Kadr i Płac (HR) notifies the powiatowy urząd pracy about work given to Ukrainian citizens [S1]. I can pass your question to HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not list any government websites HR uses to check rules on employing foreigners.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not list any government websites HR uses to check rules on employing foreigners.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "bm25": 3.2616
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "bm25": 3.2373
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#3",
+    "bm25": 3.2252
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 3.0985
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12320,
+   "output_tokens": 383,
+   "cost_usd": 0.0440931,
+   "model_latency_s": 5.599
+  },
+  "latency_s": 5.599,
+  "model_action": "abstain"
+ }
+}

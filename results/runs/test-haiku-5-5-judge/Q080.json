@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": false
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 0 sits after the \"first employment contract\" sentence, but the quoted text only gives the 3-month length; the passage does support the claim in its first sentence, which wasn't quoted."
+ },
+ "usage": {
+  "input_tokens": 12179,
+  "output_tokens": 809,
+  "cost_usd": 0.1040412,
+  "latency_s": 9.085669542022515
+ }
+}

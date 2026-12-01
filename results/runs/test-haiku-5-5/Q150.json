@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach informacji o tym, czy w nocy w sobotę jest w zakładzie lekarz zakładowy lub pielęgniarka. Pytanie możesz przekazać do HR. Czy w sobotę pracujesz na zmianie III, sprawdzisz w harmonogramie w e-Kadry: „Przydział pracownika do zmiany wynika z harmonogramu czasu pracy publikowanego w e-Kadry.” [S3]",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Przydział pracownika do zmiany wynika z harmonogramu czasu pracy publikowanego w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a company doctor or nurse is present during night shifts, including Saturday night."
+ },
+ "usage": {
+  "input_tokens": 12586,
+  "output_tokens": 1049,
+  "cost_usd": 0.00260241,
+  "latency_s": 6.103552624990698
+ },
+ "response": {
+  "question_id": "Q150",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach informacji o tym, czy w nocy w sobotę jest w zakładzie lekarz zakładowy lub pielęgniarka. Pytanie możesz przekazać do HR. Czy w sobotę pracujesz na zmianie III, sprawdzisz w harmonogramie w e-Kadry: „Przydział pracownika do zmiany wynika z harmonogramu czasu pracy publikowanego w e-Kadry.” [S3]",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#1",
+    "quote": "Przydział pracownika do zmiany wynika z harmonogramu czasu pracy publikowanego w e-Kadry.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 1. Zmiany robocze (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether a company doctor or nurse is present during night shifts, including Saturday night.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a company doctor or nurse is present during night shifts, including Saturday night.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.5571
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.5561
+   },
+   {
+    "chunk_id": "HARM@1.4#1",
+    "dense": 0.5547
+   },
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.552
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.5366
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12586,
+   "output_tokens": 1049,
+   "cost_usd": 0.00260241,
+   "model_latency_s": 6.104
+  },
+  "latency_s": 6.105,
+  "model_action": "abstain"
+ }
+}

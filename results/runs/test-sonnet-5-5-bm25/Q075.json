@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o ocenie okresowej w listopadzie, jej kryteriach ani o tym, ile procent waży jakość. Mogę przekazać to pytanie do HR. Z dokumentów wynika tylko, że istnieje miesięczna premia jakościowa w wysokości od 0% do 10% wynagrodzenia zasadniczego [S3], ale to nie jest opis oceny okresowej.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Pracownik może otrzymać premię jakościową w wysokości od 0% do 10% wynagrodzenia zasadniczego za dany miesiąc."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "No document describes a November periodic appraisal, its criteria or the weight of quality."
+ },
+ "usage": {
+  "input_tokens": 12798,
+  "output_tokens": 426,
+  "cost_usd": 0.0464351,
+  "latency_s": 5.317946124996524
+ },
+ "response": {
+  "question_id": "Q075",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o ocenie okresowej w listopadzie, jej kryteriach ani o tym, ile procent waży jakość. Mogę przekazać to pytanie do HR. Z dokumentów wynika tylko, że istnieje miesięczna premia jakościowa w wysokości od 0% do 10% wynagrodzenia zasadniczego [S3], ale to nie jest opis oceny okresowej.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#4",
+    "quote": "Pracownik może otrzymać premię jakościową w wysokości od 0% do 10% wynagrodzenia zasadniczego za dany miesiąc.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 4. Premia jakościowa (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "No document describes a November periodic appraisal, its criteria or the weight of quality.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "No document describes a November periodic appraisal, its criteria or the weight of quality.",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#9",
+    "bm25": 8.845
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#3",
+    "bm25": 5.4729
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "bm25": 5.183
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "bm25": 5.0123
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "bm25": 4.6165
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12798,
+   "output_tokens": 426,
+   "cost_usd": 0.0464351,
+   "model_latency_s": 5.318
+  },
+  "latency_s": 5.319,
+  "model_action": "abstain"
+ }
+}

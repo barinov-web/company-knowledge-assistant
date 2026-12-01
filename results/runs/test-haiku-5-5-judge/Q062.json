@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly names e-Kadry, the shift foreman's approval and the 7-day notice from PROC-URL. It does not explicitly say paper cards are an old rule."
+ },
+ "usage": {
+  "input_tokens": 12049,
+  "output_tokens": 409,
+  "cost_usd": 0.09500120000000001,
+  "latency_s": 4.773110457987059
+ }
+}

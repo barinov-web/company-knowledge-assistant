@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Dokumenty opisują to tak:\n- Obywatele Ukrainy, którzy przybyli do Polski w związku z wojną, pracują na podstawie specustawy z 12 marca 2022 r. Nie potrzebują osobnego zezwolenia na pracę [S1].\n- Pracownik ma przynieść do pierwszego dnia pracy dokument potwierdzający legalny pobyt w Polsce i numer PESEL, jeżeli go posiada. Dział Kadr i Płac robi kopie tych dokumentów [S1].\n- Dział Kadr i Płac powiadamia powiatowy urząd pracy o powierzeniu pracy w ciągu 14 dni od rozpoczęcia pracy [S1].\n- Przed rozpoczęciem pracy pracownik musi też mieć ważne orzeczenie lekarskie oraz instruktaż ogólny i stanowiskowy BHP [S5].\n\nDokumenty nie zawierają innej listy kontrolnej dla HR. Jeśli chodzi o konkretną osobę i jej status pobytowy, sprawę rozstrzyga HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Nie potrzebują osobnego zezwolenia na pracę."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Do pierwszego dnia pracy przynieś dokument potwierdzający legalny pobyt w Polsce i numer PESEL, jeżeli go posiadasz."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pracownik nie rozpoczyna pracy, jeżeli nie ma ważnego orzeczenia lekarskiego i nie odbył instruktażu ogólnego oraz stanowiskowego."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12829,
+  "output_tokens": 2179,
+  "cost_usd": 0.0640891,
+  "latency_s": 12.71179645799566
+ },
+ "response": {
+  "question_id": "D20-kierownik",
+  "role": "kierownik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Dokumenty opisują to tak:\n- Obywatele Ukrainy, którzy przybyli do Polski w związku z wojną, pracują na podstawie specustawy z 12 marca 2022 r. Nie potrzebują osobnego zezwolenia na pracę [S1].\n- Pracownik ma przynieść do pierwszego dnia pracy dokument potwierdzający legalny pobyt w Polsce i numer PESEL, jeżeli go posiada. Dział Kadr i Płac robi kopie tych dokumentów [S1].\n- Dział Kadr i Płac powiadamia powiatowy urząd pracy o powierzeniu pracy w ciągu 14 dni od rozpoczęcia pracy [S1].\n- Przed rozpoczęciem pracy pracownik musi też mieć ważne orzeczenie lekarskie oraz instruktaż ogólny i stanowiskowy BHP [S5].\n\nDokumenty nie zawierają innej listy kontrolnej dla HR. Jeśli chodzi o konkretną osobę i jej status pobytowy, sprawę rozstrzyga HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Nie potrzebują osobnego zezwolenia na pracę.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Do pierwszego dnia pracy przynieś dokument potwierdzający legalny pobyt w Polsce i numer PESEL, jeżeli go posiadasz.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Pracodawca powiadamia powiatowy urząd pracy o powierzeniu pracy obywatelowi Ukrainy w terminie 14 dni od dnia rozpoczęcia pracy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "BHP-OG@3.1#1",
+    "quote": "Pracownik nie rozpoczyna pracy, jeżeli nie ma ważnego orzeczenia lekarskiego i nie odbył instruktażu ogólnego oraz stanowiskowego.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 1. Zakres i obowiązki pracownika (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.6772
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "dense": 0.5333
+   },
+   {
+    "chunk_id": "DYSC@1.2#3",
+    "dense": 0.4829
+   },
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#6",
+    "dense": 0.4631
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "dense": 0.4606
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12829,
+   "output_tokens": 2179,
+   "cost_usd": 0.0640891,
+   "model_latency_s": 12.712
+  },
+  "latency_s": 12.714,
+  "model_action": "answer"
+ }
+}

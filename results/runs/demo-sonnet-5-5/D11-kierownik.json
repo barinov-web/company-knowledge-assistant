@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Загальне правило: періодичне навчання BHP проходять не рідше ніж раз на 3 роки. На посадах із особливо небезпечними роботами — не рідше ніж раз на рік [S1]. Перелік таких посад веде Służba BHP. Свій термін можна побачити в e-Kadry, у вкладці „Moje szkolenia\" [S1]. Для вас як kierownik діє окреме правило. Перше періодичне навчання потрібно пройти протягом 6 місяців від початку роботи. Подальші терміни й обсяг для керівників визначає Służba BHP [S1]. Точну періодичність для вашої посади уточніть у Służba BHP (внутрішній 300) [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Na stanowiskach, na których są wykonywane prace szczególnie niebezpieczne, szkolenie okresowe odbywa się nie rzadziej niż raz w roku"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik sprawdza w e-Kadry w zakładce „Moje szkolenia\", jaki obowiązuje go termin."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Osoby kierujące pracownikami (mistrzowie zmiany, kierownicy) przechodzą pierwsze szkolenie okresowe w okresie do 6 miesięcy od rozpoczęcia pracy. Dalsze terminy i zakres dla tych grup podaje Służba BHP."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Służba BHP: wewnętrzny 300."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the frequency of further periodic BHP training for managers (kierownicy); it is set by Służba BHP."
+ },
+ "usage": {
+  "input_tokens": 13103,
+  "output_tokens": 1441,
+  "cost_usd": 0.0578051,
+  "latency_s": 10.534459415997844
+ },
+ "response": {
+  "question_id": "D11-kierownik",
+  "role": "kierownik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Загальне правило: періодичне навчання BHP проходять не рідше ніж раз на 3 роки. На посадах із особливо небезпечними роботами — не рідше ніж раз на рік [S1]. Перелік таких посад веде Służba BHP. Свій термін можна побачити в e-Kadry, у вкладці „Moje szkolenia\" [S1]. Для вас як kierownik діє окреме правило. Перше періодичне навчання потрібно пройти протягом 6 місяців від початку роботи. Подальші терміни й обсяг для керівників визначає Służba BHP [S1]. Точну періодичність для вашої посади уточніть у Służba BHP (внутрішній 300) [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Na stanowiskach, na których są wykonywane prace szczególnie niebezpieczne, szkolenie okresowe odbywa się nie rzadziej niż raz w roku",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Pracownik sprawdza w e-Kadry w zakładce „Moje szkolenia\", jaki obowiązuje go termin.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Osoby kierujące pracownikami (mistrzowie zmiany, kierownicy) przechodzą pierwsze szkolenie okresowe w okresie do 6 miesięcy od rozpoczęcia pracy. Dalsze terminy i zakres dla tych grup podaje Służba BHP.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "BHP-OG@3.1#1",
+    "quote": "Służba BHP: wewnętrzny 300.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 1. Zakres i obowiązki pracownika (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the frequency of further periodic BHP training for managers (kierownicy); it is set by Służba BHP.",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#3",
+    "dense": 0.6681
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.5835
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#2",
+    "dense": 0.5803
+   },
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#6",
+    "dense": 0.561
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "dense": 0.5555
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13103,
+   "output_tokens": 1441,
+   "cost_usd": 0.0578051,
+   "model_latency_s": 10.534
+  },
+  "latency_s": 10.536,
+  "model_action": "answer"
+ }
+}

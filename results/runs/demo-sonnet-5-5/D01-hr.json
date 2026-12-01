@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Masz 4 dni urlopu na żądanie w każdym roku kalendarzowym. Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe [S1]. Wymiar 4 dni jest łączny u wszystkich pracodawców w danym roku. Jeśli zmieniłeś pracę, powiedz Działowi Kadr i Płac, ile dni już wykorzystałeś [S1].\n\nJak go wziąć:\n1. Najpóźniej przed rozpoczęciem swojej zmiany zadzwoń do mistrza zmiany [S1].\n2. Tego samego dnia zapisz wniosek w e-Kadry [S1].\n3. Nie musisz podawać powodu [S1].\n\nMistrz zmiany zatwierdza urlop w ramach tych 4 dni. Odmowa jest możliwa tylko wtedy, gdy wykorzystałeś już limit [S1]. Ile dni zostało Ci w tym roku, sprawdzisz w e-Kadry: „Moje urlopy\" [S4]. Jeśli jesteś chory, urlopu na żądanie się nie wykorzystuje, tylko obowiązuje Procedura zwolnień lekarskich [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który zmienił pracę, informuje Dział Kadr i Płac, ile dni urlopu na żądanie wykorzystał wcześniej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Tego samego dnia pracownik zapisuje wniosek w e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie zgłasza powodu urlopu na żądanie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Odmowa jest możliwa tylko wtedy, gdy pracownik wykorzystał już limit 4 dni."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\"."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Urlopu na żądanie nie wykorzystuje się, gdy pracownik jest niezdolny do pracy z powodu choroby."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12799,
+  "output_tokens": 1130,
+  "cost_usd": 0.0534791,
+  "latency_s": 11.554373166989535
+ },
+ "response": {
+  "question_id": "D01-hr",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Masz 4 dni urlopu na żądanie w każdym roku kalendarzowym. Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe [S1]. Wymiar 4 dni jest łączny u wszystkich pracodawców w danym roku. Jeśli zmieniłeś pracę, powiedz Działowi Kadr i Płac, ile dni już wykorzystałeś [S1].\n\nJak go wziąć:\n1. Najpóźniej przed rozpoczęciem swojej zmiany zadzwoń do mistrza zmiany [S1].\n2. Tego samego dnia zapisz wniosek w e-Kadry [S1].\n3. Nie musisz podawać powodu [S1].\n\nMistrz zmiany zatwierdza urlop w ramach tych 4 dni. Odmowa jest możliwa tylko wtedy, gdy wykorzystałeś już limit [S1]. Ile dni zostało Ci w tym roku, sprawdzisz w e-Kadry: „Moje urlopy\" [S4]. Jeśli jesteś chory, urlopu na żądanie się nie wykorzystuje, tylko obowiązuje Procedura zwolnień lekarskich [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik, który zmienił pracę, informuje Dział Kadr i Płac, ile dni urlopu na żądanie wykorzystał wcześniej.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Tego samego dnia pracownik zapisuje wniosek w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik nie zgłasza powodu urlopu na żądanie.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Odmowa jest możliwa tylko wtedy, gdy pracownik wykorzystał już limit 4 dni.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Urlopu na żądanie nie wykorzystuje się, gdy pracownik jest niezdolny do pracy z powodu choroby.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.7773
+   },
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#2",
+    "dense": 0.6816
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6802
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.6605
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.6445
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12799,
+   "output_tokens": 1130,
+   "cost_usd": 0.0534791,
+   "model_latency_s": 11.554
+  },
+  "latency_s": 11.558,
+  "model_action": "answer"
+ }
+}

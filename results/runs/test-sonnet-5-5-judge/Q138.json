@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer says a partial day is rounded \"to a whole day\", but S1 says it is rounded up. This is vague, not wrong."
+ },
+ "usage": {
+  "input_tokens": 12647,
+  "output_tokens": 376,
+  "cost_usd": 0.0991252,
+  "latency_s": 4.942811166984029
+ }
+}

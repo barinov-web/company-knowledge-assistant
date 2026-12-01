@@ -1,0 +1,125 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Pierwsze szkolenie okresowe na stanowisku robotniczym odbywa się w ciągu 12 miesięcy od rozpoczęcia pracy [S1]. Kolejne szkolenia są nie rzadziej niż raz na 3 lata. Na stanowiskach z pracami szczególnie niebezpiecznymi — nie rzadziej niż raz w roku [S1]. Swój termin sprawdzisz w e-Kadry w zakładce „Moje szkolenia\" [S1]. Wykaz stanowisk z pracami szczególnie niebezpiecznymi prowadzi Służba BHP (wewnętrzny 300) [S1][S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownicy na stanowiskach robotniczych przechodzą pierwsze szkolenie okresowe w okresie do 12 miesięcy od rozpoczęcia pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata."
+   },
+   {
+    "source_id": "S1",
+    "quote": "szkolenie okresowe odbywa się nie rzadziej niż raz w roku"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wykaz stanowisk, na których wykonywane są prace szczególnie niebezpieczne, prowadzi Służba BHP."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pytania o szkolenia pracownik kieruje do Służby BHP, wewnętrzny 300"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13101,
+  "output_tokens": 694,
+  "cost_usd": 0.0503271,
+  "latency_s": 6.173396416008472
+ },
+ "response": {
+  "question_id": "Q036",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Pierwsze szkolenie okresowe na stanowisku robotniczym odbywa się w ciągu 12 miesięcy od rozpoczęcia pracy [S1]. Kolejne szkolenia są nie rzadziej niż raz na 3 lata. Na stanowiskach z pracami szczególnie niebezpiecznymi — nie rzadziej niż raz w roku [S1]. Swój termin sprawdzisz w e-Kadry w zakładce „Moje szkolenia\" [S1]. Wykaz stanowisk z pracami szczególnie niebezpiecznymi prowadzi Służba BHP (wewnętrzny 300) [S1][S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Pracownicy na stanowiskach robotniczych przechodzą pierwsze szkolenie okresowe w okresie do 12 miesięcy od rozpoczęcia pracy",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "szkolenie okresowe odbywa się nie rzadziej niż raz w roku",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Wykaz stanowisk, na których wykonywane są prace szczególnie niebezpieczne, prowadzi Służba BHP.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROG-SZK@2.0#2",
+    "quote": "Pytania o szkolenia pracownik kieruje do Służby BHP, wewnętrzny 300",
+    "verified": false,
+    "label": "Szkolenia BHP i badania lekarskie, § 2. Szkolenie wstępne: instruktaż ogólny i stanowiskowy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#3",
+    "dense": 0.7854
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#2",
+    "dense": 0.6282
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.6156
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "dense": 0.5814
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#1",
+    "dense": 0.5768
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "unverified_quotes": 1
+  },
+  "usage": {
+   "input_tokens": 13101,
+   "output_tokens": 694,
+   "cost_usd": 0.0503271,
+   "model_latency_s": 6.173
+  },
+  "latency_s": 6.175,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Dokumenty podają różne terminy. Wg Procedury (wersja 3.0, od 01.01.2026) wniosek składa się co najmniej 7 dni kalendarzowych przed urlopem [S1]. Przy urlopie za 5 dni to już za późno. Starszy Informator dla nowych pracowników podaje 3 dni robocze przed urlopem [S5]. Nie wiem, który termin obowiązuje, dlatego HR musi to potwierdzić. Mistrz zmiany ma 3 dni robocze na decyzję. Jeśli nie zdecyduje, zgłoś sprawę do Działu Kadr i Płac [S1]. Urlop bez akceptacji jest nieobecnością nieusprawiedliwioną [S1]. Na krótkie wolne możesz rozważyć urlop na żądanie, ale tylko do 4 dni w roku [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S5",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem"
+   },
+   {
+    "source_id": "S1",
+    "quote": "W razie braku decyzji mistrza w tym terminie pracownik zgłasza sprawę do Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Urlop bez akceptacji jest nieobecnością nieusprawiedliwioną."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "Brak potwierdzenia, który termin składania wniosku obowiązuje (7 dni kalendarzowych czy 3 dni robocze); HR musi to potwierdzić."
+ },
+ "usage": {
+  "input_tokens": 12544,
+  "output_tokens": 2723,
+  "cost_usd": 0.00343101,
+  "latency_s": 12.848509709001519
+ },
+ "response": {
+  "question_id": "Q165",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Dokumenty podają różne terminy. Wg Procedury (wersja 3.0, od 01.01.2026) wniosek składa się co najmniej 7 dni kalendarzowych przed urlopem [S1]. Przy urlopie za 5 dni to już za późno. Starszy Informator dla nowych pracowników podaje 3 dni robocze przed urlopem [S5]. Nie wiem, który termin obowiązuje, dlatego HR musi to potwierdzić. Mistrz zmiany ma 3 dni robocze na decyzję. Jeśli nie zdecyduje, zgłoś sprawę do Działu Kadr i Płac [S1]. Urlop bez akceptacji jest nieobecnością nieusprawiedliwioną [S1]. Na krótkie wolne możesz rozważyć urlop na żądanie, ale tylko do 4 dni w roku [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 4. Wynagrodzenie i urlop (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "W razie braku decyzji mistrza w tym terminie pracownik zgłasza sprawę do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Urlop bez akceptacji jest nieobecnością nieusprawiedliwioną.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "Brak potwierdzenia, który termin składania wniosku obowiązuje (7 dni kalendarzowych czy 3 dni robocze); HR musi to potwierdzić.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.7094
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.6985
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.6432
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.628
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.6204
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12544,
+   "output_tokens": 2723,
+   "cost_usd": 0.00343101,
+   "model_latency_s": 12.849
+  },
+  "latency_s": 12.851,
+  "model_action": "answer"
+ }
+}

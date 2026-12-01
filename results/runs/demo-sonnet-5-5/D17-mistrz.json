@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki godzinowej operatora prasy w grupie G3. Możesz przekazać to pytanie do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no pay scale or hourly rate for grade G3 or the press operator position."
+ },
+ "usage": {
+  "input_tokens": 12700,
+  "output_tokens": 261,
+  "cost_usd": 0.044393100000000005,
+  "latency_s": 3.5290953750372864
+ },
+ "response": {
+  "question_id": "D17-mistrz",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki godzinowej operatora prasy w grupie G3. Możesz przekazać to pytanie do HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no pay scale or hourly rate for grade G3 or the press operator position.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no pay scale or hourly rate for grade G3 or the press operator position.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.4787
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4626
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.4382
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "dense": 0.4299
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#1",
+    "dense": 0.4286
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12700,
+   "output_tokens": 261,
+   "cost_usd": 0.044393100000000005,
+   "model_latency_s": 3.529
+  },
+  "latency_s": 3.53,
+  "model_action": "abstain"
+ }
+}

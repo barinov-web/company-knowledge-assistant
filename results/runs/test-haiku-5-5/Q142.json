@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов інформації про психолога або гарячу лінію для емоційної підтримки. Можна звернутися до Відділу кадрів і оплати праці або передати питання до HR, щоб отримати відповідь. Контакти для звернень: Відділ кадрів і оплати праці, внутрішній номер 210 (Z1), 2210 (Z2), 3210 (Z3) [S1]. Служба BHP, внутрішній номер 300 [S1]. Якщо потрібна термінова допомога, номер 112 [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Відділ кадрів і оплати праці: внутрішній номер 210 (Z1), 2210 (Z2), 3210 (Z3)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Служба BHP: внутрішній номер 300."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Поза заводом екстрений номер 112."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention a company psychologist, emotional support service, or wellbeing hotline."
+ },
+ "usage": {
+  "input_tokens": 12525,
+  "output_tokens": 1441,
+  "cost_usd": 0.0027862100000000003,
+  "latency_s": 8.276006957981735
+ },
+ "response": {
+  "question_id": "Q142",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов інформації про психолога або гарячу лінію для емоційної підтримки. Можна звернутися до Відділу кадрів і оплати праці або передати питання до HR, щоб отримати відповідь. Контакти для звернень: Відділ кадрів і оплати праці, внутрішній номер 210 (Z1), 2210 (Z2), 3210 (Z3) [S1]. Служба BHP, внутрішній номер 300 [S1]. Якщо потрібна термінова допомога, номер 112 [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "quote": "Відділ кадрів і оплати праці: внутрішній номер 210 (Z1), 2210 (Z2), 3210 (Z3).",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 7. Важливі номери і системи (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "quote": "Служба BHP: внутрішній номер 300.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 7. Важливі номери і системи (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "quote": "Поза заводом екстрений номер 112.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 7. Важливі номери і системи (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not mention a company psychologist, emotional support service, or wellbeing hotline.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention a company psychologist, emotional support service, or wellbeing hotline.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "dense": 0.5539
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#7",
+    "dense": 0.5393
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "dense": 0.5001
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#10",
+    "dense": 0.4738
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#1",
+    "dense": 0.4653
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12525,
+   "output_tokens": 1441,
+   "cost_usd": 0.0027862100000000003,
+   "model_latency_s": 8.276
+  },
+  "latency_s": 8.277,
+  "model_action": "abstain"
+ }
+}

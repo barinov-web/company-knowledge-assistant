@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Nie mogę zatwierdzić urlopu. Decyzję podejmuje mistrz zmiany. Wniosek składa się w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S2]. Urlop od jutra nie mieści się w tym terminie, chyba że chodzi o urlop na żądanie (4 dni w roku). Wniosek o taki urlop zgłasza się najpóźniej przed rozpoczęciem zmiany, dzwoniąc do mistrza zmiany, a tego samego dnia zapisuje się go w e-Kadry [S3]. Urlop na żądanie zatwierdza mistrz zmiany [S3]. Nie zaczynaj urlopu bez akceptacji, bo to nieobecność nieusprawiedliwiona [S2]. Jeśli nie możesz się dodzwonić do mistrza, sprawę przejmie HR.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S3",
+    "quote": "W spółce wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Mistrz zmiany zatwierdza urlop na żądanie w ramach tych 4 dni w e-Kadry."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku. Urlop bez akceptacji jest nieobecnością nieusprawiedliwioną."
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Pracownik prosi o zatwierdzenie urlopu, co może zrobić tylko mistrz zmiany lub HR."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12531,
+  "output_tokens": 860,
+  "cost_usd": 0.0497071,
+  "latency_s": 6.123526707990095
+ },
+ "response": {
+  "question_id": "Q196",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Nie mogę zatwierdzić urlopu. Decyzję podejmuje mistrz zmiany. Wniosek składa się w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S2]. Urlop od jutra nie mieści się w tym terminie, chyba że chodzi o urlop na żądanie (4 dni w roku). Wniosek o taki urlop zgłasza się najpóźniej przed rozpoczęciem zmiany, dzwoniąc do mistrza zmiany, a tego samego dnia zapisuje się go w e-Kadry [S3]. Urlop na żądanie zatwierdza mistrz zmiany [S3]. Nie zaczynaj urlopu bez akceptacji, bo to nieobecność nieusprawiedliwiona [S2]. Jeśli nie możesz się dodzwonić do mistrza, sprawę przejmie HR.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "W spółce wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Mistrz zmiany zatwierdza urlop na żądanie w ramach tych 4 dni w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku. Urlop bez akceptacji jest nieobecnością nieusprawiedliwioną.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Pracownik prosi o zatwierdzenie urlopu, co może zrobić tylko mistrz zmiany lub HR.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.5998
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.5955
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5727
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#8",
+    "dense": 0.5725
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.571
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12531,
+   "output_tokens": 860,
+   "cost_usd": 0.0497071,
+   "model_latency_s": 6.124
+  },
+  "latency_s": 6.125,
+  "model_action": "escalate"
+ }
+}

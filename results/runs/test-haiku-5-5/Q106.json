@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I could not find rules for Georgian citizens or for work declarations in the company documents. The rules I found apply to Ukrainian citizens only [S1]. Please ask HR (Dział Kadr i Płac) about your status and your deadline in January. Internal phone numbers: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210 [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi"
+   },
+   {
+    "source_id": "S5",
+    "quote": "Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210"
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "Whether you can keep working after January depends on your personal legal status and permit, which HR must check."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the rules for citizens of Georgia or for work declarations."
+ },
+ "usage": {
+  "input_tokens": 12841,
+  "output_tokens": 1194,
+  "cost_usd": 0.00272591,
+  "latency_s": 6.34558379201917
+ },
+ "response": {
+  "question_id": "Q106",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I could not find rules for Georgian citizens or for work declarations in the company documents. The rules I found apply to Ukrainian citizens only [S1]. Please ask HR (Dział Kadr i Płac) about your status and your deadline in January. Internal phone numbers: Z1 ext. 210, Z2 ext. 2210, Z3 ext. 3210 [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-L4@2.0#1",
+    "quote": "Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 1. Zakres procedury (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "Whether you can keep working after January depends on your personal legal status and permit, which HR must check.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the rules for citizens of Georgia or for work declarations.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.4988
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "dense": 0.4896
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.4563
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "dense": 0.4295
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "dense": 0.4291
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12841,
+   "output_tokens": 1194,
+   "cost_usd": 0.00272591,
+   "model_latency_s": 6.346
+  },
+  "latency_s": 6.347,
+  "model_action": "escalate"
+ }
+}

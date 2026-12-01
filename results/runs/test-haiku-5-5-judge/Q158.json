@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out that company systems can't be reached through the guest network, but that fact isn't required; the final sentence has no inline citation marker, although citation 3 supports it."
+ },
+ "usage": {
+  "input_tokens": 11551,
+  "output_tokens": 356,
+  "cost_usd": 0.0899572,
+  "latency_s": 4.516459083009977
+ }
+}

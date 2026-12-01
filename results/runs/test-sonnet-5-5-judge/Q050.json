@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "All three required facts are covered (112, BHP, zespół powypadkowy), but the answer does not give the team's members or the 14-day protocol deadline, which are not in the passages, and its last sentence blurs BHP with the post-accident team."
+ },
+ "usage": {
+  "input_tokens": 13001,
+  "output_tokens": 833,
+  "cost_usd": 0.11109720000000001,
+  "latency_s": 8.05894099996658
+ }
+}

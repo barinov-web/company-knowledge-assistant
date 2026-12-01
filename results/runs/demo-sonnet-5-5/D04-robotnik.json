@@ -1,0 +1,114 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Two company documents give different rates for the second shift (14:00–22:00) allowance. The Regulamin wynagradzania says 6% of the base rate (stawka zasadnicza) for each hour worked on that shift [S1]. The System zmianowy i harmonogramy czasu pracy says 5% of the base rate for each hour [S2]. Both agree that it is paid only for hours actually worked [S1][S2]. I can't say which rate applies, so HR (Dział Kadr i Płac) will confirm it.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie"
+   },
+   {
+    "source_id": "S2",
+    "quote": "dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatek za II zmianę jest naliczany za godziny faktycznie przepracowane na II zmianie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dodatek za II zmianę jest naliczany za godziny faktycznie przepracowane na II zmianie."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents do not say which of the two rates (6% or 5%) takes precedence."
+ },
+ "usage": {
+  "input_tokens": 12172,
+  "output_tokens": 587,
+  "cost_usd": 0.0455411,
+  "latency_s": 6.176293916942086
+ },
+ "response": {
+  "question_id": "D04-robotnik",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Two company documents give different rates for the second shift (14:00–22:00) allowance. The Regulamin wynagradzania says 6% of the base rate (stawka zasadnicza) for each hour worked on that shift [S1]. The System zmianowy i harmonogramy czasu pracy says 5% of the base rate for each hour [S2]. Both agree that it is paid only for hours actually worked [S1][S2]. I can't say which rate applies, so HR (Dział Kadr i Płac) will confirm it.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "Dodatek za II zmianę jest naliczany za godziny faktycznie przepracowane na II zmianie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Dodatek za II zmianę jest naliczany za godziny faktycznie przepracowane na II zmianie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents do not say which of the two rates (6% or 5%) takes precedence.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.6762
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.6389
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5971
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5919
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5405
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12172,
+   "output_tokens": 587,
+   "cost_usd": 0.0455411,
+   "model_latency_s": 6.176
+  },
+  "latency_s": 6.177,
+  "model_action": "answer"
+ }
+}

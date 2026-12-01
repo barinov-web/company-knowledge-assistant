@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer never names MedPunkt, the occupational medicine clinic where the exams are done, which is a required fact."
+ },
+ "usage": {
+  "input_tokens": 12631,
+  "output_tokens": 538,
+  "cost_usd": 0.1022372,
+  "latency_s": 5.899663708987646
+ }
+}

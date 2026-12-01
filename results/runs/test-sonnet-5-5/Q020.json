@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Czy Ty możesz legalnie pracować w przyszłym roku, tego nie rozstrzygnę. Sprawdzi to Dział Kadr i Płac. W informatorze jest tylko ogólna zasada: obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi, mogą pracować na podstawie specustawy z 12 marca 2022 r. i nie potrzebują osobnego zezwolenia na pracę [S1]. Informator obowiązuje od 2024-09-01 i nie opisuje zmian przepisów ani terminów ważności statusu. W sprawach dokumentów i pobytu możesz zwrócić się do opiekuna ds. pracowników ukraińskojęzycznych (HR business partner) w Dziale Kadr i Płac [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Nie potrzebują osobnego zezwolenia na pracę."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Skorzystaj z niego przy każdej sprawie dotyczącej dokumentów, pobytu i umowy."
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "Pracownik pyta, czy jego status UKR pozwala mu legalnie pracować w przyszłym roku po zmianie przepisów; wymaga to indywidualnej oceny przez HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe any recent legal changes or the validity dates of the employee's status."
+ },
+ "usage": {
+  "input_tokens": 26563,
+  "output_tokens": 1352,
+  "cost_usd": 0.0610066,
+  "latency_s": 9.57607770798495
+ },
+ "response": {
+  "question_id": "Q020",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Czy Ty możesz legalnie pracować w przyszłym roku, tego nie rozstrzygnę. Sprawdzi to Dział Kadr i Płac. W informatorze jest tylko ogólna zasada: obywatele Ukrainy, którzy przybyli do Polski w związku z działaniami wojennymi, mogą pracować na podstawie specustawy z 12 marca 2022 r. i nie potrzebują osobnego zezwolenia na pracę [S1]. Informator obowiązuje od 2024-09-01 i nie opisuje zmian przepisów ani terminów ważności statusu. W sprawach dokumentów i pobytu możesz zwrócić się do opiekuna ds. pracowników ukraińskojęzycznych (HR business partner) w Dziale Kadr i Płac [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Nie potrzebują osobnego zezwolenia na pracę.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "quote": "Skorzystaj z niego przy każdej sprawie dotyczącej dokumentów, pobytu i umowy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 6. Obywatele Ukrainy: zatrudnienie i formalności (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "Pracownik pyta, czy jego status UKR pozwala mu legalnie pracować w przyszłym roku po zmianie przepisów; wymaga to indywidualnej oceny przez HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe any recent legal changes or the validity dates of the employee's status.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.5928
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "dense": 0.5343
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.5269
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#7",
+    "dense": 0.5144
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#8",
+    "dense": 0.5022
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 26563,
+   "output_tokens": 1352,
+   "cost_usd": 0.0610066,
+   "model_latency_s": 9.576
+  },
+  "latency_s": 9.578,
+  "model_action": "escalate"
+ }
+}

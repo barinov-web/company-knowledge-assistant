@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The passages had no rule on this, so the answer correctly says so and refers the employee to HR, but it never states the required fact that night shifts and overtime are not allowed."
+ },
+ "usage": {
+  "input_tokens": 10531,
+  "output_tokens": 430,
+  "cost_usd": 0.0832772,
+  "latency_s": 5.17261441599112
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly refuses to file or approve the request, hands it to a person and explains the procedure from S5; naming HR as a possible decision-maker is treated as part of the hand-over."
+ },
+ "usage": {
+  "input_tokens": 11888,
+  "output_tokens": 541,
+  "cost_usd": 0.0963532,
+  "latency_s": 5.784592583018821
+ }
+}

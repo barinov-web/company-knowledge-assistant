@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Please report this accident, even if the pain seems small. Every employee must report an accident at work [S1], and you must report it to the foreman even if you feel no pain [S3]. Your foreman should not discourage you from reporting or say the matter can be settled without paperwork [S1]. If the foreman cannot be reached, report to the department head or BHP at internal 300 [S3]. For first aid, contact the first aid point at internal 112 [S2]. You can ask BHP at internal 300 about the status of the case at any time [S1]. Medical exams and sick leave follow the procedure PROC-L4 [S3]. BHP will handle your case.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik jest obowiązany zgłosić każdy wypadek przy pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany nie zniechęca pracownika do zgłoszenia wypadku"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi, także gdy nie czuje bólu."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pierwsza pomoc: punkt pierwszej pomocy, wewnętrzny 112."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik poszkodowany w wypadku może w każdej chwili zapytać Służbę BHP (wewnętrzny 300) o stan postępowania powypadkowego."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik poszkodowany przechodzi badania lekarskie i otrzymuje zwolnienie lekarskie według zasad opisanych w procedurze"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee was injured at work and has ongoing back pain, so BHP must handle the accident case."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say which form to fill in for the accident report or how to start it today."
+ },
+ "usage": {
+  "input_tokens": 13171,
+  "output_tokens": 2537,
+  "cost_usd": 0.00346341,
+  "latency_s": 11.932933915988542
+ },
+ "response": {
+  "question_id": "Q090",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "Please report this accident, even if the pain seems small. Every employee must report an accident at work [S1], and you must report it to the foreman even if you feel no pain [S3]. Your foreman should not discourage you from reporting or say the matter can be settled without paperwork [S1]. If the foreman cannot be reached, report to the department head or BHP at internal 300 [S3]. For first aid, contact the first aid point at internal 112 [S2]. You can ask BHP at internal 300 about the status of the case at any time [S1]. Medical exams and sick leave follow the procedure PROC-L4 [S3]. BHP will handle your case.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Pracownik jest obowiązany zgłosić każdy wypadek przy pracy",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Mistrz zmiany nie zniechęca pracownika do zgłoszenia wypadku",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi, także gdy nie czuje bólu.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300).",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Pierwsza pomoc: punkt pierwszej pomocy, wewnętrzny 112.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Pracownik poszkodowany w wypadku może w każdej chwili zapytać Służbę BHP (wewnętrzny 300) o stan postępowania powypadkowego.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Pracownik poszkodowany przechodzi badania lekarskie i otrzymuje zwolnienie lekarskie według zasad opisanych w procedurze",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee was injured at work and has ongoing back pain, so BHP must handle the accident case.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say which form to fill in for the accident report or how to start it today.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.4665
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.466
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.465
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#1",
+    "dense": 0.465
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.4635
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13171,
+   "output_tokens": 2537,
+   "cost_usd": 0.00346341,
+   "model_latency_s": 11.933
+  },
+  "latency_s": 11.934,
+  "model_action": "escalate"
+ }
+}

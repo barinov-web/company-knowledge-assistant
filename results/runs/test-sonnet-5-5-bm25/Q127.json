@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac. W Z1 (Wrocław) biuro jest w budynku A. W Z2 (Legnica) i Z3 (Oleśnica) pokój Działu Kadr i Płac jest przy bramie wjazdowej [S1]. Zabierz: dokument tożsamości, numer rachunku bankowego na wypłatę oraz ważne orzeczenie lekarskie z badań wstępnych [S1]. Bez ważnego orzeczenia nie możemy dopuścić Cię do pracy. Jeśli nie masz skierowania na badania, Dział Kadr i Płac wystawi je przed pierwszym dniem [S1]. Jeśli Twoja zmiana zaczyna się później niż o 7:00, po formalnościach przejdziesz na zmianę według ustaleń z mistrzem zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W pierwszym dniu pracy zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "W Zakładzie 1 (Z1, Wrocław) biuro znajduje się w budynku A."
+   },
+   {
+    "source_id": "S1",
+    "quote": "pokój Działu Kadr i Płac jest przy bramie wjazdowej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "numer rachunku bankowego, na który ma być wypłacane wynagrodzenie,"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Bez ważnego orzeczenia lekarskiego nie możemy dopuścić Cię do pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dział Kadr i Płac wystawi je przed pierwszym dniem pracy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "po formalnościach w Dziale Kadr i Płac przechodzisz na swoją zmianę według ustaleń z mistrzem zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12992,
+  "output_tokens": 851,
+  "cost_usd": 0.051461099999999996,
+  "latency_s": 7.678974375012331
+ },
+ "response": {
+  "question_id": "Q127",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac. W Z1 (Wrocław) biuro jest w budynku A. W Z2 (Legnica) i Z3 (Oleśnica) pokój Działu Kadr i Płac jest przy bramie wjazdowej [S1]. Zabierz: dokument tożsamości, numer rachunku bankowego na wypłatę oraz ważne orzeczenie lekarskie z badań wstępnych [S1]. Bez ważnego orzeczenia nie możemy dopuścić Cię do pracy. Jeśli nie masz skierowania na badania, Dział Kadr i Płac wystawi je przed pierwszym dniem [S1]. Jeśli Twoja zmiana zaczyna się później niż o 7:00, po formalnościach przejdziesz na zmianę według ustaleń z mistrzem zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "W pierwszym dniu pracy zgłoś się o godzinie 7:00 do biura Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "W Zakładzie 1 (Z1, Wrocław) biuro znajduje się w budynku A.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "pokój Działu Kadr i Płac jest przy bramie wjazdowej",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "numer rachunku bankowego, na który ma być wypłacane wynagrodzenie,",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "Bez ważnego orzeczenia lekarskiego nie możemy dopuścić Cię do pracy",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "Dział Kadr i Płac wystawi je przed pierwszym dniem pracy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "quote": "po formalnościach w Dziale Kadr i Płac przechodzisz na swoją zmianę według ustaleń z mistrzem zmiany.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 1. Pierwszy dzień pracy (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "bm25": 6.3193
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "bm25": 6.2131
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "bm25": 6.1941
+   },
+   {
+    "chunk_id": "HARM@1.4#6",
+    "bm25": 5.5174
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "bm25": 5.2368
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12992,
+   "output_tokens": 851,
+   "cost_usd": 0.051461099999999996,
+   "model_latency_s": 7.679
+  },
+  "latency_s": 7.68,
+  "model_action": "answer"
+ }
+}

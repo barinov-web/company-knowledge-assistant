@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy kwoty stawki godzinowej operatora prasy. Stawki dla grup zaszeregowania G1–G8 są w Taryfikatorze, który ma ograniczony dostęp i znajduje się w Dziale Kadr i Płac [S1]. Własną stawkę znajdziesz w umowie o pracę lub w aneksie, a pytania o nią zadajesz w Dziale Kadr i Płac [S1]. Mogę przekazać to pytanie do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate amount for the press operator grade is not in the documents (the tariff table is restricted and not printed)."
+ },
+ "usage": {
+  "input_tokens": 12813,
+  "output_tokens": 538,
+  "cost_usd": 0.0476151,
+  "latency_s": 4.9058172079967335
+ },
+ "response": {
+  "question_id": "Q007",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy kwoty stawki godzinowej operatora prasy. Stawki dla grup zaszeregowania G1–G8 są w Taryfikatorze, który ma ograniczony dostęp i znajduje się w Dziale Kadr i Płac [S1]. Własną stawkę znajdziesz w umowie o pracę lub w aneksie, a pytania o nią zadajesz w Dziale Kadr i Płac [S1]. Mogę przekazać to pytanie do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The hourly rate amount for the press operator grade is not in the documents (the tariff table is restricted and not printed).",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate amount for the press operator grade is not in the documents (the tariff table is restricted and not printed).",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "bm25": 9.2977
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "bm25": 8.8879
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "bm25": 7.2471
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "bm25": 7.1278
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "bm25": 6.9239
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12813,
+   "output_tokens": 538,
+   "cost_usd": 0.0476151,
+   "model_latency_s": 4.906
+  },
+  "latency_s": 4.907,
+  "model_action": "abstain"
+ }
+}

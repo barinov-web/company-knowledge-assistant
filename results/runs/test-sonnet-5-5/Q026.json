@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Porą nocną jest czas od 22:00 do 6:00, a zmiana III w całości się w niej mieści [S1]. Za każdą godzinę pracy w nocy należą Ci dwa dodatki, które się sumują: 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę oraz 5% stawki zasadniczej [S1]. Na pasku płacowym są pokazane osobno [S1]. Dodatek nocny nie przysługuje za godziny nieobecności [S1]. Za te same godziny nie dostaniesz też dodatku za II zmianę [S1]. Jeśli pracujesz w nocy w nadgodzinach, dodatek za nadgodziny wynosi 100% [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Obejmuje ona w całości zmianę III."
+   },
+   {
+    "source_id": "S1",
+    "quote": "dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę"
+   },
+   {
+    "source_id": "S1",
+    "quote": "dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Oba składniki są naliczane niezależnie i sumują się. Dodatek ustawowy i dodatek spółki wskazane są na pasku płacowym osobno."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatek nocny nie przysługuje za godziny nieobecności."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatek za pracę w nocy i dodatek za II zmianę nie są naliczane za te same godziny."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nadgodziny na zmianie III oraz godziny nadliczbowe po 22:00 na zmianie II są więc rozliczane dodatkiem 100%."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12096,
+  "output_tokens": 852,
+  "cost_usd": 0.0478871,
+  "latency_s": 6.160933709004894
+ },
+ "response": {
+  "question_id": "Q026",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Porą nocną jest czas od 22:00 do 6:00, a zmiana III w całości się w niej mieści [S1]. Za każdą godzinę pracy w nocy należą Ci dwa dodatki, które się sumują: 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę oraz 5% stawki zasadniczej [S1]. Na pasku płacowym są pokazane osobno [S1]. Dodatek nocny nie przysługuje za godziny nieobecności [S1]. Za te same godziny nie dostaniesz też dodatku za II zmianę [S1]. Jeśli pracujesz w nocy w nadgodzinach, dodatek za nadgodziny wynosi 100% [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Obejmuje ona w całości zmianę III.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Oba składniki są naliczane niezależnie i sumują się. Dodatek ustawowy i dodatek spółki wskazane są na pasku płacowym osobno.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Dodatek nocny nie przysługuje za godziny nieobecności.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Dodatek za pracę w nocy i dodatek za II zmianę nie są naliczane za te same godziny.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Nadgodziny na zmianie III oraz godziny nadliczbowe po 22:00 na zmianie II są więc rozliczane dodatkiem 100%.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.7201
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.6818
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.652
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.6457
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.5797
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12096,
+   "output_tokens": 852,
+   "cost_usd": 0.0478871,
+   "model_latency_s": 6.161
+  },
+  "latency_s": 6.162,
+  "model_action": "answer"
+ }
+}

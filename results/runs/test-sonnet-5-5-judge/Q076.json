@@ -1,0 +1,49 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Leaves out the 14-day limit for employees over 50 from the reference; all required facts are present."
+ },
+ "usage": {
+  "input_tokens": 13198,
+  "output_tokens": 592,
+  "cost_usd": 0.1078532,
+  "latency_s": 6.073367499979213
+ }
+}

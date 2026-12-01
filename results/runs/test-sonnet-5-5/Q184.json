@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Klucz do szafki oddajesz dopiero wtedy, gdy kończysz pracę w spółce. [S2] W trakcie zatrudnienia szafka jest przypisana do Ciebie. [S2] Przy końcu pracy w spółce opróżnij szafkę. [S1] Jeśli zgubisz klucz, zgłoś to mistrzowi zmiany. [S1]",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Klucz do szafki oddajesz dopiero wtedy, gdy kończysz pracę w spółce. W trakcie zatrudnienia szafka jest przypisana do Ciebie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Szafkę opróżnij przy końcu pracy w spółce."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Utratę klucza zgłoś mistrzowi zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12163,
+  "output_tokens": 467,
+  "cost_usd": 0.0443051,
+  "latency_s": 3.620567000005394
+ },
+ "response": {
+  "question_id": "Q184",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Klucz do szafki oddajesz dopiero wtedy, gdy kończysz pracę w spółce. [S2] W trakcie zatrudnienia szafka jest przypisana do Ciebie. [S2] Przy końcu pracy w spółce opróżnij szafkę. [S1] Jeśli zgubisz klucz, zgłoś to mistrzowi zmiany. [S1]",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "quote": "Klucz do szafki oddajesz dopiero wtedy, gdy kończysz pracę w spółce. W trakcie zatrudnienia szafka jest przypisana do Ciebie.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 2. Karta RCP, szafka i pierwsze szkolenie (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "quote": "Szafkę opróżnij przy końcu pracy w spółce.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 4. Gdzie są szafki, szatnie i prysznice? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "quote": "Utratę klucza zgłoś mistrzowi zmiany.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 4. Gdzie są szafki, szatnie i prysznice? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.6801
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.604
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.5814
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.5428
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#10",
+    "dense": 0.5132
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12163,
+   "output_tokens": 467,
+   "cost_usd": 0.0443051,
+   "model_latency_s": 3.621
+  },
+  "latency_s": 3.621,
+  "model_action": "answer"
+ }
+}

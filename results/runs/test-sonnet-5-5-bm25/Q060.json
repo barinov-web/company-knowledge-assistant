@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов, до якої дати можна використати відпустку за минулий рік. Є лише загальні відомості: заяву на відпустку подають в e-Kadry щонайменше за 3 робочі дні до відпустки [S1], а залишок своєї відпустки можна побачити в e-Kadry в розділі Moje urlopy [S1]. Це питання можна передати у відділ кадрів (внутрішній номер 210 на Z1, 2210 на Z2, 3210 на Z3) [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Залишок своєї відпустки можна перевірити в e-Kadry у розділі Moje urlopy."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Відділ кадрів і оплати праці: внутрішній номер 210 (Z1), 2210 (Z2), 3210 (Z3)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the deadline for using unused leave from the previous year."
+ },
+ "usage": {
+  "input_tokens": 12235,
+  "output_tokens": 544,
+  "cost_usd": 0.0453631,
+  "latency_s": 4.567204709048383
+ },
+ "response": {
+  "question_id": "Q060",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов, до якої дати можна використати відпустку за минулий рік. Є лише загальні відомості: заяву на відпустку подають в e-Kadry щонайменше за 3 робочі дні до відпустки [S1], а залишок своєї відпустки можна побачити в e-Kadry в розділі Moje urlopy [S1]. Це питання можна передати у відділ кадрів (внутрішній номер 210 на Z1, 2210 на Z2, 3210 на Z3) [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "quote": "заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 4. Заробітна плата і відпустка (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "quote": "Залишок своєї відпустки можна перевірити в e-Kadry у розділі Moje urlopy.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 4. Заробітна плата і відпустка (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "quote": "Відділ кадрів і оплати праці: внутрішній номер 210 (Z1), 2210 (Z2), 3210 (Z3).",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 7. Важливі номери і системи (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not state the deadline for using unused leave from the previous year.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the deadline for using unused leave from the previous year.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "bm25": 16.3568
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "bm25": 9.1562
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "bm25": 4.0966
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 4.0887
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "bm25": 4.0454
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12235,
+   "output_tokens": 544,
+   "cost_usd": 0.0453631,
+   "model_latency_s": 4.567
+  },
+  "latency_s": 4.568,
+  "model_action": "abstain"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o grupowym ubezpieczeniu na życie ani o prywatnej opiece medycznej (np. Medicover). To pytanie można przekazać do Działu Kadr i Płac.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about group life insurance or private medical care benefits."
+ },
+ "usage": {
+  "input_tokens": 13046,
+  "output_tokens": 283,
+  "cost_usd": 0.0459971,
+  "latency_s": 3.466248999990057
+ },
+ "response": {
+  "question_id": "Q121",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o grupowym ubezpieczeniu na życie ani o prywatnej opiece medycznej (np. Medicover). To pytanie można przekazać do Działu Kadr i Płac.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no information about group life insurance or private medical care benefits.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about group life insurance or private medical care benefits.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "bm25": 10.6796
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#5",
+    "bm25": 6.3847
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "bm25": 5.7943
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#6",
+    "bm25": 4.313
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#10",
+    "bm25": 3.9415
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13046,
+   "output_tokens": 283,
+   "cost_usd": 0.0459971,
+   "model_latency_s": 3.466
+  },
+  "latency_s": 3.467,
+  "model_action": "abstain"
+ }
+}

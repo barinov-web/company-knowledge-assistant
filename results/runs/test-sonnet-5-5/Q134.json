@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find the notice period for resigning in the company documents. The question can be passed to HR, who can confirm it for your contract.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents provided do not contain any rules on resignation or notice periods."
+ },
+ "usage": {
+  "input_tokens": 12720,
+  "output_tokens": 238,
+  "cost_usd": 0.0442431,
+  "latency_s": 2.938634541002102
+ },
+ "response": {
+  "question_id": "Q134",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find the notice period for resigning in the company documents. The question can be passed to HR, who can confirm it for your contract.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents provided do not contain any rules on resignation or notice periods.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents provided do not contain any rules on resignation or notice periods.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.6196
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.6009
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5938
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5881
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.588
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12720,
+   "output_tokens": 238,
+   "cost_usd": 0.0442431,
+   "model_latency_s": 2.939
+  },
+  "latency_s": 2.94,
+  "model_action": "abstain"
+ }
+}

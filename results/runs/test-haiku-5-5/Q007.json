@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki godzinowej operatora prasy, więc nie mogę porównać jej z Twoim paskiem. Stawka zależy od grupy zaszeregowania (G1–G8) przypisanej do stanowiska [S5]. Tabela stawek nie jest drukowana w Regulaminie i ma ograniczony dostęp [S5]. Swoją stawkę znajdziesz w umowie o pracę lub w aneksie [S5]. Pytanie o stawkę możesz zadać w Dziale Kadr i Płac, który może też potwierdzić porównanie z paskiem.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "quote": "Stawki nie są drukowane w Regulaminie."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Zależy od grupy zaszeregowania od G1 do G8, przypisanej do stanowiska pracownika."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate for the press operator group (the Taryfikator stawek, which is restricted) is not in the available documents, and the employee's own rate is in their contract or annex."
+ },
+ "usage": {
+  "input_tokens": 12892,
+  "output_tokens": 1313,
+  "cost_usd": 0.00279561,
+  "latency_s": 6.999787540989928
+ },
+ "response": {
+  "question_id": "Q007",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy stawki godzinowej operatora prasy, więc nie mogę porównać jej z Twoim paskiem. Stawka zależy od grupy zaszeregowania (G1–G8) przypisanej do stanowiska [S5]. Tabela stawek nie jest drukowana w Regulaminie i ma ograniczony dostęp [S5]. Swoją stawkę znajdziesz w umowie o pracę lub w aneksie [S5]. Pytanie o stawkę możesz zadać w Dziale Kadr i Płac, który może też potwierdzić porównanie z paskiem.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Stawki nie są drukowane w Regulaminie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Zależy od grupy zaszeregowania od G1 do G8, przypisanej do stanowiska pracownika.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The hourly rate for the press operator group (the Taryfikator stawek, which is restricted) is not in the available documents, and the employee's own rate is in their contract or annex.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The hourly rate for the press operator group (the Taryfikator stawek, which is restricted) is not in the available documents, and the employee's own rate is in their contract or annex.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.5877
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.5639
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5352
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.5344
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.5314
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12892,
+   "output_tokens": 1313,
+   "cost_usd": 0.00279561,
+   "model_latency_s": 7.0
+  },
+  "latency_s": 7.001,
+  "model_action": "abstain"
+ }
+}

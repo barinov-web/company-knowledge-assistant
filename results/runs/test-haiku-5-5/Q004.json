@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, w sprawie choroby nie musisz dzwonić na 210. Zgłoś nieobecność mistrzowi zmiany telefonem lub SMS-em, najlepiej przed rozpoczęciem zmiany [S1]. Możesz to zrobić też w e-Kadry, w zakładce „Zgłoś nieobecność” [S4]. Zgłoś najpóźniej w drugim dniu nieobecności [S4]. Podaj tylko, że jesteś chory i na jak długo. Nie podawaj rozpoznania ani nazwy choroby [S1]. Zaświadczenie lekarskie (e-ZLA) trafia do Działu Kadr i Płac automatycznie, nie musisz go dostarczać [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Można też zgłosić nieobecność w e-Kadry"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Nie podaje rozpoznania ani nazwy choroby."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12547,
+  "output_tokens": 1871,
+  "cost_usd": 0.00300561,
+  "latency_s": 8.630928458005656
+ },
+ "response": {
+  "question_id": "Q004",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, w sprawie choroby nie musisz dzwonić na 210. Zgłoś nieobecność mistrzowi zmiany telefonem lub SMS-em, najlepiej przed rozpoczęciem zmiany [S1]. Możesz to zrobić też w e-Kadry, w zakładce „Zgłoś nieobecność” [S4]. Zgłoś najpóźniej w drugim dniu nieobecności [S4]. Podaj tylko, że jesteś chory i na jak długo. Nie podawaj rozpoznania ani nazwy choroby [S1]. Zaświadczenie lekarskie (e-ZLA) trafia do Działu Kadr i Płac automatycznie, nie musisz go dostarczać [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Można też zgłosić nieobecność w e-Kadry",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Nie podaje rozpoznania ani nazwy choroby.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.5675
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "dense": 0.5468
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "dense": 0.5154
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5146
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#7",
+    "dense": 0.5128
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12547,
+   "output_tokens": 1871,
+   "cost_usd": 0.00300561,
+   "model_latency_s": 8.631
+  },
+  "latency_s": 8.632,
+  "model_action": "answer"
+ }
+}

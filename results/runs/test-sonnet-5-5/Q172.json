@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wydruk odbierasz przy dowolnej drukarce w biurze, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku. [S1] Nieodebrany wydruk znika z kolejki po 24 godzinach. [S1] Pracownicy produkcji nie mają własnych komputerów w biurze. Jeśli potrzebujesz wydruku, np. zaświadczenia, poproś o niego w Dziale Kadr i Płac albo u mistrza zmiany. [S1] Awarię drukarki zgłoś do Helpdesku IT. [S1]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "odbierasz go przy dowolnej drukarce, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownicy produkcji nie mają własnych komputerów w biurze. Jeżeli potrzebujesz wydruku, na przykład zaświadczenia, poproś o niego w Dziale Kadr i Płac albo u mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Awarię drukarki zgłoś do Helpdesku IT."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12320,
+  "output_tokens": 661,
+  "cost_usd": 0.0468731,
+  "latency_s": 4.8100019589765
+ },
+ "response": {
+  "question_id": "Q172",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wydruk odbierasz przy dowolnej drukarce w biurze, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku. [S1] Nieodebrany wydruk znika z kolejki po 24 godzinach. [S1] Pracownicy produkcji nie mają własnych komputerów w biurze. Jeśli potrzebujesz wydruku, np. zaświadczenia, poproś o niego w Dziale Kadr i Płac albo u mistrza zmiany. [S1] Awarię drukarki zgłoś do Helpdesku IT. [S1]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "odbierasz go przy dowolnej drukarce, przykładając kartę RCP do czytnika. Dzięki temu nikt inny nie zobaczy Twojego wydruku.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "Wydruk, którego nie odbierzesz, znika z kolejki po 24 godzinach.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "Pracownicy produkcji nie mają własnych komputerów w biurze. Jeżeli potrzebujesz wydruku, na przykład zaświadczenia, poproś o niego w Dziale Kadr i Płac albo u mistrza zmiany.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "quote": "Awarię drukarki zgłoś do Helpdesku IT.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 2. Jak wydrukować dokument w biurze? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "dense": 0.7725
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.4977
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4924
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.4918
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.4852
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12320,
+   "output_tokens": 661,
+   "cost_usd": 0.0468731,
+   "model_latency_s": 4.81
+  },
+  "latency_s": 4.811,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "The [S5] quote covers 'no paper document' but not the claim it is attached to, that the e-ZLA reaches HR automatically; the answer also leaves out the optional 7-day rule for paper or foreign certificates."
+ },
+ "usage": {
+  "input_tokens": 12247,
+  "output_tokens": 878,
+  "cost_usd": 0.1059652,
+  "latency_s": 8.738958041009028
+ }
+}

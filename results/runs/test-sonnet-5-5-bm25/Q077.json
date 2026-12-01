@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Za polecenie nowego pracownika dostaniesz jednorazową premię 1 000 zł brutto [S1]. Przysługuje ona po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy [S1]. Wypłata następuje z najbliższym wynagrodzeniem po upływie tych 3 miesięcy [S1]. Polecenie zgłoś do Działu Kadr i Płac przed podpisaniem umowy przez kandydata. Późniejsze zgłoszenie nie daje prawa do premii [S1]. Musisz też być zatrudniony w dniu wypłaty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który poleci spółce nową osobę do pracy, otrzymuje jednorazową premię w wysokości 1 000 zł brutto."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Premia przysługuje po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy w spółce."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Premia jest wypłacana z najbliższym wynagrodzeniem po upływie tych 3 miesięcy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracownik zgłasza do Działu Kadr i Płac przed podpisaniem umowy przez kandydata. Polecenie zgłoszone później nie uprawnia do premii."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Premia przysługuje, jeżeli polecający jest zatrudniony w dniu wypłaty."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12342,
+  "output_tokens": 731,
+  "cost_usd": 0.0476611,
+  "latency_s": 5.200174791971222
+ },
+ "response": {
+  "question_id": "Q077",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Za polecenie nowego pracownika dostaniesz jednorazową premię 1 000 zł brutto [S1]. Przysługuje ona po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy [S1]. Wypłata następuje z najbliższym wynagrodzeniem po upływie tych 3 miesięcy [S1]. Polecenie zgłoś do Działu Kadr i Płac przed podpisaniem umowy przez kandydata. Późniejsze zgłoszenie nie daje prawa do premii [S1]. Musisz też być zatrudniony w dniu wypłaty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Pracownik, który poleci spółce nową osobę do pracy, otrzymuje jednorazową premię w wysokości 1 000 zł brutto.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Premia przysługuje po tym, jak polecona osoba przepracuje 3 pełne miesiące od dnia rozpoczęcia pracy w spółce.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Premia jest wypłacana z najbliższym wynagrodzeniem po upływie tych 3 miesięcy.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Polecenie pracownik zgłasza do Działu Kadr i Płac przed podpisaniem umowy przez kandydata. Polecenie zgłoszone później nie uprawnia do premii.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#10",
+    "quote": "Premia przysługuje, jeżeli polecający jest zatrudniony w dniu wypłaty.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 10. Premia za polecenie nowego pracownika (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "bm25": 7.6138
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "bm25": 6.3959
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "bm25": 5.3704
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "bm25": 5.3253
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "bm25": 5.1701
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12342,
+   "output_tokens": 731,
+   "cost_usd": 0.0476611,
+   "model_latency_s": 5.2
+  },
+  "latency_s": 5.201,
+  "model_action": "answer"
+ }
+}

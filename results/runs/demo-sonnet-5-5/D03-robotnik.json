@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "The company rules do not list a paid day off for a sibling's wedding. Paid occasional leave is given for your own wedding (2 days) and your child's wedding (1 day) [S1]. For a sister's death and funeral you get 1 day, but that is not the same case [S1]. For other family matters, you can ask for urlop wypoczynkowy. With your shift master's agreement, you can also ask for a \"wyjście prywatne\" under the Regulamin pracy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki, ojczyma lub macochy,"
+   },
+   {
+    "source_id": "S1",
+    "quote": "1 dzień: ślub dziecka, zgon i pogrzeb siostry, brata, teściowej, teścia, babki, dziadka"
+   },
+   {
+    "source_id": "S1",
+    "quote": "W innych sprawach rodzinnych pracownik może wnioskować o urlop wypoczynkowy lub, za zgodą mistrza zmiany, o wyjście prywatne zgodnie z Regulaminem pracy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12922,
+  "output_tokens": 566,
+  "cost_usd": 0.0483311,
+  "latency_s": 4.710804916976485
+ },
+ "response": {
+  "question_id": "D03-robotnik",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "The company rules do not list a paid day off for a sibling's wedding. Paid occasional leave is given for your own wedding (2 days) and your child's wedding (1 day) [S1]. For a sister's death and funeral you get 1 day, but that is not the same case [S1]. For other family matters, you can ask for urlop wypoczynkowy. With your shift master's agreement, you can also ask for a \"wyjście prywatne\" under the Regulamin pracy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki, ojczyma lub macochy,",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "1 dzień: ślub dziecka, zgon i pogrzeb siostry, brata, teściowej, teścia, babki, dziadka",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "W innych sprawach rodzinnych pracownik może wnioskować o urlop wypoczynkowy lub, za zgodą mistrza zmiany, o wyjście prywatne zgodnie z Regulaminem pracy.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.5495
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#11",
+    "dense": 0.5369
+   },
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.5363
+   },
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.4847
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.4829
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12922,
+   "output_tokens": 566,
+   "cost_usd": 0.0483311,
+   "model_latency_s": 4.711
+  },
+  "latency_s": 4.712,
+  "model_action": "answer"
+ }
+}

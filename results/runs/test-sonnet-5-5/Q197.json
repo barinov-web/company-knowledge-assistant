@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find any rule about salary advances in the company documents. I can only tell you the normal payday: pay is transferred on the 8th day of the month for the previous month [S3]. If the 8th is a day off, it is paid on the previous working day [S1]. You can check the exact payment date in e-Kadry [S3]. The question about an advance can be passed to HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli 8. dzień jest dniem wolnym od pracy, wypłata następuje w poprzedni dzień roboczy."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik zawsze może sprawdzić termin wypłaty w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe whether a salary advance (zaliczka) is possible or how to request one."
+ },
+ "usage": {
+  "input_tokens": 12477,
+  "output_tokens": 492,
+  "cost_usd": 0.0458111,
+  "latency_s": 4.861751999997068
+ },
+ "response": {
+  "question_id": "Q197",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find any rule about salary advances in the company documents. I can only tell you the normal payday: pay is transferred on the 8th day of the month for the previous month [S3]. If the 8th is a day off, it is paid on the previous working day [S1]. You can check the exact payment date in e-Kadry [S3]. The question about an advance can be passed to HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#8",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 8. Termin i sposób wypłaty (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "quote": "Jeżeli 8. dzień jest dniem wolnym od pracy, wypłata następuje w poprzedni dzień roboczy.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 4. Wynagrodzenie i urlop (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#8",
+    "quote": "Pracownik zawsze może sprawdzić termin wypłaty w e-Kadry.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 8. Termin i sposób wypłaty (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not describe whether a salary advance (zaliczka) is possible or how to request one.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe whether a salary advance (zaliczka) is possible or how to request one.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.5512
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.5451
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#8",
+    "dense": 0.5443
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.5433
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#9",
+    "dense": 0.5322
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12477,
+   "output_tokens": 492,
+   "cost_usd": 0.0458111,
+   "model_latency_s": 4.862
+  },
+  "latency_s": 4.863,
+  "model_action": "abstain"
+ }
+}

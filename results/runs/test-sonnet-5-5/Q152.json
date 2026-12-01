@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Tak, urlop można podzielić na części, ale na Twój wniosek. Co najmniej jedna część musi trwać minimum 14 kolejnych dni kalendarzowych [S1]. Twoje 2 tygodnie pod rząd mogą być taką częścią. Uwzględnij ją w planie urlopów, żeby mistrz zmiany mógł zaplanować obsadę [S1]. Plan mistrz wpisuje do e-Kadry do 31 stycznia, a swoje preferowane terminy zgłaszasz mistrzowi przed końcem stycznia [S2]. Terminy w planie można zmieniać za zgodą Twoją i mistrza [S2]. Jeśli urlopu nie ma w planie, złóż wniosek w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu i zacznij urlop dopiero po akceptacji [S5]. W szczycie produkcji kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Urlop może być podzielony na części na wniosek pracownika. Co najmniej jedna część urlopu musi trwać nie mniej niż 14 kolejnych dni kalendarzowych"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który chce skorzystać z 14-dniowej części urlopu, uwzględnia ją w planie urlopów (§ 3), aby mistrz zmiany mógł zaplanować obsadę."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Plan urlopów na dany rok mistrz zmiany wpisuje do e-Kadry do 31 stycznia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik zgłasza mistrzowi zmiany preferowane terminy urlopu przed końcem stycznia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Terminy mogą być zmieniane za zgodą pracownika i mistrza."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   },
+   {
+    "source_id": "S2",
+    "quote": "kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12741,
+  "output_tokens": 1024,
+  "cost_usd": 0.0521871,
+  "latency_s": 6.772143042006064
+ },
+ "response": {
+  "question_id": "Q152",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Tak, urlop można podzielić na części, ale na Twój wniosek. Co najmniej jedna część musi trwać minimum 14 kolejnych dni kalendarzowych [S1]. Twoje 2 tygodnie pod rząd mogą być taką częścią. Uwzględnij ją w planie urlopów, żeby mistrz zmiany mógł zaplanować obsadę [S1]. Plan mistrz wpisuje do e-Kadry do 31 stycznia, a swoje preferowane terminy zgłaszasz mistrzowi przed końcem stycznia [S2]. Terminy w planie można zmieniać za zgodą Twoją i mistrza [S2]. Jeśli urlopu nie ma w planie, złóż wniosek w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu i zacznij urlop dopiero po akceptacji [S5]. W szczycie produkcji kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Urlop może być podzielony na części na wniosek pracownika. Co najmniej jedna część urlopu musi trwać nie mniej niż 14 kolejnych dni kalendarzowych",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Pracownik, który chce skorzystać z 14-dniowej części urlopu, uwzględnia ją w planie urlopów (§ 3), aby mistrz zmiany mógł zaplanować obsadę.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Plan urlopów na dany rok mistrz zmiany wpisuje do e-Kadry do 31 stycznia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Pracownik zgłasza mistrzowi zmiany preferowane terminy urlopu przed końcem stycznia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Terminy mogą być zmieniane za zgodą pracownika i mistrza.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.6135
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.61
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5978
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.582
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.5805
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12741,
+   "output_tokens": 1024,
+   "cost_usd": 0.0521871,
+   "model_latency_s": 6.772
+  },
+  "latency_s": 6.774,
+  "model_action": "answer"
+ }
+}

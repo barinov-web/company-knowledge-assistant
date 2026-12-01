@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wypadek w drodze do pracy zgłaszasz do Działu Kadr i Płac (wewnętrzny Z1: 210, Z2: 2210, Z3: 3210) [S1]. Zrób to jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy, albo przez e-Kadry w zakładce „Moje dokumenty\" [S1]. Jeśli nie wiesz, czy zdarzenie jest wypadkiem w drodze, czy wypadkiem na terenie zakładu, zgłoś je jednocześnie do Służby BHP i do Działu Kadr i Płac [S1]. Wypadek na parkingu zakładowym albo w budynku zakładu to zdarzenie na terenie zakładu. Zgłaszasz go do mistrza lub Służby BHP [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210) jak najszybciej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry („Moje dokumenty\")."
+   },
+   {
+    "source_id": "S1",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wypadek na terenie parkingu zakładowego lub w budynku zakładu uznaje się za zdarzenie na terenie zakładu i zgłasza się do mistrza lub Służby BHP"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13220,
+  "output_tokens": 1868,
+  "cost_usd": 0.0625431,
+  "latency_s": 13.791398166969884
+ },
+ "response": {
+  "question_id": "Q200",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wypadek w drodze do pracy zgłaszasz do Działu Kadr i Płac (wewnętrzny Z1: 210, Z2: 2210, Z3: 3210) [S1]. Zrób to jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy, albo przez e-Kadry w zakładce „Moje dokumenty\" [S1]. Jeśli nie wiesz, czy zdarzenie jest wypadkiem w drodze, czy wypadkiem na terenie zakładu, zgłoś je jednocześnie do Służby BHP i do Działu Kadr i Płac [S1]. Wypadek na parkingu zakładowym albo w budynku zakładu to zdarzenie na terenie zakładu. Zgłaszasz go do mistrza lub Służby BHP [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210) jak najszybciej",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry („Moje dokumenty\").",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Wypadek na terenie parkingu zakładowego lub w budynku zakładu uznaje się za zdarzenie na terenie zakładu i zgłasza się do mistrza lub Służby BHP",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "dense": 0.7191
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.6388
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "dense": 0.63
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#5",
+    "dense": 0.6257
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.6122
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13220,
+   "output_tokens": 1868,
+   "cost_usd": 0.0625431,
+   "model_latency_s": 13.791
+  },
+  "latency_s": 13.793,
+  "model_action": "answer"
+ }
+}

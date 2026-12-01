@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "You can reset your 6-digit PIN yourself at an e-Kadry kiosk:\n1. Tap your RCP card.\n2. Choose \"Nie pamiętam PIN-u\".\n3. Enter the code you get by SMS on the phone number saved in your account.\n4. Set a new PIN.\nYou can also call Helpdesk IT (internal 500) and ask for a reset [S1].\nIf your phone number in the account is out of date, tell Dział Kadr i Płac. Without a current number you won't get the SMS code [S1].\nAfter 5 wrong PIN attempts the account is blocked. Helpdesk IT unblocks it after checking your identity [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "PIN (6 cyfr) możesz zresetować samodzielnie na kiosku e-Kadry: przyłóż kartę RCP, wybierz \"Nie pamiętam PIN-u\""
+   },
+   {
+    "source_id": "S1",
+    "quote": "Możesz też zadzwonić do Helpdesku IT (wewnętrznie 500) i poprosić o reset."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli Twój numer telefonu w koncie jest nieaktualny, zgłoś to w Dziale Kadr i Płac. Bez aktualnego numeru nie dostaniesz kodu SMS."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po 5 błędnych próbach PIN-u konto jest blokowane, a odblokowuje je Helpdesk IT po sprawdzeniu tożsamości."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12207,
+  "output_tokens": 694,
+  "cost_usd": 0.0467511,
+  "latency_s": 5.885066292015836
+ },
+ "response": {
+  "question_id": "Q057",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "You can reset your 6-digit PIN yourself at an e-Kadry kiosk:\n1. Tap your RCP card.\n2. Choose \"Nie pamiętam PIN-u\".\n3. Enter the code you get by SMS on the phone number saved in your account.\n4. Set a new PIN.\nYou can also call Helpdesk IT (internal 500) and ask for a reset [S1].\nIf your phone number in the account is out of date, tell Dział Kadr i Płac. Without a current number you won't get the SMS code [S1].\nAfter 5 wrong PIN attempts the account is blocked. Helpdesk IT unblocks it after checking your identity [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "PIN (6 cyfr) możesz zresetować samodzielnie na kiosku e-Kadry: przyłóż kartę RCP, wybierz \"Nie pamiętam PIN-u\"",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "Możesz też zadzwonić do Helpdesku IT (wewnętrznie 500) i poprosić o reset.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "Jeżeli Twój numer telefonu w koncie jest nieaktualny, zgłoś to w Dziale Kadr i Płac. Bez aktualnego numeru nie dostaniesz kodu SMS.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "quote": "Po 5 błędnych próbach PIN-u konto jest blokowane, a odblokowuje je Helpdesk IT po sprawdzeniu tożsamości.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 5. Jak zresetować PIN do e-Kadry? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "bm25": 14.8773
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "bm25": 9.0048
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#2",
+    "bm25": 8.9473
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "bm25": 7.7833
+   },
+   {
+    "chunk_id": "RODO-AI@1.1#3",
+    "bm25": 7.2751
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12207,
+   "output_tokens": 694,
+   "cost_usd": 0.0467511,
+   "model_latency_s": 5.885
+  },
+  "latency_s": 5.886,
+  "model_action": "answer"
+ }
+}

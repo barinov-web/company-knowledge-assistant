@@ -1,0 +1,31 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "If the password was already sent, Helpdesk IT will help change it (no passage says to change the password or that Helpdesk does this)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has both required facts (do not share the password, call 500), but the advice to change the password through Helpdesk is not in the passages, and it leaves out the 'Zgłoś phishing' button and security@wrzosmet.example."
+ },
+ "usage": {
+  "input_tokens": 11694,
+  "output_tokens": 971,
+  "cost_usd": 0.1034012,
+  "latency_s": 10.612800875038374
+ }
+}

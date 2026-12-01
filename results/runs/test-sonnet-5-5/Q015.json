@@ -1,0 +1,103 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Документи кажуть різне. Процедура надання відпусток вимагає подати заяву в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S1]. Довідник для нових працівників вказує щонайменше 3 робочі дні до відпустки [S2]. Ці правила суперечать одне одному, тому я не можу вибрати одне з них. Який термін діє, підтвердить HR (Dział Kadr i Płac). Також відпустку можна починати лише після того, як майстер зміни затвердить заяву [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12388,
+  "output_tokens": 854,
+  "cost_usd": 0.0490751,
+  "latency_s": 7.115396957960911
+ },
+ "response": {
+  "question_id": "Q015",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Документи кажуть різне. Процедура надання відпусток вимагає подати заяву в e-Kadry щонайменше за 7 календарних днів до першого дня відпустки [S1]. Довідник для нових працівників вказує щонайменше 3 робочі дні до відпустки [S2]. Ці правила суперечать одне одному, тому я не можу вибрати одне з них. Який термін діє, підтвердить HR (Dział Kadr i Płac). Також відпустку можна починати лише після того, як майстер зміни затвердить заяву [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "quote": "заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 4. Заробітна плата і відпустка (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6769
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.6175
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.6147
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5997
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.5927
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12388,
+   "output_tokens": 854,
+   "cost_usd": 0.0490751,
+   "model_latency_s": 7.115
+  },
+  "latency_s": 7.117,
+  "model_action": "answer"
+ }
+}

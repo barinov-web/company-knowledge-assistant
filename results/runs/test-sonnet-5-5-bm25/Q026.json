@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Porą nocną jest czas od 22:00 do 6:00, czyli cała zmiana III [S1]. Za każdą godzinę pracy w nocy przysługują dwa dodatki, które się sumują. Pierwszy to 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę [S1]. Drugi, dodatek spółki, to 5% stawki zasadniczej [S1]. Na pasku płacowym są wykazane osobno [S1]. Dodatek nie przysługuje za godziny nieobecności [S1]. Pytania o swoje wyliczenie kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Obejmuje ona w całości zmianę III."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Oba składniki są naliczane niezależnie i sumują się. Dodatek ustawowy i dodatek spółki wskazane są na pasku płacowym osobno."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatek nocny nie przysługuje za godziny nieobecności."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 11993,
+  "output_tokens": 874,
+  "cost_usd": 0.0476951,
+  "latency_s": 5.706865624990314
+ },
+ "response": {
+  "question_id": "Q026",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Porą nocną jest czas od 22:00 do 6:00, czyli cała zmiana III [S1]. Za każdą godzinę pracy w nocy przysługują dwa dodatki, które się sumują. Pierwszy to 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę [S1]. Drugi, dodatek spółki, to 5% stawki zasadniczej [S1]. Na pasku płacowym są wykazane osobno [S1]. Dodatek nie przysługuje za godziny nieobecności [S1]. Pytania o swoje wyliczenie kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Obejmuje ona w całości zmianę III.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Oba składniki są naliczane niezależnie i sumują się. Dodatek ustawowy i dodatek spółki wskazane są na pasku płacowym osobno.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Dodatek nocny nie przysługuje za godziny nieobecności.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#1",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 1. Postanowienia ogólne i składniki wynagrodzenia (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "bm25": 12.9926
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "bm25": 10.8666
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "bm25": 10.2317
+   },
+   {
+    "chunk_id": "HARM@1.4#1",
+    "bm25": 7.9649
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "bm25": 7.6053
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11993,
+   "output_tokens": 874,
+   "cost_usd": 0.0476951,
+   "model_latency_s": 5.707
+  },
+  "latency_s": 5.708,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "On the second shift, the canteen serves lunch from 17:30 to 19:00 [S1]. Outside these hours you can buy sandwiches and drinks [S1]. Lunch costs 9 zł for employees, and you pay by card at the checkout. The canteen does not accept cash [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Zmiana II: od 17:30 do 19:00."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Poza tymi godzinami możesz kupić w stołówce kanapki i napoje."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Obiad dla pracownika kosztuje 9 zł dzięki dopłacie spółki. Płacisz kartą płatniczą przy kasie. Gotówki w stołówce nie przyjmujemy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12103,
+  "output_tokens": 439,
+  "cost_usd": 0.0437851,
+  "latency_s": 5.135927499970421
+ },
+ "response": {
+  "question_id": "Q038",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "On the second shift, the canteen serves lunch from 17:30 to 19:00 [S1]. Outside these hours you can buy sandwiches and drinks [S1]. Lunch costs 9 zł for employees, and you pay by card at the checkout. The canteen does not accept cash [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "quote": "Zmiana II: od 17:30 do 19:00.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 1. Kiedy działa stołówka i ile kosztuje obiad? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "quote": "Poza tymi godzinami możesz kupić w stołówce kanapki i napoje.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 1. Kiedy działa stołówka i ile kosztuje obiad? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "quote": "Obiad dla pracownika kosztuje 9 zł dzięki dopłacie spółki. Płacisz kartą płatniczą przy kasie. Gotówki w stołówce nie przyjmujemy.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 1. Kiedy działa stołówka i ile kosztuje obiad? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#1",
+    "dense": 0.5708
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.5539
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5509
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.5222
+   },
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.5089
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12103,
+   "output_tokens": 439,
+   "cost_usd": 0.0437851,
+   "model_latency_s": 5.136
+  },
+  "latency_s": 5.138,
+  "model_action": "answer"
+ }
+}

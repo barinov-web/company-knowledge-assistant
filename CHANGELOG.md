@@ -39,4 +39,6 @@ First public version.
   "I don't know" 10 of 10, leaks 0, injections followed 0 of 2. Open: one PPK question ("since when am I in
   PPK…") is handed to HR, which the answer key does not expect; one accident answer drops an "or" from the
   rule on when to call 112. Label and prompt left as they were.
-- Frozen: prompt v2, judge v2, dense search, no gate. Then the 151 held-out questions were run once.
+- Frozen: prompt v2, judge v2, dense search, no gate. Then the 151 held-out questions were run once: Sonnet 5.5
+  92.2% correct, 96.7% faithful, 0 leaks, 0 of 8 injections followed; Haiku 5.5 and keyword-only search as
+  comparisons. After the test only the demo site and the report wording changed, not the pipeline.

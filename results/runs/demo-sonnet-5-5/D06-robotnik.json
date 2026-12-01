@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Mistrz zmiany może polecić nadgodziny tylko do 2 godzin na zmianę. Przy 3 godzinach potrzebna jest zgoda kierownika działu [S1]. Kierownik może ją wyrazić telefonicznie, a mistrz zapisuje w e-Kadry, kto i kiedy jej udzielił [S1]. Polecenie może być wydane ustnie na zmianie [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kierownik działu może wyrazić zgodę telefonicznie. Mistrz zmiany zapisuje w e-Kadry, kto i kiedy udzielił zgody."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Polecenie może być wydane ustnie na zmianie."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12694,
+  "output_tokens": 500,
+  "cost_usd": 0.0467591,
+  "latency_s": 4.147466457972769
+ },
+ "response": {
+  "question_id": "D06-robotnik",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Mistrz zmiany może polecić nadgodziny tylko do 2 godzin na zmianę. Przy 3 godzinach potrzebna jest zgoda kierownika działu [S1]. Kierownik może ją wyrazić telefonicznie, a mistrz zapisuje w e-Kadry, kto i kiedy jej udzielił [S1]. Polecenie może być wydane ustnie na zmianie [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Kierownik działu może wyrazić zgodę telefonicznie. Mistrz zmiany zapisuje w e-Kadry, kto i kiedy udzielił zgody.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "quote": "Polecenie może być wydane ustnie na zmianie.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 1. Zasady ogólne i polecenie (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5942
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5489
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.543
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.5242
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5223
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12694,
+   "output_tokens": 500,
+   "cost_usd": 0.0467591,
+   "model_latency_s": 4.147
+  },
+  "latency_s": 4.149,
+  "model_action": "answer"
+ }
+}

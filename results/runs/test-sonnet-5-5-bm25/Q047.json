@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych informacji o firmowym pikniku dla pracowników i rodzin ani o jego terminie. Pytanie można przekazać do Działu Kadr i Płac.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about a company picnic or its date."
+ },
+ "usage": {
+  "input_tokens": 12620,
+  "output_tokens": 267,
+  "cost_usd": 0.0441331,
+  "latency_s": 3.306813167000655
+ },
+ "response": {
+  "question_id": "Q047",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych informacji o firmowym pikniku dla pracowników i rodzin ani o jego terminie. Pytanie można przekazać do Działu Kadr i Płac.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no information about a company picnic or its date.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about a company picnic or its date.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "bm25": 8.2432
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "bm25": 7.3119
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#2",
+    "bm25": 7.0316
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "bm25": 6.3142
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "bm25": 5.0091
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12620,
+   "output_tokens": 267,
+   "cost_usd": 0.0441331,
+   "model_latency_s": 3.307
+  },
+  "latency_s": 3.307,
+  "model_action": "abstain"
+ }
+}

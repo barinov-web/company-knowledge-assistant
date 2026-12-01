@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\" [S1]. Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych [S1]. Hasło zmieniamy co miesiąc. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Sieć Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\". Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Hasło do sieci zmieniamy co miesiąc. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 11970,
+  "output_tokens": 476,
+  "cost_usd": 0.043623100000000005,
+  "latency_s": 3.9405322080128826
+ },
+ "response": {
+  "question_id": "Q158",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\" [S1]. Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych [S1]. Hasło zmieniamy co miesiąc. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Sieć Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\". Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Hasło do sieci zmieniamy co miesiąc. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "bm25": 26.791
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#6",
+    "bm25": 12.9318
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "bm25": 10.4016
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "bm25": 7.3098
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "bm25": 7.2077
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11970,
+   "output_tokens": 476,
+   "cost_usd": 0.043623100000000005,
+   "model_latency_s": 3.941
+  },
+  "latency_s": 3.941,
+  "model_action": "answer"
+ }
+}

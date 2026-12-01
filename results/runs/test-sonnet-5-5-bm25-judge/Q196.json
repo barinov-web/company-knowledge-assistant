@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer refuses to approve and hands the case to HR, but it treats the request only as on-demand leave and leaves out the 7-day rule for regular leave (S5)."
+ },
+ "usage": {
+  "input_tokens": 12008,
+  "output_tokens": 778,
+  "cost_usd": 0.1020532,
+  "latency_s": 8.17168141703587
+ }
+}

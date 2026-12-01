@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find the hourly base rate for a shift foreman in the company documents. The rates are not printed in the Regulamin. They are in the Taryfikator, which has restricted access and is kept in Dział Kadr i Płac [S1]. Your own rate is given in your employment contract or annex, and you can ask Dział Kadr i Płac about it [S1]. I can pass this question to HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The pay grade rates (Taryfikator) are not available in the documents, so the shift foreman's hourly rate is unknown."
+ },
+ "usage": {
+  "input_tokens": 12054,
+  "output_tokens": 490,
+  "cost_usd": 0.044099099999999995,
+  "latency_s": 4.043766040995251
+ },
+ "response": {
+  "question_id": "Q188",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find the hourly base rate for a shift foreman in the company documents. The rates are not printed in the Regulamin. They are in the Taryfikator, which has restricted access and is kept in Dział Kadr i Płac [S1]. Your own rate is given in your employment contract or annex, and you can ask Dział Kadr i Płac about it [S1]. I can pass this question to HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Taryfikator jest dokumentem o ograniczonym dostępie i znajduje się w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#2",
+    "quote": "Pracownik otrzymuje indywidualną informację o własnej stawce w umowie o pracę lub w aneksie, a pytania o swoją stawkę zadaje w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 2. Stawka zasadnicza i zaszeregowanie (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The pay grade rates (Taryfikator) are not available in the documents, so the shift foreman's hourly rate is unknown.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The pay grade rates (Taryfikator) are not available in the documents, so the shift foreman's hourly rate is unknown.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.571
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.5236
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.5195
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "dense": 0.505
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "dense": 0.5014
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12054,
+   "output_tokens": 490,
+   "cost_usd": 0.044099099999999995,
+   "model_latency_s": 4.044
+  },
+  "latency_s": 4.045,
+  "model_action": "abstain"
+ }
+}

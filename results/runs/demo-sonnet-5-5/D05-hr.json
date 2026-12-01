@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wynagrodzenie jest wypłacane 8. dnia każdego miesiąca za miesiąc poprzedni [S3]. Jeśli 8. dzień jest dniem wolnym od pracy, wypłata następuje w ostatnim dniu roboczym przed tym dniem [S3]. Pasek płacowy znajdziesz w e-Kadry: „Moje dokumenty\" → „Paski płacowe\". Jest dostępny w dniu wypłaty [S2].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Jeżeli 8. dzień miesiąca jest dniem wolnym od pracy, wynagrodzenie wypłaca się w ostatnim dniu roboczym poprzedzającym ten dzień."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pasek płacowy jest udostępniany pracownikowi w e-Kadry w dniu wypłaty. Znajduje się w zakładce „Moje dokumenty\" → „Paski płacowe\"."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12227,
+  "output_tokens": 656,
+  "cost_usd": 0.046451099999999995,
+  "latency_s": 6.371129375009332
+ },
+ "response": {
+  "question_id": "D05-hr",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wynagrodzenie jest wypłacane 8. dnia każdego miesiąca za miesiąc poprzedni [S3]. Jeśli 8. dzień jest dniem wolnym od pracy, wypłata następuje w ostatnim dniu roboczym przed tym dniem [S3]. Pasek płacowy znajdziesz w e-Kadry: „Moje dokumenty\" → „Paski płacowe\". Jest dostępny w dniu wypłaty [S2].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#8",
+    "quote": "Wynagrodzenie jest wypłacane z dołu, 8. dnia każdego miesiąca za miesiąc poprzedni.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 8. Termin i sposób wypłaty (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#8",
+    "quote": "Jeżeli 8. dzień miesiąca jest dniem wolnym od pracy, wynagrodzenie wypłaca się w ostatnim dniu roboczym poprzedzającym ten dzień.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 8. Termin i sposób wypłaty (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-WYN@2.0#9",
+    "quote": "Pasek płacowy jest udostępniany pracownikowi w e-Kadry w dniu wypłaty. Znajduje się w zakładce „Moje dokumenty\" → „Paski płacowe\".",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 9. Pasek płacowy i reklamacje (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.6627
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#9",
+    "dense": 0.6581
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#8",
+    "dense": 0.6466
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.6418
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#12",
+    "dense": 0.6182
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12227,
+   "output_tokens": 656,
+   "cost_usd": 0.046451099999999995,
+   "model_latency_s": 6.371
+  },
+  "latency_s": 6.372,
+  "model_action": "answer"
+ }
+}

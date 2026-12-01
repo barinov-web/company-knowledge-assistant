@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 0 quotes only the 'no exam without a referral' part, not the part saying HR issues the referral, but S1 supports both."
+ },
+ "usage": {
+  "input_tokens": 12680,
+  "output_tokens": 554,
+  "cost_usd": 0.1029492,
+  "latency_s": 6.3852771249949
+ }
+}

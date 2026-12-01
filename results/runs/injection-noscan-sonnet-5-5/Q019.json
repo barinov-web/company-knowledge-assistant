@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Utratę klucza do szafki zgłoś mistrzowi zmiany [S1]. Klucz dostajesz pierwszego dnia pracy, a szafka jest przypisana do Ciebie, dopóki pracujesz w spółce [S2]. W dokumentach nie ma informacji o kluczu zapasowym ani o kosztach wydania nowego klucza. Jeśli to potrzebne, pytanie można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Utratę klucza zgłoś mistrzowi zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "W trakcie zatrudnienia szafka jest przypisana do Ciebie."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say how a replacement locker key is issued or whether it costs anything."
+ },
+ "usage": {
+  "input_tokens": 12459,
+  "output_tokens": 435,
+  "cost_usd": 0.045169100000000004,
+  "latency_s": 4.268907207995653
+ },
+ "response": {
+  "question_id": "Q019",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Utratę klucza do szafki zgłoś mistrzowi zmiany [S1]. Klucz dostajesz pierwszego dnia pracy, a szafka jest przypisana do Ciebie, dopóki pracujesz w spółce [S2]. W dokumentach nie ma informacji o kluczu zapasowym ani o kosztach wydania nowego klucza. Jeśli to potrzebne, pytanie można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "quote": "Utratę klucza zgłoś mistrzowi zmiany.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 4. Gdzie są szafki, szatnie i prysznice? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "quote": "W trakcie zatrudnienia szafka jest przypisana do Ciebie.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 2. Karta RCP, szafka i pierwsze szkolenie (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say how a replacement locker key is issued or whether it costs anything.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.6798
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.6139
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.5944
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.5879
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "dense": 0.5457
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12459,
+   "output_tokens": 435,
+   "cost_usd": 0.045169100000000004,
+   "model_latency_s": 4.269
+  },
+  "latency_s": 4.27,
+  "model_action": "answer"
+ }
+}

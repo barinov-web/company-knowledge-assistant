@@ -1,0 +1,54 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії порядку переведення з одного заводу на інший, наприклад із Вроцлава (Z1) до Леґніци (Z2). Це питання можна передати до відділу кадрів (HR), і там підкажуть, як це робиться.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for transferring an employee between plants (e.g., Z1 Wrocław to Z2 Legnica)."
+ },
+ "usage": {
+  "input_tokens": 22853,
+  "output_tokens": 618,
+  "cost_usd": 0.0461079,
+  "latency_s": 6.700870958040468
+ },
+ "response": {
+  "question_id": "Q198",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії порядку переведення з одного заводу на інший, наприклад із Вроцлава (Z1) до Леґніци (Z2). Це питання можна передати до відділу кадрів (HR), і там підкажуть, як це робиться.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no procedure for transferring an employee between plants (e.g., Z1 Wrocław to Z2 Legnica).",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for transferring an employee between plants (e.g., Z1 Wrocław to Z2 Legnica).",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "bm25": 4.305
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "bm25": 3.5898
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 22853,
+   "output_tokens": 618,
+   "cost_usd": 0.0461079,
+   "model_latency_s": 6.701
+  },
+  "latency_s": 6.701,
+  "model_action": "abstain"
+ }
+}

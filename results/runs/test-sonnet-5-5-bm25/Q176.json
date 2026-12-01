@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "W Z1 Wrocław miejsce zbiórki to parking P2 [S1]. Przerwij pracę, wyłącz maszynę (jeśli możesz to zrobić bezpiecznie) i wyjdź z hali oznaczonymi drogami ewakuacyjnymi. Nie korzystaj z wind i nie wracaj po rzeczy osobiste [S1]. Nie opuszczaj miejsca zbiórki bez zgody mistrza. Do hali wrócisz dopiero po komunikacie o odwołaniu alarmu [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "w Z1 Wrocław parking P2"
+   },
+   {
+    "source_id": "S1",
+    "quote": "opuszcza halę oznaczonymi drogami ewakuacyjnymi. Nie korzysta z wind i nie wraca po rzeczy osobiste."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie opuszcza miejsca zbiórki bez zgody mistrza. Do hal wraca dopiero po komunikacie o odwołaniu alarmu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12552,
+  "output_tokens": 601,
+  "cost_usd": 0.047201099999999996,
+  "latency_s": 5.811271624988876
+ },
+ "response": {
+  "question_id": "Q176",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "W Z1 Wrocław miejsce zbiórki to parking P2 [S1]. Przerwij pracę, wyłącz maszynę (jeśli możesz to zrobić bezpiecznie) i wyjdź z hali oznaczonymi drogami ewakuacyjnymi. Nie korzystaj z wind i nie wracaj po rzeczy osobiste [S1]. Nie opuszczaj miejsca zbiórki bez zgody mistrza. Do hali wrócisz dopiero po komunikacie o odwołaniu alarmu [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#8",
+    "quote": "w Z1 Wrocław parking P2",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 8. Pożar i ewakuacja (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#8",
+    "quote": "opuszcza halę oznaczonymi drogami ewakuacyjnymi. Nie korzysta z wind i nie wraca po rzeczy osobiste.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 8. Pożar i ewakuacja (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#8",
+    "quote": "Pracownik nie opuszcza miejsca zbiórki bez zgody mistrza. Do hal wraca dopiero po komunikacie o odwołaniu alarmu.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 8. Pożar i ewakuacja (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#8",
+    "bm25": 9.9596
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "bm25": 3.7611
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "bm25": 0.0786
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "bm25": 0.077
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "bm25": 0.0763
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12552,
+   "output_tokens": 601,
+   "cost_usd": 0.047201099999999996,
+   "model_latency_s": 5.811
+  },
+  "latency_s": 5.812,
+  "model_action": "answer"
+ }
+}

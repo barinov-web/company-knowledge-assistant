@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Ні, вагітну працівницю не можна ставити на нічну зміну (зміна III) і на надгодини [S1]. Заборона безумовна: ваша згода на неї не впливає [S2]. Нічна пора в компанії — з 22:00 до 6:00 [S5]. Про вагітність потрібно якнайшвидше повідомити Dział Kadr i Płac (HR) після отримання довідки [S1]. HR сам повідомить майстра зміни, що вас виключено зі зміни III і надгодин, без медичних подробиць [S1]. Якщо ви вже працювали вночі до повідомлення, компанія змінить графік, а якщо це неможливо — переведе вас на іншу роботу або звільнить від обов'язку працювати, згідно з приписами [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej ani w godzinach nadliczbowych (art. 178 § 1 Kodeksu pracy)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zakaz jest bezwzględny: nie wpływa na niego zgoda pracownicy (art. 178 § 1 Kodeksu pracy)."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dział Kadr i Płac informuje mistrza, że pracownica jest wyłączona ze zmiany III i nadgodzin, bez szczegółów medycznych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "spółka zmienia jej harmonogram, a gdy nie jest to możliwe, przenosi ją do innej pracy lub zwalnia z obowiązku świadczenia pracy zgodnie z przepisami."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12839,
+  "output_tokens": 855,
+  "cost_usd": 0.05088910000000001,
+  "latency_s": 6.8214734170469455
+ },
+ "response": {
+  "question_id": "Q039",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Ні, вагітну працівницю не можна ставити на нічну зміну (зміна III) і на надгодини [S1]. Заборона безумовна: ваша згода на неї не впливає [S2]. Нічна пора в компанії — з 22:00 до 6:00 [S5]. Про вагітність потрібно якнайшвидше повідомити Dział Kadr i Płac (HR) після отримання довідки [S1]. HR сам повідомить майстра зміни, що вас виключено зі зміни III і надгодин, без медичних подробиць [S1]. Якщо ви вже працювали вночі до повідомлення, компанія змінить графік, а якщо це неможливо — переведе вас на іншу роботу або звільнить від обов'язку працювати, згідно з приписами [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej ani w godzinach nadliczbowych (art. 178 § 1 Kodeksu pracy).",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "quote": "Zakaz jest bezwzględny: nie wpływa na niego zgoda pracownicy (art. 178 § 1 Kodeksu pracy).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 7. Kto nie może pracować w nadgodzinach (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Dział Kadr i Płac informuje mistrza, że pracownica jest wyłączona ze zmiany III i nadgodzin, bez szczegółów medycznych.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "spółka zmienia jej harmonogram, a gdy nie jest to możliwe, przenosi ją do innej pracy lub zwalnia z obowiązku świadczenia pracy zgodnie z przepisami.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.7273
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.693
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.6089
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5946
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5508
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12839,
+   "output_tokens": 855,
+   "cost_usd": 0.05088910000000001,
+   "model_latency_s": 6.821
+  },
+  "latency_s": 6.823,
+  "model_action": "answer"
+ }
+}

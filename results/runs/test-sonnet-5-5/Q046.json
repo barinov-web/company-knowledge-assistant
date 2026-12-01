@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Karę porządkową można zastosować tylko w tych terminach: [S2]\n- Nie później niż 2 tygodnie od dnia powzięcia wiadomości o naruszeniu.\n- Nie później niż 3 miesiące od dnia naruszenia.\nJeżeli nieobecność pracownika uniemożliwia jego wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności. Zapisz tę okoliczność w aktach. [S2]\nPrzed karą trzeba wysłuchać pracownika. Wewnętrzne terminy z procedury muszą mieścić się w terminach ustawowych. [S2]",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia (art. 109 § 1)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Jeżeli nieobecność pracownika uniemożliwia jego wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności (art. 109 § 3). Zapisz tę okoliczność w aktach."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Karę można zastosować po wysłuchaniu pracownika (art. 109 § 2 Kodeksu pracy). Wysłuchanie jest obowiązkowe."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wewnętrzne terminy z § 4 muszą mieścić się w terminach ustawowych."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12974,
+  "output_tokens": 742,
+  "cost_usd": 0.0502991,
+  "latency_s": 5.8115272499853745
+ },
+ "response": {
+  "question_id": "Q046",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Karę porządkową można zastosować tylko w tych terminach: [S2]\n- Nie później niż 2 tygodnie od dnia powzięcia wiadomości o naruszeniu.\n- Nie później niż 3 miesiące od dnia naruszenia.\nJeżeli nieobecność pracownika uniemożliwia jego wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności. Zapisz tę okoliczność w aktach. [S2]\nPrzed karą trzeba wysłuchać pracownika. Wewnętrzne terminy z procedury muszą mieścić się w terminach ustawowych. [S2]",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Kary nie można zastosować po upływie 2 tygodni od dnia powzięcia wiadomości o naruszeniu. Nie można jej też zastosować po upływie 3 miesięcy od dnia naruszenia (art. 109 § 1).",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Jeżeli nieobecność pracownika uniemożliwia jego wysłuchanie, bieg 2-tygodniowego terminu wstrzymuje się na czas tej nieobecności (art. 109 § 3). Zapisz tę okoliczność w aktach.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Karę można zastosować po wysłuchaniu pracownika (art. 109 § 2 Kodeksu pracy). Wysłuchanie jest obowiązkowe.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "DYSC@1.2#3",
+    "quote": "Wewnętrzne terminy z § 4 muszą mieścić się w terminach ustawowych.",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 3. Terminy i wysłuchanie pracownika (wersja 1.2, obowiązuje od 2025-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "DYSC@1.2#2",
+    "dense": 0.6618
+   },
+   {
+    "chunk_id": "DYSC@1.2#3",
+    "dense": 0.6465
+   },
+   {
+    "chunk_id": "DYSC@1.2#5",
+    "dense": 0.6406
+   },
+   {
+    "chunk_id": "DYSC@1.2#4",
+    "dense": 0.6322
+   },
+   {
+    "chunk_id": "DYSC@1.2#1",
+    "dense": 0.6285
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12974,
+   "output_tokens": 742,
+   "cost_usd": 0.0502991,
+   "model_latency_s": 5.812
+  },
+  "latency_s": 5.814,
+  "model_action": "answer"
+ }
+}

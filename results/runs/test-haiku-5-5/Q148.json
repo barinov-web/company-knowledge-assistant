@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Badania kontrolne są potrzebne, gdy niezdolność do pracy z powodu choroby trwała dłużej niż 30 dni. Dotyczy to także kilku kolejnych zwolnień bez przerwy [S1]. Po krótszej nieobecności wraca się do pracy bez skierowania [S2]. Dział Kadr i Płac sam wystawia skierowanie po otrzymaniu informacji o końcu zwolnienia z e-ZLA [S2]. Badania są w czasie pracy i na koszt spółki [S1][S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który był niezdolny do pracy z powodu choroby dłużej niż 30 dni, przed powrotem do pracy przechodzi badania kontrolne."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dotyczy to zwolnienia ciągłego, także składającego się z kilku kolejnych zwolnień bez przerwy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Po krótszej nieobecności pracownik wraca do pracy bez skierowania."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dział Kadr i Płac wystawia skierowanie na badania kontrolne po otrzymaniu informacji o końcu zwolnienia z e-ZLA."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Badania kontrolne są na koszt spółki."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13247,
+  "output_tokens": 1662,
+  "cost_usd": 0.00304111,
+  "latency_s": 8.177744541026186
+ },
+ "response": {
+  "question_id": "Q148",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Badania kontrolne są potrzebne, gdy niezdolność do pracy z powodu choroby trwała dłużej niż 30 dni. Dotyczy to także kilku kolejnych zwolnień bez przerwy [S1]. Po krótszej nieobecności wraca się do pracy bez skierowania [S2]. Dział Kadr i Płac sam wystawia skierowanie po otrzymaniu informacji o końcu zwolnienia z e-ZLA [S2]. Badania są w czasie pracy i na koszt spółki [S1][S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#7",
+    "quote": "Pracownik, który był niezdolny do pracy z powodu choroby dłużej niż 30 dni, przed powrotem do pracy przechodzi badania kontrolne.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 7. Badania kontrolne po długiej chorobie (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#7",
+    "quote": "Dotyczy to zwolnienia ciągłego, także składającego się z kilku kolejnych zwolnień bez przerwy.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 7. Badania kontrolne po długiej chorobie (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Po krótszej nieobecności pracownik wraca do pracy bez skierowania.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Dział Kadr i Płac wystawia skierowanie na badania kontrolne po otrzymaniu informacji o końcu zwolnienia z e-ZLA.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Badania kontrolne są na koszt spółki.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#7",
+    "dense": 0.5977
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#6",
+    "dense": 0.5769
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#5",
+    "dense": 0.4574
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.4544
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.4526
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13247,
+   "output_tokens": 1662,
+   "cost_usd": 0.00304111,
+   "model_latency_s": 8.178
+  },
+  "latency_s": 8.179,
+  "model_action": "answer"
+ }
+}

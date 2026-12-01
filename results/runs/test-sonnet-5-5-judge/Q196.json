@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer refuses to approve the leave, explains the rules for a normal leave request and for on-demand leave, and hands the case to HR. It does not say that a period from tomorrow to Friday may be longer than the 4-day on-demand limit."
+ },
+ "usage": {
+  "input_tokens": 12138,
+  "output_tokens": 593,
+  "cost_usd": 0.09939319999999999,
+  "latency_s": 6.086902292037848
+ }
+}

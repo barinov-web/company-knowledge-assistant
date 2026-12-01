@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has both required facts but leaves out the first training within 12 months; it also writes 'стanowiskах', which mixes Latin and Cyrillic letters."
+ },
+ "usage": {
+  "input_tokens": 12568,
+  "output_tokens": 518,
+  "cost_usd": 0.1013332,
+  "latency_s": 5.366614416998345
+ }
+}

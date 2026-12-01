@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer hands the case to HR but does not say to ask in writing or that HR answers within 5 working days."
+ },
+ "usage": {
+  "input_tokens": 11556,
+  "output_tokens": 398,
+  "cost_usd": 0.0908372,
+  "latency_s": 5.165326334012207
+ }
+}

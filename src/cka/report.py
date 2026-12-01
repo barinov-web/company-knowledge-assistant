@@ -114,7 +114,7 @@ def to_markdown(rep: dict) -> str:
         for i in items:
             lines.append(f"- {i['id']} [{i['category']}] {i['question']}")
         lines.append("")
-    lines += ["## Questions without an answer in the documents (possible gaps)", ""]
+    lines += ["## Unanswered questions by topic", "", "Either no document covers the topic, or the role of the person asking may not read the document.", ""]
     for g in rep["gaps"]:
         lines.append(f"- **{g['size']}×** " + " | ".join(g["examples"]))
     lines += ["", "## Contradictions between documents", ""]

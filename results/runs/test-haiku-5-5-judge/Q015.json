@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly reports both deadlines (7 calendar days, 3 working days) and refers the employee to HR; the advice to use 7 days because it \"meets both rules\" is the assistant's own reasoning, not something the passages say."
+ },
+ "usage": {
+  "input_tokens": 11849,
+  "output_tokens": 599,
+  "cost_usd": 0.0972012,
+  "latency_s": 6.899398125009611
+ }
+}

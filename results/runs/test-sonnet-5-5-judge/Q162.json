@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has six [S1] markers but only five citations are listed; all five quotes match their statements."
+ },
+ "usage": {
+  "input_tokens": 12930,
+  "output_tokens": 358,
+  "cost_usd": 0.1010292,
+  "latency_s": 4.846837832999881
+ }
+}

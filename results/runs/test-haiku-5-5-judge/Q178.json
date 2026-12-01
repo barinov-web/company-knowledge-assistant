@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer does not mention the 20-day leave for under 10 years (not a required fact) and refers to counting school time only as a seniority matter."
+ },
+ "usage": {
+  "input_tokens": 12335,
+  "output_tokens": 762,
+  "cost_usd": 0.1043492,
+  "latency_s": 8.459974500001408
+ }
+}

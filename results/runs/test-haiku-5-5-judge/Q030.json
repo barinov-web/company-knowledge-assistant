@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly sends the case to HR (Dział Kadr i Płac) but does not say to ask in writing or that HR answers within 5 working days; the passages do not contain these facts either."
+ },
+ "usage": {
+  "input_tokens": 11539,
+  "output_tokens": 350,
+  "cost_usd": 0.08974120000000001,
+  "latency_s": 4.3079735829960555
+ }
+}

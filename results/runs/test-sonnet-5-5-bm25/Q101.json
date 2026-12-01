@@ -1,0 +1,62 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У наявних документах компанії я не знайшов інформації про строк автоматичного анулювання догани та про те, хто може зробити це раніше. Це питання можна передати до відділу кадрів і оплати праці (HR).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain rules on reprimand (dogana) expiry or who may remove it earlier."
+ },
+ "usage": {
+  "input_tokens": 11799,
+  "output_tokens": 282,
+  "cost_usd": 0.0409991,
+  "latency_s": 3.6466310410178266
+ },
+ "response": {
+  "question_id": "Q101",
+  "role": "mistrz",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У наявних документах компанії я не знайшов інформації про строк автоматичного анулювання догани та про те, хто може зробити це раніше. Це питання можна передати до відділу кадрів і оплати праці (HR).",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not contain rules on reprimand (dogana) expiry or who may remove it earlier.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain rules on reprimand (dogana) expiry or who may remove it earlier.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#3",
+    "bm25": 4.8455
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "bm25": 4.1663
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 4.1364
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "bm25": 3.6366
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11799,
+   "output_tokens": 282,
+   "cost_usd": 0.0409991,
+   "model_latency_s": 3.647
+  },
+  "latency_s": 3.647,
+  "model_action": "abstain"
+ }
+}

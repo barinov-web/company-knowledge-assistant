@@ -1,0 +1,23 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "Today is 1 December 2026, so the deadline has passed"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The 30 November deadline is correct and properly cited, but the claim about today's date and the passed deadline is not in the passages."
+ },
+ "usage": {
+  "input_tokens": 11798,
+  "output_tokens": 346,
+  "cost_usd": 0.0917332,
+  "latency_s": 4.18221983400872
+ }
+}

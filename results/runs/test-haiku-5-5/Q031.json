@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "No, a sick day alone does not take away your attendance bonus. [S3] You must report the absence no later than the second day, giving the reason and how long you expect to be away. You can phone or text your shift master, or report it in e-Kadry under \"Zgłoś nieobecność\". [S2][S1] If you forget, the absence is treated as unexcused unless you have a good reason. In that case you lose the whole monthly bonus. [S2][S3] If you miss the deadline, HR (Dział Kadr i Płac) can still accept it for special circumstances. [S1]",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Nieobecności usprawiedliwione zgodnie z Regulaminem pracy (np. urlop wypoczynkowy, zwolnienie lekarskie, zwolnienie okolicznościowe, opieka nad dzieckiem) nie pozbawiają premii."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nieobecność niezgłoszona w terminie i niezwiązana z uzasadnionymi przyczynami jest uznawana za nieusprawiedliwioną."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Nieusprawiedliwiona nieobecność w jakimkolwiek dniu miesiąca (całym lub częściowo) pozbawia premii frekwencyjnej za ten miesiąc w całości."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przekroczenie terminu można usprawiedliwić szczególnymi okolicznościami; ocenia je Dział Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13009,
+  "output_tokens": 2600,
+  "cost_usd": 0.0034625100000000002,
+  "latency_s": 11.639658708008938
+ },
+ "response": {
+  "question_id": "Q031",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "No, a sick day alone does not take away your attendance bonus. [S3] You must report the absence no later than the second day, giving the reason and how long you expect to be away. You can phone or text your shift master, or report it in e-Kadry under \"Zgłoś nieobecność\". [S2][S1] If you forget, the absence is treated as unexcused unless you have a good reason. In that case you lose the whole monthly bonus. [S2][S3] If you miss the deadline, HR (Dział Kadr i Płac) can still accept it for special circumstances. [S1]",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "Nieobecności usprawiedliwione zgodnie z Regulaminem pracy (np. urlop wypoczynkowy, zwolnienie lekarskie, zwolnienie okolicznościowe, opieka nad dzieckiem) nie pozbawiają premii.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Nieobecność niezgłoszona w terminie i niezwiązana z uzasadnionymi przyczynami jest uznawana za nieusprawiedliwioną.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "Nieusprawiedliwiona nieobecność w jakimkolwiek dniu miesiąca (całym lub częściowo) pozbawia premii frekwencyjnej za ten miesiąc w całości.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Przekroczenie terminu można usprawiedliwić szczególnymi okolicznościami; ocenia je Dział Kadr i Płac.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.608
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5493
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#3",
+    "dense": 0.5401
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5234
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.5152
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13009,
+   "output_tokens": 2600,
+   "cost_usd": 0.0034625100000000002,
+   "model_latency_s": 11.64
+  },
+  "latency_s": 11.641,
+  "model_action": "answer"
+ }
+}

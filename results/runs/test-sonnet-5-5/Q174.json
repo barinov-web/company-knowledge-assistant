@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "You can take 4 days of on-demand leave (urlop na żądanie) in each calendar year. These days are part of your normal annual leave, not extra [S1]. You do not have to give a reason [S1]. Call your shift master (mistrz zmiany) before your shift starts. On the same day, enter the request in e-Kadry [S1]. The shift master can refuse only if you have already used all 4 days [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie zgłasza powodu urlopu na żądanie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Odmowa jest możliwa tylko wtedy, gdy pracownik wykorzystał już limit 4 dni."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12910,
+  "output_tokens": 604,
+  "cost_usd": 0.0486631,
+  "latency_s": 4.662355208012741
+ },
+ "response": {
+  "question_id": "Q174",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "You can take 4 days of on-demand leave (urlop na żądanie) in each calendar year. These days are part of your normal annual leave, not extra [S1]. You do not have to give a reason [S1]. Call your shift master (mistrz zmiany) before your shift starts. On the same day, enter the request in e-Kadry [S1]. The shift master can refuse only if you have already used all 4 days [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik nie zgłasza powodu urlopu na żądanie.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Odmowa jest możliwa tylko wtedy, gdy pracownik wykorzystał już limit 4 dni.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.663
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5666
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5641
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.5605
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.5562
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12910,
+   "output_tokens": 604,
+   "cost_usd": 0.0486631,
+   "model_latency_s": 4.662
+  },
+  "latency_s": 4.664,
+  "model_action": "answer"
+ }
+}

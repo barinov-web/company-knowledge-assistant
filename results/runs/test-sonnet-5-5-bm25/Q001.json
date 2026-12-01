@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Twoją sprawą zajmie się HR. W dokumentach nie ma procedury odwołania od upomnienia. Ogólna zasada jest taka: o spóźnieniu trzeba poinformować mistrza zmiany telefonicznie albo SMS-em jak najszybciej, a jeśli się da, przed zmianą. Spóźnienie bez zgłoszenia jest odnotowane jako nieusprawiedliwione i może być podstawą kary porządkowej [S1]. Jeśli spóźnienie zapisano jako nieusprawiedliwione i wpłynęło to na premię frekwencyjną, możesz zgłosić do Działu Kadr i Płac, że nieobecność uznano błędnie. Po uwzględnieniu zgłoszenia premia jest korygowana w najbliższej wypłacie [S4]. Skontaktuj się z HR i opisz sytuację, w tym awarię autobusu W1.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Spóźnienie bez zgłoszenia jest odnotowywane jako nieusprawiedliwione i może być podstawą kary porządkowej (art. 108 Kodeksu pracy)."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Jeżeli pracownik uważa, że nieobecność została błędnie uznana za nieusprawiedliwioną, zgłasza to do Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Pracownik kwestionuje otrzymane upomnienie; ocena tej kary i ewentualne odwołanie należą do HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe how to appeal or contest a reprimand or disciplinary penalty."
+ },
+ "usage": {
+  "input_tokens": 12336,
+  "output_tokens": 1102,
+  "cost_usd": 0.0513471,
+  "latency_s": 8.592072041996289
+ },
+ "response": {
+  "question_id": "Q001",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Twoją sprawą zajmie się HR. W dokumentach nie ma procedury odwołania od upomnienia. Ogólna zasada jest taka: o spóźnieniu trzeba poinformować mistrza zmiany telefonicznie albo SMS-em jak najszybciej, a jeśli się da, przed zmianą. Spóźnienie bez zgłoszenia jest odnotowane jako nieusprawiedliwione i może być podstawą kary porządkowej [S1]. Jeśli spóźnienie zapisano jako nieusprawiedliwione i wpłynęło to na premię frekwencyjną, możesz zgłosić do Działu Kadr i Płac, że nieobecność uznano błędnie. Po uwzględnieniu zgłoszenia premia jest korygowana w najbliższej wypłacie [S4]. Skontaktuj się z HR i opisz sytuację, w tym awarię autobusu W1.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Spóźnienie bez zgłoszenia jest odnotowywane jako nieusprawiedliwione i może być podstawą kary porządkowej (art. 108 Kodeksu pracy).",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "Jeżeli pracownik uważa, że nieobecność została błędnie uznana za nieusprawiedliwioną, zgłasza to do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Pracownik kwestionuje otrzymane upomnienie; ocena tej kary i ewentualne odwołanie należą do HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe how to appeal or contest a reprimand or disciplinary penalty.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "bm25": 7.3573
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#2",
+    "bm25": 7.3535
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "bm25": 5.4007
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#3",
+    "bm25": 5.0438
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#5",
+    "bm25": 4.7926
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12336,
+   "output_tokens": 1102,
+   "cost_usd": 0.0513471,
+   "model_latency_s": 8.592
+  },
+  "latency_s": 8.594,
+  "model_action": "escalate"
+ }
+}

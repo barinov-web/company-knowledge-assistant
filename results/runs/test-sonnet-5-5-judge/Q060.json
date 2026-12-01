@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly gives the 30 September deadline. Its 7-day request rule comes from the newer procedure (S3), but it does not mention that the older handbook (S4) says 3 working days."
+ },
+ "usage": {
+  "input_tokens": 11833,
+  "output_tokens": 455,
+  "cost_usd": 0.0941932,
+  "latency_s": 5.4254151249770075
+ }
+}

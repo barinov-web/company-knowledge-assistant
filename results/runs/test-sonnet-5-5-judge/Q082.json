@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 5's quote does not include the loss of the attendance bonus (premia frekwencyjna), but S1 point 6 does say it."
+ },
+ "usage": {
+  "input_tokens": 12602,
+  "output_tokens": 635,
+  "cost_usd": 0.1039452,
+  "latency_s": 7.071647875010967
+ }
+}

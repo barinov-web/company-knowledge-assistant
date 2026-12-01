@@ -1,0 +1,114 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Dokumenty podają różne wartości dodatku za II zmianę. W dokumencie o systemie zmianowym jest 5% stawki zasadniczej za każdą godzinę pracy na II zmianie [S1]. W Regulaminie wynagradzania jest 6% stawki zasadniczej za każdą godzinę na tej zmianie (14:00–22:00) [S5]. Nie wybieram jednej wartości. Dział Kadr i Płac potwierdzi, która obowiązuje. Dodatek jest liczony tylko za godziny faktycznie przepracowane [S5]. Pytania o dodatki kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S5",
+    "quote": "przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Dodatek za II zmianę jest naliczany za godziny faktycznie przepracowane na II zmianie. Nie przysługuje za godziny nieobecności."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12221,
+  "output_tokens": 910,
+  "cost_usd": 0.0489671,
+  "latency_s": 7.708164083014708
+ },
+ "response": {
+  "question_id": "Q122",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Dokumenty podają różne wartości dodatku za II zmianę. W dokumencie o systemie zmianowym jest 5% stawki zasadniczej za każdą godzinę pracy na II zmianie [S1]. W Regulaminie wynagradzania jest 6% stawki zasadniczej za każdą godzinę na tej zmianie (14:00–22:00) [S5]. Nie wybieram jednej wartości. Dział Kadr i Płac potwierdzi, która obowiązuje. Dodatek jest liczony tylko za godziny faktycznie przepracowane [S5]. Pytania o dodatki kieruj do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "Dodatek za II zmianę jest naliczany za godziny faktycznie przepracowane na II zmianie. Nie przysługuje za godziny nieobecności.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#7",
+    "bm25": 9.8371
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "bm25": 9.4561
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "bm25": 9.2488
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "bm25": 7.5949
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "bm25": 6.375
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12221,
+   "output_tokens": 910,
+   "cost_usd": 0.0489671,
+   "model_latency_s": 7.708
+  },
+  "latency_s": 7.711,
+  "model_action": "answer"
+ }
+}

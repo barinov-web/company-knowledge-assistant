@@ -1,0 +1,51 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "If you fell ill yesterday, the deadline expires today (an inference about the employee's absence dates that the passages do not state)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has all required facts, but it states that the deadline expires today, which the passages do not support, and it leaves out the 14-day rule after age 50 and the ZUS benefit that follows."
+ },
+ "usage": {
+  "input_tokens": 13099,
+  "output_tokens": 904,
+  "cost_usd": 0.11330119999999999,
+  "latency_s": 9.561176624963991
+ }
+}

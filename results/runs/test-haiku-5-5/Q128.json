@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Розмір допомоги залежить від середнього місячного чистого доходу на одну особу в домогосподарстві. Якщо дохід до 2 500 зł, отримуєте 100%. Від 2 500,01 до 4 000 зł — 70%. Понад 4 000 зł — 40% [S3]. Декларацію про доходи (oświadczenie o dochodach) подайте щороку до 31 березня разом із заявою в e-Kadry [S2]. Якщо декларацію не подати, застосовують 40% [S3]. Сьогодні 1 грудня 2026, тож строк на 2026 рік минув. Пізні заяви розглядають у міру можливостей фонду, за порядком подання [S2]. Суму відпочинку щороку встановлює Комісія Соціальна, а її публікують на WrzosNet і в e-Kadry [S1]. Питання щодо свого розміру або пізньої заяви можна поставити в Dział Kadr i Płac за внутрішніми номерами 210 (Z1), 2210 (Z2) або 3210 (Z3) [S4].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "do 2 500 zł: 100% świadczenia,"
+   },
+   {
+    "source_id": "S3",
+    "quote": "od 2 500,01 zł do 4 000 zł: 70% świadczenia,"
+   },
+   {
+    "source_id": "S3",
+    "quote": "powyżej 4 000 zł: 40% świadczenia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Oświadczenie o dochodach składasz co roku do 31 marca."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wniosek o świadczenie składasz w e-Kadry razem z oświadczeniem o dochodach."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Jeżeli nie złożysz oświadczenia, stosujemy najniższą wysokość świadczenia, czyli 40%."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wniosek złożony po tym terminie rozpatrujemy w miarę możliwości funduszu, według kolejności zgłoszeń."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wysokość dofinansowania wypoczynku, bonów i paczek ustala co roku Komisja Socjalna"
+   },
+   {
+    "source_id": "S4",
+    "quote": "wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the 2026 amount of the vacation subsidy or whether a late declaration will be accepted for 2026; the amount is set yearly by the Social Commission."
+ },
+ "usage": {
+  "input_tokens": 12350,
+  "output_tokens": 2799,
+  "cost_usd": 0.0034302100000000004,
+  "latency_s": 13.206723625015002
+ },
+ "response": {
+  "question_id": "Q128",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Розмір допомоги залежить від середнього місячного чистого доходу на одну особу в домогосподарстві. Якщо дохід до 2 500 зł, отримуєте 100%. Від 2 500,01 до 4 000 зł — 70%. Понад 4 000 зł — 40% [S3]. Декларацію про доходи (oświadczenie o dochodach) подайте щороку до 31 березня разом із заявою в e-Kadry [S2]. Якщо декларацію не подати, застосовують 40% [S3]. Сьогодні 1 грудня 2026, тож строк на 2026 рік минув. Пізні заяви розглядають у міру можливостей фонду, за порядком подання [S2]. Суму відпочинку щороку встановлює Комісія Соціальна, а її публікують на WrzosNet і в e-Kadry [S1]. Питання щодо свого розміру або пізньої заяви можна поставити в Dział Kadr i Płac за внутрішніми номерами 210 (Z1), 2210 (Z2) або 3210 (Z3) [S4].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "do 2 500 zł: 100% świadczenia,",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "od 2 500,01 zł do 4 000 zł: 70% świadczenia,",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "powyżej 4 000 zł: 40% świadczenia.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "quote": "Oświadczenie o dochodach składasz co roku do 31 marca.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 4. Wniosek, termin i Komisja Socjalna (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "quote": "Wniosek o świadczenie składasz w e-Kadry razem z oświadczeniem o dochodach.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 4. Wniosek, termin i Komisja Socjalna (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "quote": "Jeżeli nie złożysz oświadczenia, stosujemy najniższą wysokość świadczenia, czyli 40%.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 3. Kryterium socjalne (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "quote": "Wniosek złożony po tym terminie rozpatrujemy w miarę możliwości funduszu, według kolejności zgłoszeń.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 4. Wniosek, termin i Komisja Socjalna (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "quote": "Wysokość dofinansowania wypoczynku, bonów i paczek ustala co roku Komisja Socjalna",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 2. Rodzaje świadczeń (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "quote": "wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3).",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 1. Kto może korzystać z ZFŚS (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the 2026 amount of the vacation subsidy or whether a late declaration will be accepted for 2026; the amount is set yearly by the Social Commission.",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "dense": 0.6412
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "dense": 0.6077
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#3",
+    "dense": 0.5718
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "dense": 0.5631
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.5561
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12350,
+   "output_tokens": 2799,
+   "cost_usd": 0.0034302100000000004,
+   "model_latency_s": 13.207
+  },
+  "latency_s": 13.209,
+  "model_action": "answer"
+ }
+}

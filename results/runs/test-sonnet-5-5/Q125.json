@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Zgłoś brak wypłaty do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry. W zgłoszeniu podaj datę (14 listopada), liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie [S1]. Dział Kadr i Płac sprawdzi sprawę z mistrzem i z ewidencją RCP i odpowie w ciągu 5 dni roboczych [S1]. Polecenie może być wydane ustnie, a osoba, która je wydaje, rejestruje je w e-Kadry w dniu pracy [S3]. Dodatek nie przysługuje, jeśli praca ponad normę nie została polecona zgodnie z zasadami [S5]. Twoją sprawę, czyli czy polecenie było i czy należy się wypłata, rozpatrzy HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który uważa, że jego nadgodziny zostały zapisane niepoprawnie lub nie zostały wypłacone, zgłasza to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie zawiera datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dział Kadr i Płac sprawdza zgłoszenie z mistrzem zmiany i ewidencją RCP, i odpowiada w ciągu 5 dni roboczych."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Polecenie może być wydane ustnie na zmianie. Osoba wydająca polecenie rejestruje je w e-Kadry w dniu pracy (zob. § 3)."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pracownik nie otrzymuje dodatku za godziny nadliczbowe, jeżeli praca ponad normę nie została polecona zgodnie z tymi zasadami, chyba że wynika to z przepisów."
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik twierdzi, że nadgodziny z 14 listopada nie zostały wypłacone, a mistrz zaprzecza poleceniu; sprawę musi rozstrzygnąć Dział Kadr i Płac."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 26632,
+  "output_tokens": 2130,
+  "cost_usd": 0.07018579999999999,
+  "latency_s": 14.400673250027467
+ },
+ "response": {
+  "question_id": "Q125",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Zgłoś brak wypłaty do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry. W zgłoszeniu podaj datę (14 listopada), liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie [S1]. Dział Kadr i Płac sprawdzi sprawę z mistrzem i z ewidencją RCP i odpowie w ciągu 5 dni roboczych [S1]. Polecenie może być wydane ustnie, a osoba, która je wydaje, rejestruje je w e-Kadry w dniu pracy [S3]. Dodatek nie przysługuje, jeśli praca ponad normę nie została polecona zgodnie z zasadami [S5]. Twoją sprawę, czyli czy polecenie było i czy należy się wypłata, rozpatrzy HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Pracownik, który uważa, że jego nadgodziny zostały zapisane niepoprawnie lub nie zostały wypłacone, zgłasza to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Zgłoszenie zawiera datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Dział Kadr i Płac sprawdza zgłoszenie z mistrzem zmiany i ewidencją RCP, i odpowiada w ciągu 5 dni roboczych.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "quote": "Polecenie może być wydane ustnie na zmianie. Osoba wydająca polecenie rejestruje je w e-Kadry w dniu pracy (zob. § 3).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 1. Zasady ogólne i polecenie (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-WYN@2.0#7",
+    "quote": "Pracownik nie otrzymuje dodatku za godziny nadliczbowe, jeżeli praca ponad normę nie została polecona zgodnie z tymi zasadami, chyba że wynika to z przepisów.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 7. Godziny nadliczbowe (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik twierdzi, że nadgodziny z 14 listopada nie zostały wypłacone, a mistrz zaprzecza poleceniu; sprawę musi rozstrzygnąć Dział Kadr i Płac.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "dense": 0.5439
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5418
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5149
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "dense": 0.5115
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.4898
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 26632,
+   "output_tokens": 2130,
+   "cost_usd": 0.07018579999999999,
+   "model_latency_s": 14.401
+  },
+  "latency_s": 14.402,
+  "model_action": "escalate"
+ }
+}

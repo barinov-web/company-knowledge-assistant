@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out the reference's 'never send a password by e-mail' warning, but that fact is not required and does not appear in the passages."
+ },
+ "usage": {
+  "input_tokens": 11802,
+  "output_tokens": 325,
+  "cost_usd": 0.0913452,
+  "latency_s": 3.9908997080055997
+ }
+}

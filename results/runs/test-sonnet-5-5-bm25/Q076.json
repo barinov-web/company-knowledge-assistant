@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy, komu dokładnie zgłosić chorobę ani czy i w jakiej wysokości dostaniesz wynagrodzenie za te dni. Procedura o zwolnieniach lekarskich opisuje zgłaszanie niezdolności do pracy i wynagrodzenie w czasie choroby [S5], ale nie mam jej szczegółowych zasad. Możesz zapytać Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210 [S5]. Przekażę też pytanie do HR.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Opisuje, jak zgłosić niezdolność do pracy z powodu choroby, jakie dokumenty są potrzebne, jak liczone jest wynagrodzenie w czasie choroby"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The detailed rules on who to notify of sick leave and on sick pay (amount, conditions) are not in the available documents."
+ },
+ "usage": {
+  "input_tokens": 12518,
+  "output_tokens": 954,
+  "cost_usd": 0.050595100000000004,
+  "latency_s": 7.735325832967646
+ },
+ "response": {
+  "question_id": "Q076",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy, komu dokładnie zgłosić chorobę ani czy i w jakiej wysokości dostaniesz wynagrodzenie za te dni. Procedura o zwolnieniach lekarskich opisuje zgłaszanie niezdolności do pracy i wynagrodzenie w czasie choroby [S5], ale nie mam jej szczegółowych zasad. Możesz zapytać Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210 [S5]. Przekażę też pytanie do HR.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-L4@2.0#1",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 1. Zakres procedury (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-L4@2.0#1",
+    "quote": "Opisuje, jak zgłosić niezdolność do pracy z powodu choroby, jakie dokumenty są potrzebne, jak liczone jest wynagrodzenie w czasie choroby",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 1. Zakres procedury (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The detailed rules on who to notify of sick leave and on sick pay (amount, conditions) are not in the available documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The detailed rules on who to notify of sick leave and on sick pay (amount, conditions) are not in the available documents.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "bm25": 5.5005
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "bm25": 5.3253
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#4",
+    "bm25": 4.6753
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#4",
+    "bm25": 3.3578
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "bm25": 3.0524
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12518,
+   "output_tokens": 954,
+   "cost_usd": 0.050595100000000004,
+   "model_latency_s": 7.735
+  },
+  "latency_s": 7.737,
+  "model_action": "abstain"
+ }
+}

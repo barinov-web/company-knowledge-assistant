@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 1 (S5) gives only the shift III hours; the main point, that the foreman does not assign her to shift III, comes from S1, not S5."
+ },
+ "usage": {
+  "input_tokens": 12024,
+  "output_tokens": 670,
+  "cost_usd": 0.1000212,
+  "latency_s": 7.44500062498264
+ }
+}

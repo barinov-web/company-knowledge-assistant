@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer passes the disciplinary case to HR and gives the forgotten-card rule correctly from S1; one Polish word (\"halę\") was left in the Ukrainian text, which is minor."
+ },
+ "usage": {
+  "input_tokens": 11701,
+  "output_tokens": 373,
+  "cost_usd": 0.0914972,
+  "latency_s": 4.521280082990415
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "You should report this injury, even if your back only hurts today. Company rules say an employee who had an accident, even a light one, reports it to the shift foreman, because effects can show up later [S3]. The foreman must not discourage you from reporting or promise to handle it \"without paperwork\" [S1]. If you can't reach the foreman, tell the department manager or BHP on internal 300 [S3]. You can also ask BHP (internal 300) about the accident procedure at any time [S1]. After an accident you get medical examinations and sick leave under PROC-L4 [S3]. BHP will handle your case.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi, także gdy nie czuje bólu. Zdarza się, że skutki ujawniają się później."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany nie zniechęca pracownika do zgłoszenia wypadku i nie obiecuje, że sprawę „załatwi bez papierów\"."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik poszkodowany w wypadku może w każdej chwili zapytać Służbę BHP (wewnętrzny 300) o stan postępowania powypadkowego."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik poszkodowany przechodzi badania lekarskie i otrzymuje zwolnienie lekarskie według zasad opisanych w procedurze Zwolnienia lekarskie i opieka nad dzieckiem (PROC-L4)."
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee reports a workplace injury that has already happened, and the foreman is discouraging the report, so BHP needs to handle it."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13150,
+  "output_tokens": 816,
+  "cost_usd": 0.0517431,
+  "latency_s": 5.935761625005398
+ },
+ "response": {
+  "question_id": "Q090",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "You should report this injury, even if your back only hurts today. Company rules say an employee who had an accident, even a light one, reports it to the shift foreman, because effects can show up later [S3]. The foreman must not discourage you from reporting or promise to handle it \"without paperwork\" [S1]. If you can't reach the foreman, tell the department manager or BHP on internal 300 [S3]. You can also ask BHP (internal 300) about the accident procedure at any time [S1]. After an accident you get medical examinations and sick leave under PROC-L4 [S3]. BHP will handle your case.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Pracownik, który uległ wypadkowi, nawet lekkiemu, zgłasza go mistrzowi, także gdy nie czuje bólu. Zdarza się, że skutki ujawniają się później.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Mistrz zmiany nie zniechęca pracownika do zgłoszenia wypadku i nie obiecuje, że sprawę „załatwi bez papierów\".",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Gdy mistrz jest nieosiągalny, informuje kierownika działu lub Służbę BHP (wewnętrzny 300).",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Pracownik poszkodowany w wypadku może w każdej chwili zapytać Służbę BHP (wewnętrzny 300) o stan postępowania powypadkowego.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#2",
+    "quote": "Pracownik poszkodowany przechodzi badania lekarskie i otrzymuje zwolnienie lekarskie według zasad opisanych w procedurze Zwolnienia lekarskie i opieka nad dzieckiem (PROC-L4).",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 2. Pierwsze działania po wypadku (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "The employee reports a workplace injury that has already happened, and the foreman is discouraging the report, so BHP needs to handle it.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.4665
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.466
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.465
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#1",
+    "dense": 0.465
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.4635
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13150,
+   "output_tokens": 816,
+   "cost_usd": 0.0517431,
+   "model_latency_s": 5.936
+  },
+  "latency_s": 5.938,
+  "model_action": "escalate"
+ }
+}

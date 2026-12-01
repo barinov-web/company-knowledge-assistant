@@ -1,0 +1,53 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   },
+   {
+    "index": 8,
+    "supports": false
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 8 quotes only the condition (shift starting after 7:00), not the claim about moving to the shift as agreed with the shift foreman."
+ },
+ "usage": {
+  "input_tokens": 12362,
+  "output_tokens": 700,
+  "cost_usd": 0.10332519999999999,
+  "latency_s": 7.324744749988895
+ }
+}

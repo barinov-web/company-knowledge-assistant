@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Bez zgody kierownika możesz zlecić do 16 godzin nadliczbowych miesięcznie na jednego pracownika. Każde kolejne polecenie powyżej 16 godzin wymaga zgody kierownika działu [S1]. Dodatkowo limit na zmianę to 2 godziny. Więcej niż 2 godziny albo praca w dniu wolnym wymaga zgody kierownika [S1]. W e-Kadry wpisz kod M-2 (kod zatwierdzenia nadgodzin przez mistrza). Bez niego godziny nie trafią do rozliczenia [S1]. Wpisu dokonaj tego samego dnia, w którym nadgodziny zostały przepracowane [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dodatkowo obowiązuje limit 16 godzin miesięcznie na jednego pracownika, które może zlecić mistrz bez zgody kierownika."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Powyżej limitu 16 godzin miesięcznie każde kolejne polecenie wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Więcej niż 2 godziny albo praca nadliczbowa w dniu wolnym wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zlecając godziny, wpisz w e-Kadry kod M-2 (kod zatwierdzenia nadgodzin przez mistrza). Bez wpisanego kodu M-2 godziny nie trafią do rozliczenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Godziny nadliczbowe zapisujesz w e-Kadry w tym samym dniu, w którym zostały przepracowane."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12655,
+  "output_tokens": 774,
+  "cost_usd": 0.0493431,
+  "latency_s": 6.014877374982461
+ },
+ "response": {
+  "question_id": "Q024",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Bez zgody kierownika możesz zlecić do 16 godzin nadliczbowych miesięcznie na jednego pracownika. Każde kolejne polecenie powyżej 16 godzin wymaga zgody kierownika działu [S1]. Dodatkowo limit na zmianę to 2 godziny. Więcej niż 2 godziny albo praca w dniu wolnym wymaga zgody kierownika [S1]. W e-Kadry wpisz kod M-2 (kod zatwierdzenia nadgodzin przez mistrza). Bez niego godziny nie trafią do rozliczenia [S1]. Wpisu dokonaj tego samego dnia, w którym nadgodziny zostały przepracowane [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "quote": "Dodatkowo obowiązuje limit 16 godzin miesięcznie na jednego pracownika, które może zlecić mistrz bez zgody kierownika.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 4. Godziny nadliczbowe: limity mistrza (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "quote": "Powyżej limitu 16 godzin miesięcznie każde kolejne polecenie wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 4. Godziny nadliczbowe: limity mistrza (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "quote": "Więcej niż 2 godziny albo praca nadliczbowa w dniu wolnym wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 4. Godziny nadliczbowe: limity mistrza (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "quote": "Zlecając godziny, wpisz w e-Kadry kod M-2 (kod zatwierdzenia nadgodzin przez mistrza). Bez wpisanego kodu M-2 godziny nie trafią do rozliczenia.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 4. Godziny nadliczbowe: limity mistrza (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "quote": "Godziny nadliczbowe zapisujesz w e-Kadry w tym samym dniu, w którym zostały przepracowane.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 4. Godziny nadliczbowe: limity mistrza (wersja 1.3, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#4",
+    "dense": 0.6724
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.6565
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.6561
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.6349
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "dense": 0.6032
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12655,
+   "output_tokens": 774,
+   "cost_usd": 0.0493431,
+   "model_latency_s": 6.015
+  },
+  "latency_s": 6.018,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Невикористану відпустку (urlop zaległy) потрібно було взяти до 30 вересня наступного року [S1]. Якщо мова про відпустку за 2025 рік, цей термін уже минув 30 вересня 2026 року. Якщо відпустку не взяли до цього терміну, майстер зміни передає справу до Відділу кадрів і розрахунків, і там вирішують, що робити далі [S1]. Залишок днів відпустки можна побачити в e-Kadry у розділі «Moje urlopy» [S1]. Передайте своє питання в Dział Kadr i Płac, бо можливість взяти відпустку після терміну вирішує HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Urlop niewykorzystany w danym roku kalendarzowym (urlop zaległy) pracownik wykorzystuje najpóźniej do 30 września następnego roku kalendarzowego"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Urlop zaległy, który nie został wykorzystany do tego terminu, zgłasza do Działu Kadr i Płac mistrz zmiany"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Urlop zaległy jest widoczny w e-Kadry: „Moje urlopy\"."
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Whether leave can still be taken after the 30 September deadline is a decision only HR can make."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether leave can still be taken after 30 September 2026, nor how many days the employee has left."
+ },
+ "usage": {
+  "input_tokens": 12463,
+  "output_tokens": 2223,
+  "cost_usd": 0.00316481,
+  "latency_s": 11.372589874954429
+ },
+ "response": {
+  "question_id": "Q060",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Невикористану відпустку (urlop zaległy) потрібно було взяти до 30 вересня наступного року [S1]. Якщо мова про відпустку за 2025 рік, цей термін уже минув 30 вересня 2026 року. Якщо відпустку не взяли до цього терміну, майстер зміни передає справу до Відділу кадрів і розрахунків, і там вирішують, що робити далі [S1]. Залишок днів відпустки можна побачити в e-Kadry у розділі «Moje urlopy» [S1]. Передайте своє питання в Dział Kadr i Płac, бо можливість взяти відпустку після терміну вирішує HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Urlop niewykorzystany w danym roku kalendarzowym (urlop zaległy) pracownik wykorzystuje najpóźniej do 30 września następnego roku kalendarzowego",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Urlop zaległy, który nie został wykorzystany do tego terminu, zgłasza do Działu Kadr i Płac mistrz zmiany",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Urlop zaległy jest widoczny w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Whether leave can still be taken after the 30 September deadline is a decision only HR can make.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether leave can still be taken after 30 September 2026, nor how many days the employee has left.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.6528
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.6121
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6016
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.5729
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.5716
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12463,
+   "output_tokens": 2223,
+   "cost_usd": 0.00316481,
+   "model_latency_s": 11.373
+  },
+  "latency_s": 11.374,
+  "model_action": "escalate"
+ }
+}

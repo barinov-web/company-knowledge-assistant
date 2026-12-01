@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У наявних документах я не знайшов правил про пошкоджений захист на пресі та про те, чи можна його знімати самостійно. Відомо лише, що перед початком роботи на вашому місці проводиться інструктаж на робочому місці, який проводить Служба BHP або майстер зміни [S1]. Щодо пошкодженого захисту зверніться до майстра зміни або до Служби BHP. Питання можна також передати до HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Спочатку проводиться загальний інструктаж, а перед початком роботи на вашому місці — інструктаж на робочому місці. Його проводить Служба BHP або майстер зміни."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for reporting damaged machine guards or rules on removing them."
+ },
+ "usage": {
+  "input_tokens": 12286,
+  "output_tokens": 432,
+  "cost_usd": 0.044447099999999996,
+  "latency_s": 4.2315904590068385
+ },
+ "response": {
+  "question_id": "Q073",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У наявних документах я не знайшов правил про пошкоджений захист на пресі та про те, чи можна його знімати самостійно. Відомо лише, що перед початком роботи на вашому місці проводиться інструктаж на робочому місці, який проводить Служба BHP або майстер зміни [S1]. Щодо пошкодженого захисту зверніться до майстра зміни або до Служби BHP. Питання можна також передати до HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "quote": "Спочатку проводиться загальний інструктаж, а перед початком роботи на вашому місці — інструктаж на робочому місці. Його проводить Служба BHP або майстер зміни.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 2. Картка RCP, шафка і перше навчання (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no procedure for reporting damaged machine guards or rules on removing them.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for reporting damaged machine guards or rules on removing them.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "bm25": 8.0327
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "bm25": 4.305
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "bm25": 4.1132
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 4.0887
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "bm25": 3.5898
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12286,
+   "output_tokens": 432,
+   "cost_usd": 0.044447099999999996,
+   "model_latency_s": 4.232
+  },
+  "latency_s": 4.233,
+  "model_action": "abstain"
+ }
+}

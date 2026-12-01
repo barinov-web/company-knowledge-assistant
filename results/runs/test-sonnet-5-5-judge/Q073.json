@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer covers the shift foreman, the ban on removing or bypassing the guard, e-Kadry 'Zgłoś zagrożenie' and restarting only with the foreman's OK. It leaves out that only authorised maintenance staff may remove guards, but that is not a required fact."
+ },
+ "usage": {
+  "input_tokens": 12972,
+  "output_tokens": 598,
+  "cost_usd": 0.10616519999999999,
+  "latency_s": 6.65584670798853
+ }
+}

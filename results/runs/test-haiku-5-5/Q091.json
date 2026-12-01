@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy zasad dotyczących zabierania psa do pracy. Pytanie można przekazać do HR (Działu Kadr i Płac), który potwierdzi, czy to jest możliwe.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether employees may bring pets, such as a dog, to work."
+ },
+ "usage": {
+  "input_tokens": 13029,
+  "output_tokens": 559,
+  "cost_usd": 0.00244601,
+  "latency_s": 4.390947457985021
+ },
+ "response": {
+  "question_id": "Q091",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy zasad dotyczących zabierania psa do pracy. Pytanie można przekazać do HR (Działu Kadr i Płac), który potwierdzi, czy to jest możliwe.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether employees may bring pets, such as a dog, to work.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether employees may bring pets, such as a dog, to work.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.4782
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.466
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.466
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#5",
+    "dense": 0.4646
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.4597
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13029,
+   "output_tokens": 559,
+   "cost_usd": 0.00244601,
+   "model_latency_s": 4.391
+  },
+  "latency_s": 4.392,
+  "model_action": "abstain"
+ }
+}

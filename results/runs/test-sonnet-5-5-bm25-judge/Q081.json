@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives both required facts (UDT, 10 km/h); the reference's point that the company pays for renewal is not in the passages and is not required. Citation 2 quotes only the yellow-lines rule, and the passenger ban in the same sentence is covered by citation 0 from the same passage S1."
+ },
+ "usage": {
+  "input_tokens": 11911,
+  "output_tokens": 591,
+  "cost_usd": 0.09753719999999999,
+  "latency_s": 6.6956948330043815
+ }
+}

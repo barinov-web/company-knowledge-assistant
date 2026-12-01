@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Urlop na żądanie to 4 dni w każdym roku kalendarzowym. Te dni wchodzą w skład Twojego urlopu wypoczynkowego, nie są dodatkowe [S1]. Limit 4 dni jest łączny u wszystkich pracodawców w danym roku. Jeśli zmieniłeś pracę, powiedz Działowi Kadr i Płac, ile dni wykorzystałeś wcześniej [S1]. Ile dni wykorzystałeś u nas i ile urlopu Ci zostało, sprawdzisz w e-Kadry: „Moje urlopy\" [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym (art. 167² Kodeksu pracy). Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wymiar 4 dni jest łączny u wszystkich pracodawców w danym roku kalendarzowym (art. 167³ Kodeksu pracy)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który zmienił pracę, informuje Dział Kadr i Płac, ile dni urlopu na żądanie wykorzystał wcześniej."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\"."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12656,
+  "output_tokens": 702,
+  "cost_usd": 0.0486271,
+  "latency_s": 6.375900709012058
+ },
+ "response": {
+  "question_id": "Q119",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Urlop na żądanie to 4 dni w każdym roku kalendarzowym. Te dni wchodzą w skład Twojego urlopu wypoczynkowego, nie są dodatkowe [S1]. Limit 4 dni jest łączny u wszystkich pracodawców w danym roku. Jeśli zmieniłeś pracę, powiedz Działowi Kadr i Płac, ile dni wykorzystałeś wcześniej [S1]. Ile dni wykorzystałeś u nas i ile urlopu Ci zostało, sprawdzisz w e-Kadry: „Moje urlopy\" [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym (art. 167² Kodeksu pracy). Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Wymiar 4 dni jest łączny u wszystkich pracodawców w danym roku kalendarzowym (art. 167³ Kodeksu pracy).",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik, który zmienił pracę, informuje Dział Kadr i Płac, ile dni urlopu na żądanie wykorzystał wcześniej.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "bm25": 16.5532
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "bm25": 9.1732
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "bm25": 8.3675
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "bm25": 8.3136
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "bm25": 6.8666
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12656,
+   "output_tokens": 702,
+   "cost_usd": 0.0486271,
+   "model_latency_s": 6.376
+  },
+  "latency_s": 6.377,
+  "model_action": "answer"
+ }
+}

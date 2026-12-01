@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Small wording point: \"hot\" is not in the passage, which only says \"obiady\", and \"only\" goes slightly further than the source. Both are reasonable readings."
+ },
+ "usage": {
+  "input_tokens": 11148,
+  "output_tokens": 628,
+  "cost_usd": 0.0921732,
+  "latency_s": 7.230609541991726
+ }
+}

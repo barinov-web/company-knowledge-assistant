@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, nie papierowy. Wyjście prywatne w godzinach pracy, np. wizytę w urzędzie, zgłaszasz wnioskiem w e-Kadry [S1]. Wniosek zatwierdza mistrz zmiany. Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną [S1]. We wniosku podajesz termin wyjścia i termin odpracowania [S1]. Odpracowany czas jest rejestrowany w e-Kadry. Jeśli nie odpracujesz czasu w uzgodnionym terminie, nieobecność jest rozliczana jako nieusprawiedliwiona [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wyjście prywatne w godzinach pracy (np. wizyta w urzędzie) pracownik zgłasza wnioskiem w e-Kadry. Wniosek zatwierdza mistrz zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wniosek zawiera termin wyjścia i termin odpracowania."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeśli pracownik nie odpracuje czasu w uzgodnionym terminie, nieobecność jest rozliczana jako nieusprawiedliwiona."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Odpracowany czas jest rejestrowany w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12642,
+  "output_tokens": 702,
+  "cost_usd": 0.0485711,
+  "latency_s": 6.009397332963999
+ },
+ "response": {
+  "question_id": "Q192",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, nie papierowy. Wyjście prywatne w godzinach pracy, np. wizytę w urzędzie, zgłaszasz wnioskiem w e-Kadry [S1]. Wniosek zatwierdza mistrz zmiany. Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną [S1]. We wniosku podajesz termin wyjścia i termin odpracowania [S1]. Odpracowany czas jest rejestrowany w e-Kadry. Jeśli nie odpracujesz czasu w uzgodnionym terminie, nieobecność jest rozliczana jako nieusprawiedliwiona [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Wyjście prywatne w godzinach pracy (np. wizyta w urzędzie) pracownik zgłasza wnioskiem w e-Kadry. Wniosek zatwierdza mistrz zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Wniosek zawiera termin wyjścia i termin odpracowania.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Jeśli pracownik nie odpracuje czasu w uzgodnionym terminie, nieobecność jest rozliczana jako nieusprawiedliwiona.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Odpracowany czas jest rejestrowany w e-Kadry.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.5901
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5765
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5647
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5587
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.5515
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12642,
+   "output_tokens": 702,
+   "cost_usd": 0.0485711,
+   "model_latency_s": 6.009
+  },
+  "latency_s": 6.011,
+  "model_action": "answer"
+ }
+}

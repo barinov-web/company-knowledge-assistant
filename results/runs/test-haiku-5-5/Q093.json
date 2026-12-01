@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Так, таку подію треба зголосити. Подія, яка могла закінчитися нещасним випадком, але не закінчилася, теж зголошується як зdarzenie potencjalnie wypadkowe [S4]. Зробіть це в e-Kadry, у вкладці „Zgłoś zdarzenie”, протягом 24 годин від події [S1]. В описі вкажіть місце, час, що сталося і що могло статися [S1]. Можна подати анонімно, але ім'я допомагає уточнити деталі [S1]. Якщо не впевнені, чи це саме така подія, зверніться до Служби BHP [S3]. Саме зголошення не є підставою для дисциплінарного покарання [S1].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "quote": "Zdarzenia, które mogły skończyć się wypadkiem, a nie skończyły się, zgłasza się także jako zdarzenia potencjalnie wypadkowe (PROC-WYP)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Każdy pracownik, który zauważył zdarzenie potencjalnie wypadkowe, zgłasza je w e-Kadry w zakładce „Zgłoś zdarzenie\" w ciągu 24 godzin od zdarzenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "W zgłoszeniu opisuje się: miejsce, czas, co się stało, co mogło się stać oraz ewentualne przyczyny."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie z imieniem ułatwia dopytanie o szczegóły, ale nie jest wymagane."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik w razie wątpliwości, czy dane zdarzenie jest wypadkiem przy pracy, zgłasza je do Służby BHP"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie zdarzenia potencjalnie wypadkowego nie jest podstawą do kary porządkowej."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13237,
+  "output_tokens": 3968,
+  "cost_usd": 0.004192110000000001,
+  "latency_s": 16.56778070901055
+ },
+ "response": {
+  "question_id": "Q093",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Так, таку подію треба зголосити. Подія, яка могла закінчитися нещасним випадком, але не закінчилася, теж зголошується як зdarzenie potencjalnie wypadkowe [S4]. Зробіть це в e-Kadry, у вкладці „Zgłoś zdarzenie”, протягом 24 годин від події [S1]. В описі вкажіть місце, час, що сталося і що могло статися [S1]. Можна подати анонімно, але ім'я допомагає уточнити деталі [S1]. Якщо не впевнені, чи це саме така подія, зверніться до Служби BHP [S3]. Саме зголошення не є підставою для дисциплінарного покарання [S1].",
+  "citations": [
+   {
+    "source_id": "S4",
+    "chunk_id": "BHP-OG@3.1#7",
+    "quote": "Zdarzenia, które mogły skończyć się wypadkiem, a nie skończyły się, zgłasza się także jako zdarzenia potencjalnie wypadkowe (PROC-WYP).",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 7. Zgłaszanie zagrożeń (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#5",
+    "quote": "Każdy pracownik, który zauważył zdarzenie potencjalnie wypadkowe, zgłasza je w e-Kadry w zakładce „Zgłoś zdarzenie\" w ciągu 24 godzin od zdarzenia.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 5. Zdarzenia potencjalnie wypadkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#5",
+    "quote": "W zgłoszeniu opisuje się: miejsce, czas, co się stało, co mogło się stać oraz ewentualne przyczyny.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 5. Zdarzenia potencjalnie wypadkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#5",
+    "quote": "Zgłoszenie z imieniem ułatwia dopytanie o szczegóły, ale nie jest wymagane.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 5. Zdarzenia potencjalnie wypadkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-WYP@2.0#6",
+    "quote": "Pracownik w razie wątpliwości, czy dane zdarzenie jest wypadkiem przy pracy, zgłasza je do Służby BHP",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 6. Prawa i obowiązki pracownika, ukrywanie wypadków (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#5",
+    "quote": "Zgłoszenie zdarzenia potencjalnie wypadkowego nie jest podstawą do kary porządkowej.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 5. Zdarzenia potencjalnie wypadkowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#5",
+    "dense": 0.5844
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.5743
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.5676
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.5512
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5474
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13237,
+   "output_tokens": 3968,
+   "cost_usd": 0.004192110000000001,
+   "model_latency_s": 16.568
+  },
+  "latency_s": 16.569,
+  "model_action": "answer"
+ }
+}

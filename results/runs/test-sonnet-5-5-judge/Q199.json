@@ -1,0 +1,35 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "The worker must not cut the lock themselves (the passages do not say this directly)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and complete, but S2 does not directly say the worker must not cut the lock; there are 5 [S2] markers but only 4 citations."
+ },
+ "usage": {
+  "input_tokens": 12552,
+  "output_tokens": 745,
+  "cost_usd": 0.10574520000000001,
+  "latency_s": 8.854390041960869
+ }
+}

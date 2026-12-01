@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nadgodziny w nocy (od 22:00 do 6:00) mają dodatek 100% wynagrodzenia [S1]. Nadgodziny w zwykły dzień mają dodatek 50% wynagrodzenia [S1]. Za godziny w nocy może też być dodatek nocny z Regulaminu wynagradzania: 20% stawki godzinowej i 5% stawki zasadniczej za każdą godzinę [S2]. Dodatek za nadgodziny jest naliczany obok tych składników [S1]. Kwot w złotych nie podam, bo nie mam Twojej stawki; sposób naliczenia podaje Dział Kadr i Płac [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatek za nadgodziny jest naliczany obok składników opisanych w Regulaminie wynagradzania"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Sposób naliczenia stosuje Dział Kadr i Płac"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The base hourly rate and the amounts in złoty are not in the documents, so the exact pay for a given employee is not shown."
+ },
+ "usage": {
+  "input_tokens": 12133,
+  "output_tokens": 2787,
+  "cost_usd": 0.0033808099999999997,
+  "latency_s": 12.191666708968114
+ },
+ "response": {
+  "question_id": "Q100",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nadgodziny w nocy (od 22:00 do 6:00) mają dodatek 100% wynagrodzenia [S1]. Nadgodziny w zwykły dzień mają dodatek 50% wynagrodzenia [S1]. Za godziny w nocy może też być dodatek nocny z Regulaminu wynagradzania: 20% stawki godzinowej i 5% stawki zasadniczej za każdą godzinę [S2]. Dodatek za nadgodziny jest naliczany obok tych składników [S1]. Kwot w złotych nie podam, bo nie mam Twojej stawki; sposób naliczenia podaje Dział Kadr i Płac [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Dodatek za nadgodziny jest naliczany obok składników opisanych w Regulaminie wynagradzania",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Sposób naliczenia stosuje Dział Kadr i Płac",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The base hourly rate and the amounts in złoty are not in the documents, so the exact pay for a given employee is not shown.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.717
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.6822
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.6423
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.6394
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.6214
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12133,
+   "output_tokens": 2787,
+   "cost_usd": 0.0033808099999999997,
+   "model_latency_s": 12.192
+  },
+  "latency_s": 12.193,
+  "model_action": "answer"
+ }
+}

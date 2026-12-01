@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I could not find any company rules for citizens of Georgia or for extending a work declaration. The rules I have cover only citizens of Ukraine. Whether you can keep working here is a question about your own legal status, so HR will handle your case. Please contact the Dział Kadr i Płac (HR) soon, before the declaration ends. The extensions are Z1: 210, Z2: 2210, Z3: 3210 [S5].",
+  "citations": [
+   {
+    "source_id": "S5",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210."
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "The employee asks what they must do to keep working legally after their work declaration ends, which depends on their personal legal status and deadlines."
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for non-Ukrainian foreign employees, such as citizens of Georgia, or for extending a work declaration."
+ },
+ "usage": {
+  "input_tokens": 12820,
+  "output_tokens": 780,
+  "cost_usd": 0.0500631,
+  "latency_s": 6.826321083004586
+ },
+ "response": {
+  "question_id": "Q106",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I could not find any company rules for citizens of Georgia or for extending a work declaration. The rules I have cover only citizens of Ukraine. Whether you can keep working here is a question about your own legal status, so HR will handle your case. Please contact the Dział Kadr i Płac (HR) soon, before the declaration ends. The extensions are Z1: 210, Z2: 2210, Z3: 3210 [S5].",
+  "citations": [
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-L4@2.0#1",
+    "quote": "Pracownik, który nie wie, jaka reguła go dotyczy, pyta Dział Kadr i Płac: Z1 wewnętrzny 210, Z2 wewnętrzny 2210, Z3 wewnętrzny 3210.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 1. Zakres procedury (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "foreigner_legal_status",
+   "reason": "The employee asks what they must do to keep working legally after their work declaration ends, which depends on their personal legal status and deadlines.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no procedure for non-Ukrainian foreign employees, such as citizens of Georgia, or for extending a work declaration.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI@2.1#6",
+    "dense": 0.4988
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "dense": 0.4896
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.4563
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "dense": 0.4295
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "dense": 0.4291
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12820,
+   "output_tokens": 780,
+   "cost_usd": 0.0500631,
+   "model_latency_s": 6.826
+  },
+  "latency_s": 6.827,
+  "model_action": "escalate"
+ }
+}

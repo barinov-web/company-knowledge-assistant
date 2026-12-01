@@ -1,0 +1,50 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Співчуваємо вашій втраті. У наявних документах компанії я не знайшов інформації про те, скільки днів вільного належить у зв'язку зі смертю батька. Це питання можна передати до відділу кадрів (HR), і вони підкажуть вам.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain any rule on special leave (e.g. bereavement leave) or the number of days after a parent's death."
+ },
+ "usage": {
+  "input_tokens": 10484,
+  "output_tokens": 305,
+  "cost_usd": 0.0359691,
+  "latency_s": 3.954612959001679
+ },
+ "response": {
+  "question_id": "Q048",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "Співчуваємо вашій втраті. У наявних документах компанії я не знайшов інформації про те, скільки днів вільного належить у зв'язку зі смертю батька. Це питання можна передати до відділу кадрів (HR), і вони підкажуть вам.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not contain any rule on special leave (e.g. bereavement leave) or the number of days after a parent's death.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain any rule on special leave (e.g. bereavement leave) or the number of days after a parent's death.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 4.0887
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 10484,
+   "output_tokens": 305,
+   "cost_usd": 0.0359691,
+   "model_latency_s": 3.955
+  },
+  "latency_s": 3.955,
+  "model_action": "abstain"
+ }
+}

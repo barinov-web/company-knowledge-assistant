@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach liczby operatorów, która musi być minimum na linii P5. Procedura mówi tylko, że mistrz ma planować urlopy tak, aby na każdej linii została minimalna obsada [S1]. W okresach szczytu produkcji kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie [S1]. Zatwierdzony plan urlopów zobaczysz w e-Kadry, bo jest dla pracownika widoczny [S1]. Liczbę minimalnej obsady dla P5 i decyzję w sprawie Twojego urlopu zapytaj HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "tak aby na każdej linii pozostała minimalna obsada"
+   },
+   {
+    "source_id": "S1",
+    "quote": "kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Plan urlopów w wersji zatwierdzonej widoczny jest dla pracownika w e-Kadry"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the minimum number of operators for line P5 or the rule for approving this leave request."
+ },
+ "usage": {
+  "input_tokens": 12730,
+  "output_tokens": 1653,
+  "cost_usd": 0.00293321,
+  "latency_s": 8.408157166966703
+ },
+ "response": {
+  "question_id": "Q133",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach liczby operatorów, która musi być minimum na linii P5. Procedura mówi tylko, że mistrz ma planować urlopy tak, aby na każdej linii została minimalna obsada [S1]. W okresach szczytu produkcji kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie [S1]. Zatwierdzony plan urlopów zobaczysz w e-Kadry, bo jest dla pracownika widoczny [S1]. Liczbę minimalnej obsady dla P5 i decyzję w sprawie Twojego urlopu zapytaj HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "tak aby na każdej linii pozostała minimalna obsada",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Plan urlopów w wersji zatwierdzonej widoczny jest dla pracownika w e-Kadry",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not state the minimum number of operators for line P5 or the rule for approving this leave request.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the minimum number of operators for line P5 or the rule for approving this leave request.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.501
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4936
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.4904
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.4891
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.4867
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12730,
+   "output_tokens": 1653,
+   "cost_usd": 0.00293321,
+   "model_latency_s": 8.408
+  },
+  "latency_s": 8.41,
+  "model_action": "abstain"
+ }
+}

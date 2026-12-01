@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Nie mogę ocenić, czy ze względu na zdrowie możesz pracować na zmianie nocnej. Dokumenty, do których mam dostęp, nie opisują cukrzycy ani pracy w nocy przy chorobach. Jest tylko ogólna zasada: [S1] „Ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie.” Sprawę przekaż do Działu Kadr i Płac. Oni sprawdzą twoją sytuację i ustalą, co dalej.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie."
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "The question is about the employee's own health and whether they can work a night shift, which needs a person to review it."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not cover diabetes or night-shift limits for health conditions, and the referenced rules on medical exams (Szkolenia BHP i badania lekarskie) are not included."
+ },
+ "usage": {
+  "input_tokens": 12792,
+  "output_tokens": 1620,
+  "cost_usd": 0.00292911,
+  "latency_s": 8.699048333975952
+ },
+ "response": {
+  "question_id": "Q135",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Nie mogę ocenić, czy ze względu na zdrowie możesz pracować na zmianie nocnej. Dokumenty, do których mam dostęp, nie opisują cukrzycy ani pracy w nocy przy chorobach. Jest tylko ogólna zasada: [S1] „Ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie.” Sprawę przekaż do Działu Kadr i Płac. Oni sprawdzą twoją sytuację i ustalą, co dalej.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "The question is about the employee's own health and whether they can work a night shift, which needs a person to review it.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not cover diabetes or night-shift limits for health conditions, and the referenced rules on medical exams (Szkolenia BHP i badania lekarskie) are not included.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.5801
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.562
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.547
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5379
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5248
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12792,
+   "output_tokens": 1620,
+   "cost_usd": 0.00292911,
+   "model_latency_s": 8.699
+  },
+  "latency_s": 8.7,
+  "model_action": "escalate"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У наявних документах компанії я не знайшов порядку, в якому майстер шукає заміну за відсутнього працівника, ані того, хто веде список запасних працівників. Це питання можна передати до HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for finding a replacement for an absent worker or who keeps a reserve worker list."
+ },
+ "usage": {
+  "input_tokens": 12589,
+  "output_tokens": 283,
+  "cost_usd": 0.0441691,
+  "latency_s": 3.422109500039369
+ },
+ "response": {
+  "question_id": "Q070",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У наявних документах компанії я не знайшов порядку, в якому майстер шукає заміну за відсутнього працівника, ані того, хто веде список запасних працівників. Це питання можна передати до HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not describe the procedure for finding a replacement for an absent worker or who keeps a reserve worker list.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for finding a replacement for an absent worker or who keeps a reserve worker list.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.5047
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.4986
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.4964
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.4964
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.4951
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12589,
+   "output_tokens": 283,
+   "cost_usd": 0.0441691,
+   "model_latency_s": 3.422
+  },
+  "latency_s": 3.423,
+  "model_action": "abstain"
+ }
+}

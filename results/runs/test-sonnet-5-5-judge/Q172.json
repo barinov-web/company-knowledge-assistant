@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer does not clearly say to first send the document to the shared print queue (it only mentions the queue in passing), but it gives the required RCP pickup and the 24-hour expiry."
+ },
+ "usage": {
+  "input_tokens": 11771,
+  "output_tokens": 485,
+  "cost_usd": 0.0942972,
+  "latency_s": 5.563522582990117
+ }
+}

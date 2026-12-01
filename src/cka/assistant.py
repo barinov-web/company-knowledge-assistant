@@ -2,8 +2,9 @@
 
     question + role
       -> language, escalation safety net (code)
-      -> search among the chunks this role may read (BM25 + BGE-M3 vectors, RRF, reranker)
-      -> gate: weak best match -> "I don't know" + HR ticket, no model call
+      -> search among the chunks this role may read (default: BGE-M3 vectors; BM25, hybrid and
+         reranker modes are measured too, ADR 0003)
+      -> optional gate for the rerank modes: weak best match -> "I don't know", no model call (off by default)
       -> model answers from the top chunks, as JSON, with quotes
       -> checks in code: every quote must be in its chunk; an answer with no checked quote
          becomes "I don't know"; safety-net topics always go to a person

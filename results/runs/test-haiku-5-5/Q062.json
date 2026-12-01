@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie. Według procedury wniosek urlopowy składa się w e-Kadry, nie na papierze [S2]. Złóż go co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S2]. Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych [S2]. Dokumenty nie opisują papierowej karty, więc jeśli masz wątpliwości, pytanie można przekazać do Działu Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych od jego złożenia."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention a paper leave card or paper form at all."
+ },
+ "usage": {
+  "input_tokens": 12699,
+  "output_tokens": 1680,
+  "cost_usd": 0.00294051,
+  "latency_s": 8.174310458998661
+ },
+ "response": {
+  "question_id": "Q062",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie. Według procedury wniosek urlopowy składa się w e-Kadry, nie na papierze [S2]. Złóż go co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S2]. Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych [S2]. Dokumenty nie opisują papierowej karty, więc jeśli masz wątpliwości, pytanie można przekazać do Działu Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Mistrz zmiany akceptuje albo odrzuca wniosek w e-Kadry w ciągu 3 dni roboczych od jego złożenia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention a paper leave card or paper form at all.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.6262
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6128
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.5399
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.538
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#3",
+    "dense": 0.5311
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12699,
+   "output_tokens": 1680,
+   "cost_usd": 0.00294051,
+   "model_latency_s": 8.174
+  },
+  "latency_s": 8.176,
+  "model_action": "answer"
+ }
+}

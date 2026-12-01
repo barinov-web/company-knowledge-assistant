@@ -1,0 +1,35 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "The 20 zł is deducted specifically from the employee's salary (S1 only says 'potrącamy 20 zł')"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has every reference fact, but it says the money comes from the salary, and S1 says only that 20 zł is deducted."
+ },
+ "usage": {
+  "input_tokens": 11777,
+  "output_tokens": 618,
+  "cost_usd": 0.09700519999999999,
+  "latency_s": 6.476148166984785
+ }
+}

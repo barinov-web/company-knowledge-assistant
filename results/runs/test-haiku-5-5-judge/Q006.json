@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": false
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 0 does not support its sentence: that sentence says the procedure is in § 6, but the quote is about reporting a lost key to the foreman. The answer also leaves out recording the cut in SAP, which is not a required fact."
+ },
+ "usage": {
+  "input_tokens": 12352,
+  "output_tokens": 749,
+  "cost_usd": 0.1042252,
+  "latency_s": 7.605724124994595
+ }
+}

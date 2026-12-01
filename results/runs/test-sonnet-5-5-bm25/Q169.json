@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов, скільки часу зберігаються копії документів іноземця після завершення його роботи. Відомо лише, що відділ кадрів і оплати праці робить копії документів, які підтверджують законне перебування [S3]. Термін зберігання можна уточнити в HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Відділ кадрів і оплати праці зробить копії документів."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The retention period for copies of a foreign employee's documents after employment ends is not stated in the documents."
+ },
+ "usage": {
+  "input_tokens": 12281,
+  "output_tokens": 346,
+  "cost_usd": 0.0435671,
+  "latency_s": 3.461795291979797
+ },
+ "response": {
+  "question_id": "Q169",
+  "role": "hr",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "У документах компанії я не знайшов, скільки часу зберігаються копії документів іноземця після завершення його роботи. Відомо лише, що відділ кадрів і оплати праці робить копії документів, які підтверджують законне перебування [S3]. Термін зберігання можна уточнити в HR.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "quote": "Відділ кадрів і оплати праці зробить копії документів.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 6. Громадяни України: працевлаштування і формальності (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The retention period for copies of a foreign employee's documents after employment ends is not stated in the documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The retention period for copies of a foreign employee's documents after employment ends is not stated in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#1",
+    "bm25": 20.036
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "bm25": 14.9833
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 14.835
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#3",
+    "bm25": 8.4158
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "bm25": 8.1478
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12281,
+   "output_tokens": 346,
+   "cost_usd": 0.0435671,
+   "model_latency_s": 3.462
+  },
+  "latency_s": 3.462,
+  "model_action": "abstain"
+ }
+}

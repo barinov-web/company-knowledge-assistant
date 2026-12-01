@@ -1,0 +1,53 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   },
+   {
+    "index": 8,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Every point comes from S1. The answer includes the request and the 1:1 time off without a supplement. Citation 3 does not quote the 1.5:1 rate, but S1 supports it."
+ },
+ "usage": {
+  "input_tokens": 12478,
+  "output_tokens": 728,
+  "cost_usd": 0.1048132,
+  "latency_s": 7.244718707981519
+ }
+}

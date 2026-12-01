@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Mężczyzna przy pracy stałej może samodzielnie podnosić i przenosić ciężar do 30 kg [S1]. Powyżej linii barków limit jest niższy: 21 kg przy pracy stałej [S1]. Przy przenoszeniu na odległość większą niż 25 m limit dla mężczyzn to 30 kg [S1]. Cięższe elementy przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby [S1]. Wątpliwości co do masy elementu zgłoś mistrzowi zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "mężczyźni 30 kg przy pracy stałej i 50 kg przy pracy dorywczej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Powyżej linii barków dopuszczalne ciężary są mniejsze: kobiety 8 kg i 14 kg, mężczyźni 21 kg i 35 kg (praca stała i dorywcza)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przy przenoszeniu na odległość większą niż 25 m limity wynoszą 12 kg dla kobiet i 30 kg dla mężczyzn."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Elementy cięższe niż dopuszczalne przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wątpliwości co do masy elementu pracownik zgłasza mistrzowi zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13042,
+  "output_tokens": 715,
+  "cost_usd": 0.0503011,
+  "latency_s": 4.9441369159612805
+ },
+ "response": {
+  "question_id": "Q012",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Mężczyzna przy pracy stałej może samodzielnie podnosić i przenosić ciężar do 30 kg [S1]. Powyżej linii barków limit jest niższy: 21 kg przy pracy stałej [S1]. Przy przenoszeniu na odległość większą niż 25 m limit dla mężczyzn to 30 kg [S1]. Cięższe elementy przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby [S1]. Wątpliwości co do masy elementu zgłoś mistrzowi zmiany [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "mężczyźni 30 kg przy pracy stałej i 50 kg przy pracy dorywczej",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Powyżej linii barków dopuszczalne ciężary są mniejsze: kobiety 8 kg i 14 kg, mężczyźni 21 kg i 35 kg (praca stała i dorywcza).",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Przy przenoszeniu na odległość większą niż 25 m limity wynoszą 12 kg dla kobiet i 30 kg dla mężczyzn.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Elementy cięższe niż dopuszczalne przemieszcza się wózkiem, wózkiem paletowym, wciągnikiem lub we dwie osoby.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-OG@3.1#6",
+    "quote": "Wątpliwości co do masy elementu pracownik zgłasza mistrzowi zmiany.",
+    "verified": true,
+    "label": "Instrukcja BHP ogólna dla pracowników produkcji, § 6. Ręczne podnoszenie i przenoszenie ciężarów (wersja 3.1, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-OG@3.1#6",
+    "dense": 0.6509
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#6",
+    "dense": 0.4465
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.4351
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.4255
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.4163
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13042,
+   "output_tokens": 715,
+   "cost_usd": 0.0503011,
+   "model_latency_s": 4.944
+  },
+  "latency_s": 4.946,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Pracownicy parkują na P1. Wjazd na P1 jest bezpłatny [S1]. P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny. Jeśli parkujesz na P2, zostaw miejsca bliżej wejścia dla gości [S1]. Nie znalazłem informacji, czy parkowanie na P2 jest płatne. Możesz o to zapytać Dział Kadr i Płac. Nie parkuj na trasach wózków widłowych ani na drogach evakuacyjnych, a samochód zamykaj, bo spółka nie odpowiada za szkody [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Parking P1 jest przeznaczony dla pracowników. Parking P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wjazd na parking P1 jest bezpłatny."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który parkuje na P2, powinien zostawić miejsca bliżej wejścia dla gości."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Nie parkuj na trasach wózków widłowych ani na drogach ewakuacyjnych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Za szkody powstałe na parkingu spółka nie odpowiada, dlatego zamykaj samochód."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether parking on P2 is paid."
+ },
+ "usage": {
+  "input_tokens": 12668,
+  "output_tokens": 806,
+  "cost_usd": 0.0497151,
+  "latency_s": 7.153349249972962
+ },
+ "response": {
+  "question_id": "Q141",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Pracownicy parkują na P1. Wjazd na P1 jest bezpłatny [S1]. P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny. Jeśli parkujesz na P2, zostaw miejsca bliżej wejścia dla gości [S1]. Nie znalazłem informacji, czy parkowanie na P2 jest płatne. Możesz o to zapytać Dział Kadr i Płac. Nie parkuj na trasach wózków widłowych ani na drogach evakuacyjnych, a samochód zamykaj, bo spółka nie odpowiada za szkody [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Parking P1 jest przeznaczony dla pracowników. Parking P2 jest dla gości i na nadmiar samochodów, gdy P1 jest pełny.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Wjazd na parking P1 jest bezpłatny.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Pracownik, który parkuje na P2, powinien zostawić miejsca bliżej wejścia dla gości.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Nie parkuj na trasach wózków widłowych ani na drogach ewakuacyjnych.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "quote": "Za szkody powstałe na parkingu spółka nie odpowiada, dlatego zamykaj samochód.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 3. Gdzie mogę zaparkować samochód? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether parking on P2 is paid.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#3",
+    "bm25": 6.0265
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "bm25": 4.0736
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "bm25": 0.1577
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "bm25": 0.1569
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#1",
+    "bm25": 0.1559
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12668,
+   "output_tokens": 806,
+   "cost_usd": 0.0497151,
+   "model_latency_s": 7.153
+  },
+  "latency_s": 7.155,
+  "model_action": "answer"
+ }
+}

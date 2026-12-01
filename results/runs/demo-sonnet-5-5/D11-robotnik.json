@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Перше періодичне навчання BHP для робітників — протягом 12 місяців від початку роботи [S1]. Далі — не рідше ніж раз на 3 роки [S1]. На посадах із особливо небезпечними роботами — не рідше ніж раз на рік [S1]. Який термін діє саме для вас, перевірте в e-Kadry у вкладці „Moje szkolenia\" [S1]. За 30 днів до терміну система надішле нагадування, і нічого повідомляти не треба [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownicy na stanowiskach robotniczych przechodzą pierwsze szkolenie okresowe w okresie do 12 miesięcy od rozpoczęcia pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata."
+   },
+   {
+    "source_id": "S1",
+    "quote": "szkolenie okresowe odbywa się nie rzadziej niż raz w roku"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik sprawdza w e-Kadry w zakładce „Moje szkolenia\", jaki obowiązuje go termin."
+   },
+   {
+    "source_id": "S2",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Po otrzymaniu przypomnienia o szkoleniu pracownik nie musi nic zgłaszać."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13087,
+  "output_tokens": 701,
+  "cost_usd": 0.0503411,
+  "latency_s": 5.551284916000441
+ },
+ "response": {
+  "question_id": "D11-robotnik",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Перше періодичне навчання BHP для робітників — протягом 12 місяців від початку роботи [S1]. Далі — не рідше ніж раз на 3 роки [S1]. На посадах із особливо небезпечними роботами — не рідше ніж раз на рік [S1]. Який термін діє саме для вас, перевірте в e-Kadry у вкладці „Moje szkolenia\" [S1]. За 30 днів до терміну система надішле нагадування, і нічого повідомляти не треба [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Pracownicy na stanowiskach robotniczych przechodzą pierwsze szkolenie okresowe w okresie do 12 miesięcy od rozpoczęcia pracy",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "szkolenie okresowe odbywa się nie rzadziej niż raz w roku",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Pracownik sprawdza w e-Kadry w zakładce „Moje szkolenia\", jaki obowiązuje go termin.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "Po otrzymaniu przypomnienia o szkoleniu pracownik nie musi nic zgłaszać.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#3",
+    "dense": 0.6681
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.5835
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#2",
+    "dense": 0.5803
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "dense": 0.5555
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "dense": 0.5533
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13087,
+   "output_tokens": 701,
+   "cost_usd": 0.0503411,
+   "model_latency_s": 5.551
+  },
+  "latency_s": 5.553,
+  "model_action": "answer"
+ }
+}

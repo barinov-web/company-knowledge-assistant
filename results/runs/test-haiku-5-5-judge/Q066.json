@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Minor issue: citation 1 quotes only the consent of both workers, but S2 as a whole also supports the 24-hour deadline and the foreman's approval."
+ },
+ "usage": {
+  "input_tokens": 11746,
+  "output_tokens": 528,
+  "cost_usd": 0.09495719999999999,
+  "latency_s": 5.925817042007111
+ }
+}

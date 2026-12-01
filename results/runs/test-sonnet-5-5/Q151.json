@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Godzina: w dokumentach nie znalazłam godziny rozpoczęcia pracy w poniedziałek. Zapytaj o nią HR albo przełożonego.\n\nSzkolenie BHP pierwszego dnia: przejdziesz instruktaż ogólny. Odbędzie się po przyjęciu przez Dział Kadr i Płac, a poprowadzi go Służba BHP [S1]. Przed pracą na swoim stanowisku przejdziesz też instruktaż stanowiskowy [S1]. Poprowadzi go Służba BHP lub mistrz zmiany [S3]. Dopóki instruktaż stanowiskowy nie zostanie potwierdzony, nie pracujesz na tym stanowisku [S1]. Pierwszego dnia dostaniesz też kartę RCP i klucz do szafki [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Odbywa się on pierwszego dnia pracy, po przyjęciu przez Dział Kadr i Płac, i prowadzi go Służba BHP."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przed rozpoczęciem pracy na konkretnym stanowisku pracownik przechodzi instruktaż stanowiskowy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie wykonuje pracy na stanowisku, dopóki instruktaż stanowiskowy nie zostanie potwierdzony."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Prowadzi je Służba BHP lub mistrz zmiany."
+   },
+   {
+    "source_id": "S3",
+    "quote": "W pierwszym dniu dostajesz kartę RCP (rejestracja czasu pracy) oraz klucz do szafki w szatni."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The start time of work on the first day is not in the documents."
+ },
+ "usage": {
+  "input_tokens": 13014,
+  "output_tokens": 1431,
+  "cost_usd": 0.0573491,
+  "latency_s": 10.871435749984812
+ },
+ "response": {
+  "question_id": "Q151",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Godzina: w dokumentach nie znalazłam godziny rozpoczęcia pracy w poniedziałek. Zapytaj o nią HR albo przełożonego.\n\nSzkolenie BHP pierwszego dnia: przejdziesz instruktaż ogólny. Odbędzie się po przyjęciu przez Dział Kadr i Płac, a poprowadzi go Służba BHP [S1]. Przed pracą na swoim stanowisku przejdziesz też instruktaż stanowiskowy [S1]. Poprowadzi go Służba BHP lub mistrz zmiany [S3]. Dopóki instruktaż stanowiskowy nie zostanie potwierdzony, nie pracujesz na tym stanowisku [S1]. Pierwszego dnia dostaniesz też kartę RCP i klucz do szafki [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#2",
+    "quote": "Odbywa się on pierwszego dnia pracy, po przyjęciu przez Dział Kadr i Płac, i prowadzi go Służba BHP.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 2. Szkolenie wstępne: instruktaż ogólny i stanowiskowy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#2",
+    "quote": "Przed rozpoczęciem pracy na konkretnym stanowisku pracownik przechodzi instruktaż stanowiskowy.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 2. Szkolenie wstępne: instruktaż ogólny i stanowiskowy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#2",
+    "quote": "Pracownik nie wykonuje pracy na stanowisku, dopóki instruktaż stanowiskowy nie zostanie potwierdzony.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 2. Szkolenie wstępne: instruktaż ogólny i stanowiskowy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "quote": "Prowadzi je Służba BHP lub mistrz zmiany.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 2. Karta RCP, szafka i pierwsze szkolenie (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "quote": "W pierwszym dniu dostajesz kartę RCP (rejestracja czasu pracy) oraz klucz do szafki w szatni.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 2. Karta RCP, szafka i pierwsze szkolenie (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The start time of work on the first day is not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#2",
+    "dense": 0.6336
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "dense": 0.6281
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.605
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.5888
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#3",
+    "dense": 0.5886
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13014,
+   "output_tokens": 1431,
+   "cost_usd": 0.0573491,
+   "model_latency_s": 10.871
+  },
+  "latency_s": 10.873,
+  "model_action": "answer"
+ }
+}

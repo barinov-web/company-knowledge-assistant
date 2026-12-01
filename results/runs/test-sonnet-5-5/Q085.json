@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Новий оператор преси з правом перебудови перші 3 місяці працює в групі G3, а не в G4 [S1]. Група G3 — це «operator prasy» зі ставкою 35,10 zł/h, а G4 — «operator prasy z uprawnieniami do przezbrojeń» зі ставкою 37,25 zł/h [S3]. Після 3 місяців Dział Kadr i Płac на вимогу mistrza zmiany і після погодження kierownika działu переводить працівника до цільової групи посади [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "operator prasy z uprawnieniami do przezbrojeń jest przez 3 miesiące zaszeregowany w grupie G3, a nie w G4."
+   },
+   {
+    "source_id": "S3",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |"
+   },
+   {
+    "source_id": "S3",
+    "quote": "| G4 | operator prasy z uprawnieniami do przezbrojeń | 37,25 zł/h |"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po upływie 3 miesięcy Dział Kadr i Płac na wniosek mistrza zmiany, po akceptacji kierownika działu, przenosi pracownika do grupy docelowej stanowiska."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12768,
+  "output_tokens": 603,
+  "cost_usd": 0.048085100000000006,
+  "latency_s": 4.844702041998971
+ },
+ "response": {
+  "question_id": "Q085",
+  "role": "hr",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Новий оператор преси з правом перебудови перші 3 місяці працює в групі G3, а не в G4 [S1]. Група G3 — це «operator prasy» зі ставкою 35,10 zł/h, а G4 — «operator prasy z uprawnieniami do przezbrojeń» зі ставкою 37,25 zł/h [S3]. Після 3 місяців Dział Kadr i Płac на вимогу mistrza zmiany і після погодження kierownika działu переводить працівника до цільової групи посади [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#4",
+    "quote": "operator prasy z uprawnieniami do przezbrojeń jest przez 3 miesiące zaszeregowany w grupie G3, a nie w G4.",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 4. Nowi pracownicy i przegląd Taryfikatora (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "| G4 | operator prasy z uprawnieniami do przezbrojeń | 37,25 zł/h |",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#4",
+    "quote": "Po upływie 3 miesięcy Dział Kadr i Płac na wniosek mistrza zmiany, po akceptacji kierownika działu, przenosi pracownika do grupy docelowej stanowiska.",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 4. Nowi pracownicy i przegląd Taryfikatora (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "TARYF@2026#4",
+    "dense": 0.558
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4769
+   },
+   {
+    "chunk_id": "TARYF@2026#2",
+    "dense": 0.4695
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#7",
+    "dense": 0.4505
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.4467
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12768,
+   "output_tokens": 603,
+   "cost_usd": 0.048085100000000006,
+   "model_latency_s": 4.845
+  },
+  "latency_s": 4.846,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "The 20-day entitlement depends on working in the company for less than 10 years (S1 refers to total length of employment, which can include school years, not service in the company only)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives the correct 20 days, but it wrongly limits the 10 years to service in the company, while S1 counts total employment and school years; it also leaves out the 26-day rule and the school-years rule."
+ },
+ "usage": {
+  "input_tokens": 12541,
+  "output_tokens": 593,
+  "cost_usd": 0.10261719999999999,
+  "latency_s": 6.65251712501049
+ }
+}

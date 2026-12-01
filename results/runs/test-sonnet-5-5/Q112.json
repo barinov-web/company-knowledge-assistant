@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Przypomnienie dostaniesz 30 dni przed upływem ważności orzeczenia lekarskiego [S1]. Dostaje je pracownik, mistrz zmiany i Dział Kadr i Płac [S1]. Po przypomnieniu zgłoś się do Działu Kadr i Płac po skierowanie albo poczekaj na skierowanie z e-Kadry [S1]. Terminy badań widać też w e-Kadry w zakładce „Moje szkolenia\" [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przypomnienie dostaje pracownik, mistrz zmiany i Dział Kadr i Płac lub Służba BHP, odpowiednio do sprawy."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Po otrzymaniu przypomnienia o badaniach pracownik zgłasza się do Działu Kadr i Płac po skierowanie (§ 5) lub czeka na skierowanie z e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Terminy kolejnych szkoleń i badań widać w e-Kadry w zakładce „Moje szkolenia\""
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13231,
+  "output_tokens": 627,
+  "cost_usd": 0.0501771,
+  "latency_s": 4.975226250011474
+ },
+ "response": {
+  "question_id": "Q112",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Przypomnienie dostaniesz 30 dni przed upływem ważności orzeczenia lekarskiego [S1]. Dostaje je pracownik, mistrz zmiany i Dział Kadr i Płac [S1]. Po przypomnieniu zgłoś się do Działu Kadr i Płac po skierowanie albo poczekaj na skierowanie z e-Kadry [S1]. Terminy badań widać też w e-Kadry w zakładce „Moje szkolenia\" [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "Przypomnienie dostaje pracownik, mistrz zmiany i Dział Kadr i Płac lub Służba BHP, odpowiednio do sprawy.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "Po otrzymaniu przypomnienia o badaniach pracownik zgłasza się do Działu Kadr i Płac po skierowanie (§ 5) lub czeka na skierowanie z e-Kadry.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "Terminy kolejnych szkoleń i badań widać w e-Kadry w zakładce „Moje szkolenia\"",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.639
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#6",
+    "dense": 0.6077
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#7",
+    "dense": 0.5946
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#5",
+    "dense": 0.5669
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.56
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13231,
+   "output_tokens": 627,
+   "cost_usd": 0.0501771,
+   "model_latency_s": 4.975
+  },
+  "latency_s": 4.977,
+  "model_action": "answer"
+ }
+}

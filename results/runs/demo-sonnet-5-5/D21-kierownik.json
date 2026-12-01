@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I can't see your personal leave balance. You can check it yourself in e-Kadry under \"Moje urlopy\" [S1]. The standard annual leave is 20 days if you have worked less than 10 years, or 26 days if you have worked 10 years or more [S1]. For questions about your seniority, contact Dział Kadr i Płac (HR). HR will handle your individual case.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\"."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wymiar urlopu wypoczynkowego wynosi 20 dni, jeżeli pracownik jest zatrudniony krócej niż 10 lat, albo 26 dni, jeżeli jest zatrudniony co najmniej 10 lat"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The employee asks for their own remaining leave days, which requires their personal records."
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal remaining leave balance is not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12991,
+  "output_tokens": 503,
+  "cost_usd": 0.0479771,
+  "latency_s": 4.290517957997508
+ },
+ "response": {
+  "question_id": "D21-kierownik",
+  "role": "kierownik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I can't see your personal leave balance. You can check it yourself in e-Kadry under \"Moje urlopy\" [S1]. The standard annual leave is 20 days if you have worked less than 10 years, or 26 days if you have worked 10 years or more [S1]. For questions about your seniority, contact Dział Kadr i Płac (HR). HR will handle your individual case.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Wymiar urlopu wypoczynkowego wynosi 20 dni, jeżeli pracownik jest zatrudniony krócej niż 10 lat, albo 26 dni, jeżeli jest zatrudniony co najmniej 10 lat",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The employee asks for their own remaining leave days, which requires their personal records.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal remaining leave balance is not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.5475
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5403
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.5223
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5209
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5192
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12991,
+   "output_tokens": 503,
+   "cost_usd": 0.0479771,
+   "model_latency_s": 4.291
+  },
+  "latency_s": 4.292,
+  "model_action": "escalate"
+ }
+}

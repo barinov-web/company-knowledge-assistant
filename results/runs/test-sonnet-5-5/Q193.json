@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy limitu nadgodzin na miesiąc ani kodu, który mistrz wpisuje w e-Kadry. Mogę podać tylko to, co jest opisane: mistrz zmiany może polecić nadgodziny do 2 godzin na zmianę [S1]. Dłuższa praca albo praca w dniu wolnym wymaga zgody kierownika działu [S1]. Szczegółowe limity miesięczne określa Instrukcja dla mistrzów zmiany [S1]. Limit roczny to 150 godzin na pracownika [S5]. Pytanie o limit miesięczny i kod można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany może polecić pracownikowi pracę w godzinach nadliczbowych w wymiarze do 2 godzin na zmianę."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Szczegółowe limity miesięczne na pracownika i sposób zatwierdzania w e-Kadry określa Instrukcja dla mistrzów zmiany."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Limit godzin nadliczbowych na jednego pracownika wynosi 150 godzin w roku kalendarzowym"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The monthly overtime limit per employee and the e-Kadry code for overtime are not in the available documents (the Instrukcja dla mistrzów zmiany is not provided)."
+ },
+ "usage": {
+  "input_tokens": 12413,
+  "output_tokens": 912,
+  "cost_usd": 0.0497551,
+  "latency_s": 7.998701834003441
+ },
+ "response": {
+  "question_id": "Q193",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy limitu nadgodzin na miesiąc ani kodu, który mistrz wpisuje w e-Kadry. Mogę podać tylko to, co jest opisane: mistrz zmiany może polecić nadgodziny do 2 godzin na zmianę [S1]. Dłuższa praca albo praca w dniu wolnym wymaga zgody kierownika działu [S1]. Szczegółowe limity miesięczne określa Instrukcja dla mistrzów zmiany [S1]. Limit roczny to 150 godzin na pracownika [S5]. Pytanie o limit miesięczny i kod można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Mistrz zmiany może polecić pracownikowi pracę w godzinach nadliczbowych w wymiarze do 2 godzin na zmianę.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Szczegółowe limity miesięczne na pracownika i sposób zatwierdzania w e-Kadry określa Instrukcja dla mistrzów zmiany.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "quote": "Limit godzin nadliczbowych na jednego pracownika wynosi 150 godzin w roku kalendarzowym",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 4. Limity nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The monthly overtime limit per employee and the e-Kadry code for overtime are not in the available documents (the Instrukcja dla mistrzów zmiany is not provided).",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The monthly overtime limit per employee and the e-Kadry code for overtime are not in the available documents (the Instrukcja dla mistrzów zmiany is not provided).",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.6553
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.6274
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5969
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.5956
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.5787
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12413,
+   "output_tokens": 912,
+   "cost_usd": 0.0497551,
+   "model_latency_s": 7.999
+  },
+  "latency_s": 8.0,
+  "model_action": "abstain"
+ }
+}

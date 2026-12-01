@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Wypadek w drodze do pracy lub z pracy zgłaszasz do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210). Zrób to jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy, albo przez e-Kadry („Moje dokumenty\") [S1]. Dział Kadr i Płac prowadzi sprawę i podaje, jakie dokumenty są potrzebne [S1]. Jeśli wypadek zdarzył się na parkingu zakładowym lub w budynku zakładu, zgłoś go do mistrza lub Służby BHP [S1]. Gdy nie wiesz, do której kategorii należy zdarzenie, zgłoś je jednocześnie do Służby BHP i Działu Kadr i Płac [S1]. Twoją konkretną sprawę poprowadzi Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210) jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry („Moje dokumenty\")."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zakres wymaganych dokumentów podaje Dział Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wypadek na terenie parkingu zakładowego lub w budynku zakładu uznaje się za zdarzenie na terenie zakładu i zgłasza się do mistrza lub Służby BHP według § 2 i § 3."
+   },
+   {
+    "source_id": "S1",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13044,
+  "output_tokens": 841,
+  "cost_usd": 0.05156909999999999,
+  "latency_s": 6.503617707989179
+ },
+ "response": {
+  "question_id": "Q200",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Wypadek w drodze do pracy lub z pracy zgłaszasz do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210). Zrób to jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy, albo przez e-Kadry („Moje dokumenty\") [S1]. Dział Kadr i Płac prowadzi sprawę i podaje, jakie dokumenty są potrzebne [S1]. Jeśli wypadek zdarzył się na parkingu zakładowym lub w budynku zakładu, zgłoś go do mistrza lub Służby BHP [S1]. Gdy nie wiesz, do której kategorii należy zdarzenie, zgłoś je jednocześnie do Służby BHP i Działu Kadr i Płac [S1]. Twoją konkretną sprawę poprowadzi Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210) jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry („Moje dokumenty\").",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Zakres wymaganych dokumentów podaje Dział Kadr i Płac.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Wypadek na terenie parkingu zakładowego lub w budynku zakładu uznaje się za zdarzenie na terenie zakładu i zgłasza się do mistrza lub Służby BHP według § 2 i § 3.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "bm25": 13.6827
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "bm25": 8.0705
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "bm25": 5.5469
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "bm25": 4.6156
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#9",
+    "bm25": 4.3988
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13044,
+   "output_tokens": 841,
+   "cost_usd": 0.05156909999999999,
+   "model_latency_s": 6.504
+  },
+  "latency_s": 6.504,
+  "model_action": "answer"
+ }
+}

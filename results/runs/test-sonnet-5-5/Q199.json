@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Негайно повідомте про втрату ключа майстра зміни (mistrz zmiany) [S2]. Сам замок не знімайте і не ріжте. Далі діє аварійна процедура: майстер перевіряє, що вас немає в зоні, і намагається зв'язатися з вами по телефону [S2]. Потім він повідомляє Службу BHP (внутрішній 300) і керівника відділу [S2]. Служба BHP видає письмову згоду на розрізання замка. Майстер і представник BHP разом перевіряють зону, а розрізання записують у SAP у звіті зміни [S2]. Запасні ключі заборонені. Замок із загубленим ключем виводять з використання, а майстер видає вам новий замок з іншим номером [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Zgubiony klucz do kłódki pracownik zgłasza mistrzowi natychmiast."
+   },
+   {
+    "source_id": "S2",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon). Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zapasowe klucze nie są dozwolone."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13043,
+  "output_tokens": 653,
+  "cost_usd": 0.049685099999999996,
+  "latency_s": 5.0015254999743775
+ },
+ "response": {
+  "question_id": "Q199",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Негайно повідомте про втрату ключа майстра зміни (mistrz zmiany) [S2]. Сам замок не знімайте і не ріжте. Далі діє аварійна процедура: майстер перевіряє, що вас немає в зоні, і намагається зв'язатися з вами по телефону [S2]. Потім він повідомляє Службу BHP (внутрішній 300) і керівника відділу [S2]. Служба BHP видає письмову згоду на розрізання замка. Майстер і представник BHP разом перевіряють зону, а розрізання записують у SAP у звіті зміни [S2]. Запасні ключі заборонені. Замок із загубленим ключем виводять з використання, а майстер видає вам новий замок з іншим номером [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Zgubiony klucz do kłódki pracownik zgłasza mistrzowi natychmiast.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon). Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Zapasowe klucze nie są dozwolone.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.5413
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "dense": 0.5275
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5073
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.4641
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4584
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13043,
+   "output_tokens": 653,
+   "cost_usd": 0.049685099999999996,
+   "model_latency_s": 5.002
+  },
+  "latency_s": 5.002,
+  "model_action": "answer"
+ }
+}

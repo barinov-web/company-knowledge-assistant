@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Yes, stop the press and call the shift master (mistrz zmiany). An unusual sound such as knocking, grinding or whistling is a reason to stop the line [S1]. You can use the emergency stop (grzyb awaryjny) [S2]. If you are in doubt, stop the line [S2]. You will not get in trouble. Stopping is your duty and has no consequences, even if no fault is found [S1]. After stopping, secure the area, tell the shift master and warn others on the line [S2]. Nobody may restart the line without the shift master's confirmation. The shift master checks the cause and whether the hazard is gone [S2]. If the cause was a faulty safety device, the line restarts only after maintenance (utrzymanie ruchu) repairs it and the report is made in e-Kadry under \"Zgłoś zagrożenie\" [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Operator zatrzymuje linię i woła mistrza zmiany, gdy usłyszy nietypowy dźwięk (stuki, zgrzyty, świst)"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zatrzymanie linii w takiej sytuacji jest obowiązkiem pracownika i nie wiąże się z żadnymi konsekwencjami, nawet jeśli po sprawdzeniu okaże się, że usterki nie było."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zatrzymanie awaryjne wykonuje się grzybem awaryjnym każdy pracownik, który zauważy zagrożenie dla ludzi lub maszyny"
+   },
+   {
+    "source_id": "S2",
+    "quote": "W razie wątpliwości pracownik zatrzymuje linię."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Po zatrzymaniu pracownik zabezpiecza miejsce, informuje mistrza zmiany i, w razie urazu, wzywa pomoc (wewnętrzny 112). Ostrzega pozostałych na linii."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "linię uruchamia się dopiero po naprawie przez utrzymanie ruchu i zgłoszeniu w e-Kadry („Zgłoś zagrożenie\")"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13217,
+  "output_tokens": 975,
+  "cost_usd": 0.0536011,
+  "latency_s": 6.146000207983889
+ },
+ "response": {
+  "question_id": "Q124",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Yes, stop the press and call the shift master (mistrz zmiany). An unusual sound such as knocking, grinding or whistling is a reason to stop the line [S1]. You can use the emergency stop (grzyb awaryjny) [S2]. If you are in doubt, stop the line [S2]. You will not get in trouble. Stopping is your duty and has no consequences, even if no fault is found [S1]. After stopping, secure the area, tell the shift master and warn others on the line [S2]. Nobody may restart the line without the shift master's confirmation. The shift master checks the cause and whether the hazard is gone [S2]. If the cause was a faulty safety device, the line restarts only after maintenance (utrzymanie ruchu) repairs it and the report is made in e-Kadry under \"Zgłoś zagrożenie\" [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Operator zatrzymuje linię i woła mistrza zmiany, gdy usłyszy nietypowy dźwięk (stuki, zgrzyty, świst)",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Zatrzymanie linii w takiej sytuacji jest obowiązkiem pracownika i nie wiąże się z żadnymi konsekwencjami, nawet jeśli po sprawdzeniu okaże się, że usterki nie było.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Zatrzymanie awaryjne wykonuje się grzybem awaryjnym każdy pracownik, który zauważy zagrożenie dla ludzi lub maszyny",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "W razie wątpliwości pracownik zatrzymuje linię.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Po zatrzymaniu pracownik zabezpiecza miejsce, informuje mistrza zmiany i, w razie urazu, wzywa pomoc (wewnętrzny 112). Ostrzega pozostałych na linii.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "Nikt nie uruchamia linii ponownie po zatrzymaniu awaryjnym bez potwierdzenia mistrza zmiany.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "quote": "linię uruchamia się dopiero po naprawie przez utrzymanie ruchu i zgłoszeniu w e-Kadry („Zgłoś zagrożenie\")",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 4. Zatrzymanie awaryjne i ponowne uruchomienie (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.5964
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "dense": 0.5786
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#3",
+    "dense": 0.5698
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "dense": 0.5601
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "dense": 0.5529
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13217,
+   "output_tokens": 975,
+   "cost_usd": 0.0536011,
+   "model_latency_s": 6.146
+  },
+  "latency_s": 6.147,
+  "model_action": "answer"
+ }
+}

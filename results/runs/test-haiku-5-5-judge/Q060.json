@@ -1,0 +1,31 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "For 2025 leave the deadline already passed on 30 September 2026 (no passage gives the current date or the year in question)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The 30 September deadline is correct, but the answer also says the 2025 deadline has already passed, and no passage supports that."
+ },
+ "usage": {
+  "input_tokens": 11856,
+  "output_tokens": 672,
+  "cost_usd": 0.0987172,
+  "latency_s": 7.574770083010662
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "The shift foreman cannot send the employee to work on 24 December outside the schedule (S2 covers Sundays and public holidays, and no passage says 24 December is a public holiday)"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": false
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer applies S2's Sunday and public-holiday rule to 24 December, but no passage says 24 December is a public holiday (S2 §6 points to a different procedure for work on other days off)."
+ },
+ "usage": {
+  "input_tokens": 12086,
+  "output_tokens": 581,
+  "cost_usd": 0.0987372,
+  "latency_s": 6.485187374986708
+ }
+}

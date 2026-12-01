@@ -1,0 +1,125 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Mistrz nie może sam zlecić 3 godzin nadliczbowych. Sam może polecić najwyżej 2 godziny na zmianę. Przy dłuższej pracy potrzebna jest zgoda kierownika działu [S1]. Kierownik może jej udzielić telefonicznie, a mistrz zapisuje w e-Kadry, kto i kiedy ją dał [S1].\n\nDodatek za II zmianę jest w dokumentach podany różnie. Regulamin wynagradzania podaje 6% stawki zasadniczej za godzinę [S2], a dokument o systemie zmianowym 5% [S3]. Te dokumenty się różnią, więc HR (Dział Kadr i Płac) potwierdzi, który zapis obowiązuje.\n\nTrzy godziny po II zmianie to godziny po 22:00. Za nie przysługuje dodatek nocny [S2]. Nie znalazłem jego wysokości, ani wysokości dodatku za same nadgodziny.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kierownik działu może wyrazić zgodę telefonicznie. Mistrz zmiany zapisuje w e-Kadry, kto i kiedy udzielił zgody."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownikowi pracującemu na II zmianie (14:00–22:00) przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Jeżeli II zmiana jest przedłużona o pracę w godzinach nadliczbowych po 22:00, za godziny po 22:00 przysługuje dodatek nocny (zob. § 6)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "The night allowance rate (§ 6 of Regulamin wynagradzania) and the overtime pay supplement are not in the documents; the II shift allowance is 6% in one document and 5% in another."
+ },
+ "usage": {
+  "input_tokens": 12214,
+  "output_tokens": 1982,
+  "cost_usd": 0.0596591,
+  "latency_s": 13.342376500018872
+ },
+ "response": {
+  "question_id": "Q168",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Mistrz nie może sam zlecić 3 godzin nadliczbowych. Sam może polecić najwyżej 2 godziny na zmianę. Przy dłuższej pracy potrzebna jest zgoda kierownika działu [S1]. Kierownik może jej udzielić telefonicznie, a mistrz zapisuje w e-Kadry, kto i kiedy ją dał [S1].\n\nDodatek za II zmianę jest w dokumentach podany różnie. Regulamin wynagradzania podaje 6% stawki zasadniczej za godzinę [S2], a dokument o systemie zmianowym 5% [S3]. Te dokumenty się różnią, więc HR (Dział Kadr i Płac) potwierdzi, który zapis obowiązuje.\n\nTrzy godziny po II zmianie to godziny po 22:00. Za nie przysługuje dodatek nocny [S2]. Nie znalazłem jego wysokości, ani wysokości dodatku za same nadgodziny.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Kierownik działu może wyrazić zgodę telefonicznie. Mistrz zmiany zapisuje w e-Kadry, kto i kiedy udzielił zgody.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "Pracownikowi pracującemu na II zmianie (14:00–22:00) przysługuje dodatek w wysokości 6% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Za pracę na II zmianie pracownikowi przysługuje dodatek w wysokości 5% stawki zasadniczej za każdą godzinę pracy na tej zmianie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-WYN@2.0#5",
+    "quote": "Jeżeli II zmiana jest przedłużona o pracę w godzinach nadliczbowych po 22:00, za godziny po 22:00 przysługuje dodatek nocny (zob. § 6).",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 5. Dodatek za pracę na II zmianie (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The night allowance rate (§ 6 of Regulamin wynagradzania) and the overtime pay supplement are not in the documents; the II shift allowance is 6% in one document and 5% in another.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.6634
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.601
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.5996
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.597
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5834
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12214,
+   "output_tokens": 1982,
+   "cost_usd": 0.0596591,
+   "model_latency_s": 13.342
+  },
+  "latency_s": 13.344,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Документи компанії дають різні строки. За правилами про IT-системи й доступи пароль міняють кожні 90 днів [S1]. За документом про захист персональних даних пароль міняють кожні 60 днів [S2]. Ці строки не збігаються, тому HR має підтвердити, який діє. До відповіді HR радимо дотримуватися коротшого строку, 60 днів.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Hasło zmieniasz co 90 dni."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Hasło do systemów firmowych zmieniaj co 60 dni."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents conflict (90 vs 60 days); HR needs to confirm which interval applies."
+ },
+ "usage": {
+  "input_tokens": 12402,
+  "output_tokens": 954,
+  "cost_usd": 0.00251811,
+  "latency_s": 5.799820834014099
+ },
+ "response": {
+  "question_id": "Q094",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Документи компанії дають різні строки. За правилами про IT-системи й доступи пароль міняють кожні 90 днів [S1]. За документом про захист персональних даних пароль міняють кожні 60 днів [S2]. Ці строки не збігаються, тому HR має підтвердити, який діє. До відповіді HR радимо дотримуватися коротшого строку, 60 днів.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#2",
+    "quote": "Hasło zmieniasz co 90 dni.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 2. Hasło: długość i zmiana co 90 dni (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "RODO-AI@1.1#5",
+    "quote": "Hasło do systemów firmowych zmieniaj co 60 dni.",
+    "verified": true,
+    "label": "Ochrona danych osobowych i zasady korzystania z asystenta AI, § 5. Podstawy bezpieczeństwa informacji (wersja 1.1, obowiązuje od 2026-08-02)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The documents conflict (90 vs 60 days); HR needs to confirm which interval applies.",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#2",
+    "dense": 0.6976
+   },
+   {
+    "chunk_id": "RODO-AI@1.1#5",
+    "dense": 0.6222
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#5",
+    "dense": 0.5514
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.5256
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "dense": 0.5243
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12402,
+   "output_tokens": 954,
+   "cost_usd": 0.00251811,
+   "model_latency_s": 5.8
+  },
+  "latency_s": 5.8,
+  "model_action": "answer"
+ }
+}

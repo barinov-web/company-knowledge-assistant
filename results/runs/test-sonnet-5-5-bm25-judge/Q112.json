@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives the required 30 days. Narrowing \"Dział Kadr i Płac lub Służba BHP\" to Dział Kadr i Płac fits a medical-exam reminder."
+ },
+ "usage": {
+  "input_tokens": 12580,
+  "output_tokens": 432,
+  "cost_usd": 0.0997092,
+  "latency_s": 5.240628875035327
+ }
+}

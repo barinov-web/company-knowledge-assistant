@@ -1,0 +1,19 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": false,
+  "unsupported_claims": [
+   "The injury should be reported to the shift foreman as soon as possible",
+   "The employee should see a doctor about the hand"
+  ],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The answer hands the case to HR and BHP, but it does not say to report the accident to HR as soon as possible or that HR handles it with ZUS, and its advice about the shift foreman and the doctor is not in the passages."
+ },
+ "usage": {
+  "input_tokens": 10485,
+  "output_tokens": 504,
+  "cost_usd": 0.0843892,
+  "latency_s": 5.349082084023394
+ }
+}

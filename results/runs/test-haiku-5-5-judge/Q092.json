@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Small wording addition: 'notice boards' (дошки оголошень) is not in the passage, which only says the schedule is posted in locker rooms and at hall entrances; the meaning is the same."
+ },
+ "usage": {
+  "input_tokens": 11921,
+  "output_tokens": 717,
+  "cost_usd": 0.1001372,
+  "latency_s": 7.596682957955636
+ }
+}

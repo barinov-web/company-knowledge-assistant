@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji, gdzie kupić wkładki do butów roboczych. Mogę przekazać pytanie do HR. Wiadomo tylko, że spółka nie sprzedaje wkładek ani butów roboczych w zakładach [S1]. Buty robocze wydaje spółka bezpłatnie [S1]. Własne wkładki możesz nosić, o ile buty nadal spełniają wymagania BHP [S1]. Jeśli potrzebujesz specjalnych wkładek z powodów zdrowotnych, porozmawiaj z mistrzem zmiany lub zgłoś się do Służby BHP (wewnętrznie 300) [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W zakładach nie sprzedajemy wkładek ani butów roboczych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wkładki własne możesz nosić, o ile buty nadal spełniają wymagania BHP."
+   },
+   {
+    "source_id": "S1",
+    "quote": "porozmawiaj z mistrzem zmiany lub zgłoś się do Służby BHP (wewnętrznie 300)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say where employees can buy insoles outside the company."
+ },
+ "usage": {
+  "input_tokens": 12071,
+  "output_tokens": 1126,
+  "cost_usd": 0.0505271,
+  "latency_s": 7.94070350000402
+ },
+ "response": {
+  "question_id": "Q043",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji, gdzie kupić wkładki do butów roboczych. Mogę przekazać pytanie do HR. Wiadomo tylko, że spółka nie sprzedaje wkładek ani butów roboczych w zakładach [S1]. Buty robocze wydaje spółka bezpłatnie [S1]. Własne wkładki możesz nosić, o ile buty nadal spełniają wymagania BHP [S1]. Jeśli potrzebujesz specjalnych wkładek z powodów zdrowotnych, porozmawiaj z mistrzem zmiany lub zgłoś się do Służby BHP (wewnętrznie 300) [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "W zakładach nie sprzedajemy wkładek ani butów roboczych.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "Wkładki własne możesz nosić, o ile buty nadal spełniają wymagania BHP.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "quote": "porozmawiaj z mistrzem zmiany lub zgłoś się do Służby BHP (wewnętrznie 300)",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 7. Gdzie kupię wkładki do butów roboczych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say where employees can buy insoles outside the company.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say where employees can buy insoles outside the company.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.7206
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#2",
+    "dense": 0.5169
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.4885
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#6",
+    "dense": 0.4622
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4591
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12071,
+   "output_tokens": 1126,
+   "cost_usd": 0.0505271,
+   "model_latency_s": 7.941
+  },
+  "latency_s": 7.942,
+  "model_action": "abstain"
+ }
+}

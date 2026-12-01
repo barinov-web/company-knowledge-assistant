@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has 5 [S1] markers but only 4 quotes: the 1:1/no-supplement statement has no quote of its own, though S1 §6.1 supports it."
+ },
+ "usage": {
+  "input_tokens": 12294,
+  "output_tokens": 645,
+  "cost_usd": 0.1016812,
+  "latency_s": 6.464283416979015
+ }
+}

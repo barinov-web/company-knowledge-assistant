@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Za każdą godzinę pracy w nocy przysługują dwa dodatki, które się sumują [S1]. Pierwszy to 20% stawki godzinowej z minimalnego wynagrodzenia, drugi to 5% stawki zasadniczej [S1]. Noc to czas od 22:00 do 6:00 [S1]. Za godziny nieobecności dodatek nocny nie przysługuje [S1]. Nadgodziny w nocy są rozliczane dodatkiem 100% [S2]. Konkretnej kwoty w złotych nie podam, bo zależy od Twoich godzin i stawek. Pytania o dodatki kieruj do Działu Kadr i Płac [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatek nocny nie przysługuje za godziny nieobecności."
+   },
+   {
+    "source_id": "S2",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Kwota dla konkretnej osoby zależy od jej przepracowanych godzin i stawek, a te dane ma tylko Dział Kadr i Płac."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the hourly rates or the PLN amount, so your personal amount needs HR payroll records."
+ },
+ "usage": {
+  "input_tokens": 12117,
+  "output_tokens": 3051,
+  "cost_usd": 0.00350961,
+  "latency_s": 14.119026542000938
+ },
+ "response": {
+  "question_id": "Q026",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Za każdą godzinę pracy w nocy przysługują dwa dodatki, które się sumują [S1]. Pierwszy to 20% stawki godzinowej z minimalnego wynagrodzenia, drugi to 5% stawki zasadniczej [S1]. Noc to czas od 22:00 do 6:00 [S1]. Za godziny nieobecności dodatek nocny nie przysługuje [S1]. Nadgodziny w nocy są rozliczane dodatkiem 100% [S2]. Konkretnej kwoty w złotych nie podam, bo zależy od Twoich godzin i stawek. Pytania o dodatki kieruj do Działu Kadr i Płac [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Dodatek nocny nie przysługuje za godziny nieobecności.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "HARM@1.4#7",
+    "quote": "Pytania o dodatki pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 7. Dodatki zmianowe (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Kwota dla konkretnej osoby zależy od jej przepracowanych godzin i stawek, a te dane ma tylko Dział Kadr i Płac.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not give the hourly rates or the PLN amount, so your personal amount needs HR payroll records.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.7201
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.6818
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.652
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.6457
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.5797
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12117,
+   "output_tokens": 3051,
+   "cost_usd": 0.00350961,
+   "model_latency_s": 14.119
+  },
+  "latency_s": 14.121,
+  "model_action": "escalate"
+ }
+}

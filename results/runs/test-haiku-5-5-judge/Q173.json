@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct and properly cited. One small problem: the word \"паletа\" mixes Cyrillic and Latin letters."
+ },
+ "usage": {
+  "input_tokens": 12081,
+  "output_tokens": 453,
+  "cost_usd": 0.09613719999999999,
+  "latency_s": 5.333410291001201
+ }
+}

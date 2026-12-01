@@ -1,0 +1,158 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie. Po chorobie trwającej dłużej niż 30 dni trzeba najpierw przejść badanie kontrolne [S1]. Na stanowisko wraca się dopiero z aktualnym orzeczeniem o braku przeciwwskazań, a mistrz nie wpisze do grafiku bez niego [S2]. Skierowanie wystawia Dział Kadr i Płac po informacji o końcu zwolnienia z e-ZLA, nie trzeba o nie prosić [S2][S1]. Badanie wykonuje przychodnia MedPunkt w czasie pracy [S1][S5]. Źródła różnie opisują, kto ustala termin: Dział Kadr i Płac albo ustalenie z pracownikiem [S2][S5]. Dział Kadr i Płac potwierdzi, które zasady obowiązują, więc w sprawie daty zgłoś się do niego.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który był niezdolny do pracy z powodu choroby dłużej niż 30 dni, przed powrotem do pracy przechodzi badania kontrolne."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik nie może wrócić na stanowisko bez aktualnego orzeczenia lekarskiego o braku przeciwwskazań do pracy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Do czasu badania mistrz zmiany nie wpisuje go do grafiku zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie musi o nie prosić."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dział Kadr i Płac wystawia skierowanie na badania kontrolne po otrzymaniu informacji o końcu zwolnienia z e-ZLA."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Badania kontrolne odbywają się w czasie pracy."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Terminy ustala się przez Dział Kadr i Płac, który zapisuje pracownika i podaje datę oraz godzinę."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Termin badania ustala z pracownikiem, najlepiej na ostatni lub pierwszy dzień po zwolnieniu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": "The exact exam date and who sets it are unclear: one document says HR sets it, another says it is agreed with the employee; HR will confirm."
+ },
+ "usage": {
+  "input_tokens": 13257,
+  "output_tokens": 4457,
+  "cost_usd": 0.00444061,
+  "latency_s": 19.209313708008267
+ },
+ "response": {
+  "question_id": "Q009",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie. Po chorobie trwającej dłużej niż 30 dni trzeba najpierw przejść badanie kontrolne [S1]. Na stanowisko wraca się dopiero z aktualnym orzeczeniem o braku przeciwwskazań, a mistrz nie wpisze do grafiku bez niego [S2]. Skierowanie wystawia Dział Kadr i Płac po informacji o końcu zwolnienia z e-ZLA, nie trzeba o nie prosić [S2][S1]. Badanie wykonuje przychodnia MedPunkt w czasie pracy [S1][S5]. Źródła różnie opisują, kto ustala termin: Dział Kadr i Płac albo ustalenie z pracownikiem [S2][S5]. Dział Kadr i Płac potwierdzi, które zasady obowiązują, więc w sprawie daty zgłoś się do niego.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#7",
+    "quote": "Pracownik, który był niezdolny do pracy z powodu choroby dłużej niż 30 dni, przed powrotem do pracy przechodzi badania kontrolne.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 7. Badania kontrolne po długiej chorobie (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Pracownik nie może wrócić na stanowisko bez aktualnego orzeczenia lekarskiego o braku przeciwwskazań do pracy.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Do czasu badania mistrz zmiany nie wpisuje go do grafiku zmiany.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#7",
+    "quote": "Pracownik nie musi o nie prosić.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 7. Badania kontrolne po długiej chorobie (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Dział Kadr i Płac wystawia skierowanie na badania kontrolne po otrzymaniu informacji o końcu zwolnienia z e-ZLA.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#7",
+    "quote": "Badania kontrolne odbywają się w czasie pracy.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 7. Badania kontrolne po długiej chorobie (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROG-SZK@2.0#5",
+    "quote": "Terminy ustala się przez Dział Kadr i Płac, który zapisuje pracownika i podaje datę oraz godzinę.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 5. Badania lekarskie: rodzaje i skierowania (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#6",
+    "quote": "Termin badania ustala z pracownikiem, najlepiej na ostatni lub pierwszy dzień po zwolnieniu.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 6. Powrót do pracy po długiej chorobie (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "The exact exam date and who sets it are unclear: one document says HR sets it, another says it is agreed with the employee; HR will confirm.",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#7",
+    "dense": 0.58
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#6",
+    "dense": 0.5744
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.5084
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.5036
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#5",
+    "dense": 0.4876
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 13257,
+   "output_tokens": 4457,
+   "cost_usd": 0.00444061,
+   "model_latency_s": 19.209
+  },
+  "latency_s": 19.212,
+  "model_action": "answer"
+ }
+}

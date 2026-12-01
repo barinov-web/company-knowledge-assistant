@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer has all required facts. Citation 1 quotes only the part about documents, while the 'prowadzi sprawę' (handles the case) part comes from the same S1 point."
+ },
+ "usage": {
+  "input_tokens": 12713,
+  "output_tokens": 558,
+  "cost_usd": 0.1032932,
+  "latency_s": 6.3742834579898044
+ }
+}

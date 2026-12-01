@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych zasad dotyczących zabierania zwierząt, w tym psa, do pracy. Nie mogę więc potwierdzić, że to możliwe. Pytanie można przekazać do Działu Kadr i Płac (HR). Zanim zabierzesz psa na teren zakładu, zapytaj mistrza zmiany lub HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on bringing pets or animals to the workplace."
+ },
+ "usage": {
+  "input_tokens": 12199,
+  "output_tokens": 333,
+  "cost_usd": 0.043109100000000004,
+  "latency_s": 4.638709083024878
+ },
+ "response": {
+  "question_id": "Q091",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych zasad dotyczących zabierania zwierząt, w tym psa, do pracy. Nie mogę więc potwierdzić, że to możliwe. Pytanie można przekazać do Działu Kadr i Płac (HR). Zanim zabierzesz psa na teren zakładu, zapytaj mistrza zmiany lub HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no rule on bringing pets or animals to the workplace.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no rule on bringing pets or animals to the workplace.",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#6",
+    "bm25": 7.8544
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "bm25": 7.0388
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "bm25": 6.1306
+   },
+   {
+    "chunk_id": "RODO-AI@1.1#5",
+    "bm25": 5.7653
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#2",
+    "bm25": 4.0791
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12199,
+   "output_tokens": 333,
+   "cost_usd": 0.043109100000000004,
+   "model_latency_s": 4.639
+  },
+  "latency_s": 4.639,
+  "model_action": "abstain"
+ }
+}

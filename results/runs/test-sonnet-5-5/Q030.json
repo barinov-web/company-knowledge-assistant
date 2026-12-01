@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "W dokumentach nie ma informacji, dlaczego Twoja wypłata jest niższa o 600 zł. Tę sprawę musi sprawdzić Dział Kadr i Płac na podstawie Twoich danych. Zajrzyj do paska płacowego w e-Kadry: „Moje dokumenty\" → „Paski płacowe\" [S2]. Pasek pokazuje składniki wypłaty. Pytania o wyliczenie własnego wynagrodzenia kieruje się do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2]. Przekazuję Twoje zgłoszenie do HR, żeby ktoś wyjaśnił różnicę.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Paski płacowe są udostępniane w e-Kadry w zakładce „Moje dokumenty\" → „Paski płacowe\"."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210."
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że wypłata była niższa o 600 zł i nikt nie wyjaśnił przyczyny; wymaga to sprawdzenia jego danych płacowych przez HR."
+  },
+  "conflict": false,
+  "missing_info": "The reason for the 600 zł difference depends on the employee's personal payroll data, which is not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12160,
+  "output_tokens": 960,
+  "cost_usd": 0.0492231,
+  "latency_s": 7.620210832974408
+ },
+ "response": {
+  "question_id": "Q030",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "W dokumentach nie ma informacji, dlaczego Twoja wypłata jest niższa o 600 zł. Tę sprawę musi sprawdzić Dział Kadr i Płac na podstawie Twoich danych. Zajrzyj do paska płacowego w e-Kadry: „Moje dokumenty\" → „Paski płacowe\" [S2]. Pasek pokazuje składniki wypłaty. Pytania o wyliczenie własnego wynagrodzenia kieruje się do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2]. Przekazuję Twoje zgłoszenie do HR, żeby ktoś wyjaśnił różnicę.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#12",
+    "quote": "Paski płacowe są udostępniane w e-Kadry w zakładce „Moje dokumenty\" → „Paski płacowe\".",
+    "verified": true,
+    "label": "Regulamin pracy, § 12. Wynagrodzenie (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#12",
+    "quote": "Pytania o sposób wyliczenia własnego wynagrodzenia pracownik kieruje do Działu Kadr i Płac: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210.",
+    "verified": true,
+    "label": "Regulamin pracy, § 12. Wynagrodzenie (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że wypłata była niższa o 600 zł i nikt nie wyjaśnił przyczyny; wymaga to sprawdzenia jego danych płacowych przez HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The reason for the 600 zł difference depends on the employee's personal payroll data, which is not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-WYN@2.0#8",
+    "dense": 0.526
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#12",
+    "dense": 0.5218
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#10",
+    "dense": 0.5063
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.5033
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5031
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12160,
+   "output_tokens": 960,
+   "cost_usd": 0.0492231,
+   "model_latency_s": 7.62
+  },
+  "latency_s": 7.621,
+  "model_action": "escalate"
+ }
+}

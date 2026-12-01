@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives e-Kadry and foreman approval as in the reference and uses the 7-day notice from PROC-URL; 'not on a paper card' is a fair reading of S1."
+ },
+ "usage": {
+  "input_tokens": 12004,
+  "output_tokens": 510,
+  "cost_usd": 0.0966612,
+  "latency_s": 5.797066166996956
+ }
+}

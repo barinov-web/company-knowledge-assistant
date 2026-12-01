@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Operator prasy w grupie G3 ma stawkę zasadniczą 35,10 zł/h brutto w 2026 r. [S1] Dodatki i premie (frekwencyjna, jakościowa, za II zmianę, nocny) są naliczane od stawki zasadniczej, a Taryfikator nie podaje ich wysokości. [S1] Nowo zatrudniony operator prasy z uprawnieniami do przezbrojeń jest przez pierwsze 3 miesiące w grupie G3, a nie w G4. [S2]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatki i premie (frekwencyjna, jakościowa, za II zmianę, nocny) są naliczane od stawki zasadniczej zgodnie z Regulaminem wynagradzania. Taryfikator nie określa ich wysokości."
+   },
+   {
+    "source_id": "S2",
+    "quote": "operator prasy z uprawnieniami do przezbrojeń jest przez 3 miesiące zaszeregowany w grupie G3, a nie w G4."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12703,
+  "output_tokens": 567,
+  "cost_usd": 0.047465099999999996,
+  "latency_s": 4.817226791987196
+ },
+ "response": {
+  "question_id": "D17-kierownik",
+  "role": "kierownik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Operator prasy w grupie G3 ma stawkę zasadniczą 35,10 zł/h brutto w 2026 r. [S1] Dodatki i premie (frekwencyjna, jakościowa, za II zmianę, nocny) są naliczane od stawki zasadniczej, a Taryfikator nie podaje ich wysokości. [S1] Nowo zatrudniony operator prasy z uprawnieniami do przezbrojeń jest przez pierwsze 3 miesiące w grupie G3, a nie w G4. [S2]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "| G3 | operator prasy | 35,10 zł/h |",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "TARYF@2026#2",
+    "quote": "Dodatki i premie (frekwencyjna, jakościowa, za II zmianę, nocny) są naliczane od stawki zasadniczej zgodnie z Regulaminem wynagradzania. Taryfikator nie określa ich wysokości.",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 2. Tabela grup zaszeregowania i stawek (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "TARYF@2026#4",
+    "quote": "operator prasy z uprawnieniami do przezbrojeń jest przez 3 miesiące zaszeregowany w grupie G3, a nie w G4.",
+    "verified": true,
+    "label": "Taryfikator stawek zaszeregowania (załącznik nr 1 do Regulaminu wynagradzania), § 4. Nowi pracownicy i przegląd Taryfikatora (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "TARYF@2026#2",
+    "dense": 0.5956
+   },
+   {
+    "chunk_id": "TARYF@2026#4",
+    "dense": 0.4797
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#3",
+    "dense": 0.4787
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4626
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.4382
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12703,
+   "output_tokens": 567,
+   "cost_usd": 0.047465099999999996,
+   "model_latency_s": 4.817
+  },
+  "latency_s": 4.818,
+  "model_action": "answer"
+ }
+}

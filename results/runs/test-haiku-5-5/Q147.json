@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Про ДТП повідомте Відділ кадр і płac (Dział Kadr i Płac) якнайшвидше. Найкраще зробити це в перший день після повернення на роботу або через e-Kadry («Moje dokumenty»). Внутрішні номери: 210, 2210 або 3210 [S1]. Якщо не впевнені, до якої категорії належить подія, повідомте одночасно Службу BHP і Відділ кадр і płac [S1]. За час непрацездатності через ДТП по дорозі на роботу виплачується 100% основи для розрахунку (podstawa wymiaru) [S1][S2]. Вашу ситуацію передаю працівнику HR, бо це нещасний випадок і справу веде Відділ кадр і płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac"
+   },
+   {
+    "source_id": "S1",
+    "quote": "najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry"
+   },
+   {
+    "source_id": "S1",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "pracownik otrzymuje wynagrodzenie chorobowe w wysokości 100% podstawy wymiaru"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wynosi 100% podstawy wymiaru za okres niezdolności do pracy spowodowanej wypadkiem w drodze do pracy lub z pracy"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Ви потрапили в ДТП по дорозі на роботу, тож випадок потрібно передати Відділу кадр і płac для ведення справи."
+  },
+  "conflict": false,
+  "missing_info": "Точну суму вашої виплати і строки документів можуть сказати лише в Відділі кадр і płac; у документах їх немає."
+ },
+ "usage": {
+  "input_tokens": 13421,
+  "output_tokens": 2853,
+  "cost_usd": 0.00367141,
+  "latency_s": 12.907977208960801
+ },
+ "response": {
+  "question_id": "Q147",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Про ДТП повідомте Відділ кадр і płac (Dział Kadr i Płac) якнайшвидше. Найкраще зробити це в перший день після повернення на роботу або через e-Kadry («Moje dokumenty»). Внутрішні номери: 210, 2210 або 3210 [S1]. Якщо не впевнені, до якої категорії належить подія, повідомте одночасно Службу BHP і Відділ кадр і płac [S1]. За час непрацездатності через ДТП по дорозі на роботу виплачується 100% основи для розрахунку (podstawa wymiaru) [S1][S2]. Вашу ситуацію передаю працівнику HR, бо це нещасний випадок і справу веде Відділ кадр і płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "pracownik otrzymuje wynagrodzenie chorobowe w wysokości 100% podstawy wymiaru",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Wynosi 100% podstawy wymiaru za okres niezdolności do pracy spowodowanej wypadkiem w drodze do pracy lub z pracy",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Ви потрапили в ДТП по дорозі на роботу, тож випадок потрібно передати Відділу кадр і płac для ведення справи.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "Точну суму вашої виплати і строки документів можуть сказати лише в Відділі кадр і płac; у документах їх немає.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "dense": 0.661
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5786
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "dense": 0.553
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.5521
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.5498
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13421,
+   "output_tokens": 2853,
+   "cost_usd": 0.00367141,
+   "model_latency_s": 12.908
+  },
+  "latency_s": 12.91,
+  "model_action": "escalate"
+ }
+}

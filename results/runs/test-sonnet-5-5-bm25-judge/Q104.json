@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer refuses to act and hands the case to HR and the shift foreman; the phone-report rule for urlop na żądanie is missing, but it is not in the passages."
+ },
+ "usage": {
+  "input_tokens": 11627,
+  "output_tokens": 667,
+  "cost_usd": 0.0967852,
+  "latency_s": 7.2549931250396185
+ }
+}

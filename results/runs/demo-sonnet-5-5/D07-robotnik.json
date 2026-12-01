@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Щоб помінятися зміною, подайте заявку в e-Kadry щонайменше за 24 години до початку зміни, якої стосується обмін [S1]. Обоє працівників мають підтвердити заявку в e-Kadry, а потім її має затвердити mistrz zmiany [S1]. Обмін має зберігати добовий відпочинок 11 годин для обох. Він не може призводити до перевищення ліміту годин або до надурочних годин [S1]. Mistrz може відмовити, якщо обмін загрожує укомплектуванню лінії або потребує дозволів, яких у працівника немає (наприклад, UDT) [S1]. Надбавки й оплата не змінюються: ви отримуєте надбавки за зміну, яку фактично відпрацювали [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wniosek o zamianę zmiany składa się w e-Kadry co najmniej 24 godziny przed rozpoczęciem zmiany, której dotyczy zamiana."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami (każdy potwierdza wniosek w e-Kadry), oraz zatwierdzenia przez mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zamiana musi zachować odpoczynek dobowy 11 godzin dla obu pracowników."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zamiana nie może powodować przekroczenia limitu godzin w okresie rozliczeniowym ani prowadzić do pracy w godzinach nadliczbowych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany odmawia zatwierdzenia zamiany, jeśli zagraża ona obsadzie linii lub wymaga uprawnień, których pracownik nie ma (np. przezbrojenia, uprawnienia UDT)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zamiana nie zmienia dodatków i wynagrodzenia: pracownik otrzymuje dodatki za zmianę, którą faktycznie przepracował."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12492,
+  "output_tokens": 907,
+  "cost_usd": 0.0500211,
+  "latency_s": 6.5197736250120215
+ },
+ "response": {
+  "question_id": "D07-robotnik",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Щоб помінятися зміною, подайте заявку в e-Kadry щонайменше за 24 години до початку зміни, якої стосується обмін [S1]. Обоє працівників мають підтвердити заявку в e-Kadry, а потім її має затвердити mistrz zmiany [S1]. Обмін має зберігати добовий відпочинок 11 годин для обох. Він не може призводити до перевищення ліміту годин або до надурочних годин [S1]. Mistrz може відмовити, якщо обмін загрожує укомплектуванню лінії або потребує дозволів, яких у працівника немає (наприклад, UDT) [S1]. Надбавки й оплата не змінюються: ви отримуєте надбавки за зміну, яку фактично відпрацювали [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Wniosek o zamianę zmiany składa się w e-Kadry co najmniej 24 godziny przed rozpoczęciem zmiany, której dotyczy zamiana.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami (każdy potwierdza wniosek w e-Kadry), oraz zatwierdzenia przez mistrza zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana musi zachować odpoczynek dobowy 11 godzin dla obu pracowników.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana nie może powodować przekroczenia limitu godzin w okresie rozliczeniowym ani prowadzić do pracy w godzinach nadliczbowych.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Mistrz zmiany odmawia zatwierdzenia zamiany, jeśli zagraża ona obsadzie linii lub wymaga uprawnień, których pracownik nie ma (np. przezbrojenia, uprawnienia UDT).",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana nie zmienia dodatków i wynagrodzenia: pracownik otrzymuje dodatki za zmianę, którą faktycznie przepracował.",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.6792
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.6084
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5475
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.544
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5226
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12492,
+   "output_tokens": 907,
+   "cost_usd": 0.0500211,
+   "model_latency_s": 6.52
+  },
+  "latency_s": 6.521,
+  "model_action": "answer"
+ }
+}

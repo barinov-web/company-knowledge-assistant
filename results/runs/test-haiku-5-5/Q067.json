@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "An employee has 7 days from the date of the written notice of the penalty to file an objection (sprzeciw). The employer must state this right and the deadline in that notice [S1]. If the objection is rejected, the employee can file a lawsuit in the labour court within 14 days of the notice of rejection [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może w ciągu 7 dni od zawiadomienia zgłosić sprzeciw"
+   },
+   {
+    "source_id": "S1",
+    "quote": "poucza o prawie zgłoszenia sprzeciwu i o jego terminie"
+   },
+   {
+    "source_id": "S1",
+    "quote": "w ciągu 14 dni od zawiadomienia o odrzuceniu wnieść pozew do sądu pracy"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13008,
+  "output_tokens": 809,
+  "cost_usd": 0.00256681,
+  "latency_s": 5.23530124995159
+ },
+ "response": {
+  "question_id": "Q067",
+  "role": "kierownik",
+  "language": "en",
+  "action": "answer",
+  "answer": "An employee has 7 days from the date of the written notice of the penalty to file an objection (sprzeciw). The employer must state this right and the deadline in that notice [S1]. If the objection is rejected, the employee can file a lawsuit in the labour court within 14 days of the notice of rejection [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#5",
+    "quote": "Pracownik może w ciągu 7 dni od zawiadomienia zgłosić sprzeciw",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 5. Zawiadomienie o karze i sprzeciw (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#5",
+    "quote": "poucza o prawie zgłoszenia sprzeciwu i o jego terminie",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 5. Zawiadomienie o karze i sprzeciw (wersja 1.2, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "DYSC@1.2#5",
+    "quote": "w ciągu 14 dni od zawiadomienia o odrzuceniu wnieść pozew do sądu pracy",
+    "verified": true,
+    "label": "Postępowanie dyscyplinarne i porządkowe, § 5. Zawiadomienie o karze i sprzeciw (wersja 1.2, obowiązuje od 2025-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "DYSC@1.2#5",
+    "dense": 0.6869
+   },
+   {
+    "chunk_id": "DYSC@1.2#4",
+    "dense": 0.5992
+   },
+   {
+    "chunk_id": "DYSC@1.2#3",
+    "dense": 0.5722
+   },
+   {
+    "chunk_id": "OCENA@2.0#5",
+    "dense": 0.5578
+   },
+   {
+    "chunk_id": "DYSC@1.2#2",
+    "dense": 0.5497
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13008,
+   "output_tokens": 809,
+   "cost_usd": 0.00256681,
+   "model_latency_s": 5.235
+  },
+  "latency_s": 5.237,
+  "model_action": "answer"
+ }
+}

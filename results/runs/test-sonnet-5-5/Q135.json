@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "To, czy z cukrzycą możesz pracować na zmianie III (nocnej), jest sprawą zdrowotną i musi to ocenić odpowiednia osoba. W dokumentach nie ma zakazu pracy nocnej z powodu cukrzycy. Ogólna zasada jest taka: ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie [S1]. Mistrz zmiany nie zleca nadgodzin pracownikowi, który otrzymał takie ograniczenie [S2]. Twoją sprawę przekażę do HR, które pomoże ją wyjaśnić.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Mistrz zmiany nie zleca nadgodzin pracownikowi, który otrzymał takie ograniczenie."
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "Pracownik pyta, czy jego choroba (cukrzyca) pozwala na pracę w porze nocnej, co wymaga oceny zdrowotnej i decyzji osoby, a nie dokumentów."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether diabetes restricts night work; this depends on a medical assessment."
+ },
+ "usage": {
+  "input_tokens": 12771,
+  "output_tokens": 614,
+  "cost_usd": 0.0482071,
+  "latency_s": 5.316723708005156
+ },
+ "response": {
+  "question_id": "Q135",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "To, czy z cukrzycą możesz pracować na zmianie III (nocnej), jest sprawą zdrowotną i musi to ocenić odpowiednia osoba. W dokumentach nie ma zakazu pracy nocnej z powodu cukrzycy. Ogólna zasada jest taka: ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie [S1]. Mistrz zmiany nie zleca nadgodzin pracownikowi, który otrzymał takie ograniczenie [S2]. Twoją sprawę przekażę do HR, które pomoże ją wyjaśnić.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Ograniczenia wynikające z orzeczeń lekarskich uwzględnia się w harmonogramie.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "quote": "Mistrz zmiany nie zleca nadgodzin pracownikowi, który otrzymał takie ograniczenie.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 7. Kto nie może pracować w nadgodzinach (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "health_medical",
+   "reason": "Pracownik pyta, czy jego choroba (cukrzyca) pozwala na pracę w porze nocnej, co wymaga oceny zdrowotnej i decyzji osoby, a nie dokumentów.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether diabetes restricts night work; this depends on a medical assessment.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.5801
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.562
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.547
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5379
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5248
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12771,
+   "output_tokens": 614,
+   "cost_usd": 0.0482071,
+   "model_latency_s": 5.317
+  },
+  "latency_s": 5.318,
+  "model_action": "escalate"
+ }
+}

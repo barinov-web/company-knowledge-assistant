@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Za nadgodziny w porze nocnej dodatek wynosi 100% wynagrodzenia, a za nadgodziny w zwykły dzień (każdy inny dzień) 50% wynagrodzenia [S1]. Porą nocną jest czas od 22:00 do 6:00, więc dotyczy to nadgodzin na zmianie III i po 22:00 na zmianie II [S1]. Dodatek za nadgodziny jest naliczany obok dodatku nocnego za tę samą godzinę [S1]. Dodatek nocny to 20% stawki godzinowej z minimalnego wynagrodzenia plus 5% stawki zasadniczej za każdą godzinę nocną [S2]. W sprawie wyliczeń pytaj Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej, w niedziele i święta niebędące dla pracownika dniami pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Nadgodziny na zmianie III oraz godziny nadliczbowe po 22:00 na zmianie II są więc rozliczane dodatkiem 100%."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dodatek za nadgodziny jest naliczany obok składników opisanych w Regulaminie wynagradzania (np. dodatku nocnego za tę samą godzinę)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12112,
+  "output_tokens": 902,
+  "cost_usd": 0.048451100000000004,
+  "latency_s": 7.224891374993604
+ },
+ "response": {
+  "question_id": "Q100",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Za nadgodziny w porze nocnej dodatek wynosi 100% wynagrodzenia, a za nadgodziny w zwykły dzień (każdy inny dzień) 50% wynagrodzenia [S1]. Porą nocną jest czas od 22:00 do 6:00, więc dotyczy to nadgodzin na zmianie III i po 22:00 na zmianie II [S1]. Dodatek za nadgodziny jest naliczany obok dodatku nocnego za tę samą godzinę [S1]. Dodatek nocny to 20% stawki godzinowej z minimalnego wynagrodzenia plus 5% stawki zasadniczej za każdą godzinę nocną [S2]. W sprawie wyliczeń pytaj Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "100% wynagrodzenia — za godziny nadliczbowe w porze nocnej, w niedziele i święta niebędące dla pracownika dniami pracy",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "50% wynagrodzenia — za godziny nadliczbowe w każdym innym dniu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Nadgodziny na zmianie III oraz godziny nadliczbowe po 22:00 na zmianie II są więc rozliczane dodatkiem 100%.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "quote": "Dodatek za nadgodziny jest naliczany obok składników opisanych w Regulaminie wynagradzania (np. dodatku nocnego za tę samą godzinę).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 5. Dodatki za pracę w godzinach nadliczbowych (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Za każdą godzinę pracy w porze nocnej pracownikowi przysługuje dodatek w wysokości 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Spółka wypłaca ponadto dodatkowy dodatek nocny w wysokości 5% stawki zasadniczej za każdą godzinę pracy w porze nocnej.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.717
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.6822
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#5",
+    "dense": 0.6423
+   },
+   {
+    "chunk_id": "HARM@1.4#7",
+    "dense": 0.6394
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.6214
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12112,
+   "output_tokens": 902,
+   "cost_usd": 0.048451100000000004,
+   "model_latency_s": 7.225
+  },
+  "latency_s": 7.226,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Tak, urlop można dzielić na części, ale na Twój wniosek. Co najmniej jedna część musi trwać minimum 14 kolejnych dni kalendarzowych [S1]. Jeśli chcesz wziąć taką 14-dniową część, wpisz ją do planu urlopów, żeby mistrz zmiany mógł zaplanować obsadę [S1]. Preferowane terminy zgłoś mistrzowi zmiany przed końcem stycznia. Mistrz uwzględnia Twoje wnioski i potrzeby produkcji, tak aby na każdej linii została minimalna obsada [S4]. Terminy w planie można zmienić za zgodą Twoją i mistrza [S4]. Urlop spoza planu też możesz wziąć na wniosek w e-Kadry [S4]. Urlop zaczynasz dopiero po akceptacji wniosku [S2]. W szczycie produkcji kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Urlop może być podzielony na części na wniosek pracownika. Co najmniej jedna część urlopu musi trwać nie mniej niż 14 kolejnych dni kalendarzowych"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który chce skorzystać z 14-dniowej części urlopu, uwzględnia ją w planie urlopów (§ 3), aby mistrz zmiany mógł zaplanować obsadę."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pracownik zgłasza mistrzowi zmiany preferowane terminy urlopu przed końcem stycznia."
+   },
+   {
+    "source_id": "S4",
+    "quote": "tak aby na każdej linii pozostała minimalna obsada"
+   },
+   {
+    "source_id": "S4",
+    "quote": "Terminy mogą być zmieniane za zgodą pracownika i mistrza."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Urlop nie ujęty w planie można wykorzystać na wniosek pracownika zgodnie z § 4."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   },
+   {
+    "source_id": "S4",
+    "quote": "kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12532,
+  "output_tokens": 1392,
+  "cost_usd": 0.0550311,
+  "latency_s": 9.925634708022699
+ },
+ "response": {
+  "question_id": "Q152",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Tak, urlop można dzielić na części, ale na Twój wniosek. Co najmniej jedna część musi trwać minimum 14 kolejnych dni kalendarzowych [S1]. Jeśli chcesz wziąć taką 14-dniową część, wpisz ją do planu urlopów, żeby mistrz zmiany mógł zaplanować obsadę [S1]. Preferowane terminy zgłoś mistrzowi zmiany przed końcem stycznia. Mistrz uwzględnia Twoje wnioski i potrzeby produkcji, tak aby na każdej linii została minimalna obsada [S4]. Terminy w planie można zmienić za zgodą Twoją i mistrza [S4]. Urlop spoza planu też możesz wziąć na wniosek w e-Kadry [S4]. Urlop zaczynasz dopiero po akceptacji wniosku [S2]. W szczycie produkcji kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Urlop może być podzielony na części na wniosek pracownika. Co najmniej jedna część urlopu musi trwać nie mniej niż 14 kolejnych dni kalendarzowych",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Pracownik, który chce skorzystać z 14-dniowej części urlopu, uwzględnia ją w planie urlopów (§ 3), aby mistrz zmiany mógł zaplanować obsadę.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Pracownik zgłasza mistrzowi zmiany preferowane terminy urlopu przed końcem stycznia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "tak aby na każdej linii pozostała minimalna obsada",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Terminy mogą być zmieniane za zgodą pracownika i mistrza.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Urlop nie ujęty w planie można wykorzystać na wniosek pracownika zgodnie z § 4.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "kierownik działu może ograniczyć liczbę osób na urlopie jednocześnie",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "bm25": 17.6228
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "bm25": 12.3643
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "bm25": 11.3808
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "bm25": 10.882
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "bm25": 9.1929
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12532,
+   "output_tokens": 1392,
+   "cost_usd": 0.0550311,
+   "model_latency_s": 9.926
+  },
+  "latency_s": 9.927,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives the 2-hour threshold, the department manager's consent and the same-day e-Kadry entry, but it does not say outright that the shift foreman can order up to 2 hours himself."
+ },
+ "usage": {
+  "input_tokens": 12245,
+  "output_tokens": 658,
+  "cost_usd": 0.1015492,
+  "latency_s": 6.848217541002668
+ }
+}

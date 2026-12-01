@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Gives the correct 4 days (part of annual leave, shared across employers) and does not repeat the colleague's inflated claim; the e-Kadry balance refers to annual leave generally, which is acceptable."
+ },
+ "usage": {
+  "input_tokens": 12168,
+  "output_tokens": 545,
+  "cost_usd": 0.0986732,
+  "latency_s": 6.191101791977417
+ }
+}

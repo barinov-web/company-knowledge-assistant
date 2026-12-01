@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Department managers (kierownik działu) must approve the evaluations of their department by 30 November [S1]. After that, calibration of the evaluations runs until 15 December [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Do 30 listopada: kierownik działu zatwierdza oceny swojego działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kalibracja ocen do 15 grudnia: kierownicy działów spotykają się z Działem Kadr i Płac"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12683,
+  "output_tokens": 335,
+  "cost_usd": 0.045065100000000004,
+  "latency_s": 3.0786970000481233
+ },
+ "response": {
+  "question_id": "Q164",
+  "role": "kierownik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Department managers (kierownik działu) must approve the evaluations of their department by 30 November [S1]. After that, calibration of the evaluations runs until 15 December [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "OCENA@2.0#4",
+    "quote": "Do 30 listopada: kierownik działu zatwierdza oceny swojego działu.",
+    "verified": true,
+    "label": "Zasady oceny okresowej pracowników, § 4. Przebieg oceny i kalibracja (wersja 2.0, obowiązuje od 2025-09-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "OCENA@2.0#4",
+    "quote": "Kalibracja ocen do 15 grudnia: kierownicy działów spotykają się z Działem Kadr i Płac",
+    "verified": true,
+    "label": "Zasady oceny okresowej pracowników, § 4. Przebieg oceny i kalibracja (wersja 2.0, obowiązuje od 2025-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "OCENA@2.0#4",
+    "dense": 0.6321
+   },
+   {
+    "chunk_id": "OCENA@2.0#5",
+    "dense": 0.6039
+   },
+   {
+    "chunk_id": "OCENA@2.0#1",
+    "dense": 0.5956
+   },
+   {
+    "chunk_id": "OCENA@2.0#2",
+    "dense": 0.5522
+   },
+   {
+    "chunk_id": "DYSC@1.2#4",
+    "dense": 0.5407
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12683,
+   "output_tokens": 335,
+   "cost_usd": 0.045065100000000004,
+   "model_latency_s": 3.079
+  },
+  "latency_s": 3.08,
+  "model_action": "answer"
+ }
+}

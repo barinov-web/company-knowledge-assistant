@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "No. Pressing the emergency stop is not enough to reach in by hand. Never put your hands in the die area while the machine is on [S1]. First stop the slide, turn off automatic mode and secure the machine as SOP-LINIA says [S1]. Then remove the stuck part only with tools such as pliers, tongs, a hook or a magnetic grabber [S1]. Hand work in the die area, even after the press has stopped, is allowed only with a LOTO lock [S1]. If a tool cannot remove the part, call the shift foreman (mistrz) and the setter (ustawiacz) [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Operator nigdy nie wkłada rąk, palców ani innych części ciała w obszar matrycy, gdy maszyna jest włączona."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przed usunięciem zaciętego elementu operator zatrzymuje suwak, wyłącza tryb pracy automatycznej i zabezpiecza maszynę zgodnie z SOP-LINIA."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zacięty element usuwa się wyłącznie narzędziami: szczypcami, kleszczami, hakiem lub chwytakiem magnetycznym."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Praca ręką w strefie matrycy, nawet po zatrzymaniu prasy, jest dopuszczalna tylko przy zastosowaniu blokady LOTO."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeśli element nie daje się usunąć narzędziem, operator wzywa mistrza i ustawiacza."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not explain how to apply a LOTO lock; the SOP-LINIA procedure they refer to is not among the sources."
+ },
+ "usage": {
+  "input_tokens": 13237,
+  "output_tokens": 2134,
+  "cost_usd": 0.0032751100000000003,
+  "latency_s": 9.968585916038137
+ },
+ "response": {
+  "question_id": "Q055",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "No. Pressing the emergency stop is not enough to reach in by hand. Never put your hands in the die area while the machine is on [S1]. First stop the slide, turn off automatic mode and secure the machine as SOP-LINIA says [S1]. Then remove the stuck part only with tools such as pliers, tongs, a hook or a magnetic grabber [S1]. Hand work in the die area, even after the press has stopped, is allowed only with a LOTO lock [S1]. If a tool cannot remove the part, call the shift foreman (mistrz) and the setter (ustawiacz) [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Operator nigdy nie wkłada rąk, palców ani innych części ciała w obszar matrycy, gdy maszyna jest włączona.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Przed usunięciem zaciętego elementu operator zatrzymuje suwak, wyłącza tryb pracy automatycznej i zabezpiecza maszynę zgodnie z SOP-LINIA.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Zacięty element usuwa się wyłącznie narzędziami: szczypcami, kleszczami, hakiem lub chwytakiem magnetycznym.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Praca ręką w strefie matrycy, nawet po zatrzymaniu prasy, jest dopuszczalna tylko przy zastosowaniu blokady LOTO.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "quote": "Jeśli element nie daje się usunąć narzędziem, operator wzywa mistrza i ustawiacza.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 3. Strefa matrycy i zacięte elementy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not explain how to apply a LOTO lock; the SOP-LINIA procedure they refer to is not among the sources.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.5253
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#4",
+    "dense": 0.5131
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.5125
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#9",
+    "dense": 0.5087
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5041
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13237,
+   "output_tokens": 2134,
+   "cost_usd": 0.0032751100000000003,
+   "model_latency_s": 9.969
+  },
+  "latency_s": 9.97,
+  "model_action": "answer"
+ }
+}

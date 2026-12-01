@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Чи догана справедлива і як її оскаржити, я оцінити не можу. У документах немає правил про оскарження догани, тому ваш випадок розгляне HR. Загальне правило таке: якщо ви забули картку RCP, потрібно повідомити майстра зміни до входу на цех. Майстер вписує години входу й виходу в e-Kadry до кінця тієї самої зміни [S2]. Запис майстра замінює відсутні відбиття лише за один день. Якщо картку забувають кілька разів на місяць, майстер може обговорити це з працівником [S2]. Зверніться до HR із вашою ситуацією.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Jeśli pracownik zapomniał karty RCP, zgłasza to mistrzowi zmiany przed wejściem na halę. Mistrz zmiany wpisuje godzinę wejścia i wyjścia pracownika w e-Kadry przed końcem tej samej zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wpis mistrza zastępuje brakujące odbicia tylko za ten jeden dzień. Zapominanie karty kilka razy w miesiącu może być omawiane z pracownikiem przez mistrza."
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Employee received a reprimand and asks whether it is fair and how to appeal it; this needs HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for appealing a reprimand or whether forgetting the RCP card justifies one."
+ },
+ "usage": {
+  "input_tokens": 12296,
+  "output_tokens": 1146,
+  "cost_usd": 0.0516271,
+  "latency_s": 8.23051929200301
+ },
+ "response": {
+  "question_id": "Q132",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Чи догана справедлива і як її оскаржити, я оцінити не можу. У документах немає правил про оскарження догани, тому ваш випадок розгляне HR. Загальне правило таке: якщо ви забули картку RCP, потрібно повідомити майстра зміни до входу на цех. Майстер вписує години входу й виходу в e-Kadry до кінця тієї самої зміни [S2]. Запис майстра замінює відсутні відбиття лише за один день. Якщо картку забувають кілька разів на місяць, майстер може обговорити це з працівником [S2]. Зверніться до HR із вашою ситуацією.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Jeśli pracownik zapomniał karty RCP, zgłasza to mistrzowi zmiany przed wejściem na halę. Mistrz zmiany wpisuje godzinę wejścia i wyjścia pracownika w e-Kadry przed końcem tej samej zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#4",
+    "quote": "Wpis mistrza zastępuje brakujące odbicia tylko za ten jeden dzień. Zapominanie karty kilka razy w miesiącu może być omawiane z pracownikiem przez mistrza.",
+    "verified": true,
+    "label": "Regulamin pracy, § 4. Ewidencja obecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "disciplinary",
+   "reason": "Employee received a reprimand and asks whether it is fair and how to appeal it; this needs HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for appealing a reprimand or whether forgetting the RCP card justifies one.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "bm25": 10.5654
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "bm25": 3.329
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "bm25": 2.9858
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "bm25": 2.8287
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#6",
+    "bm25": 2.6197
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12296,
+   "output_tokens": 1146,
+   "cost_usd": 0.0516271,
+   "model_latency_s": 8.231
+  },
+  "latency_s": 8.232,
+  "model_action": "escalate"
+ }
+}

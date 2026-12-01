@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Графік на наступний місяць зазвичай публікують до 20-го числа попереднього місяця [S1]. Він має бути переданий працівникам щонайменше за 1 тиждень до початку періоду, на який складений [S1]. Переглянути його можна в e-Kadry у вкладці «Mój harmonogram», а також на дошках оголошень у роздягальнях і біля входу в зали [S1]. Перевіряйте свій графік в e-Kadry в день публікації. Якщо знайдете помилку, наприклад немає 11 годин відпочинку, повідомте майстра зміни [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W praktyce spółki harmonogram na kolejny miesiąc publikuje się do 20. dnia miesiąca poprzedzającego."
+   },
+   {
+    "source_id": "S1",
+    "quote": "przekazywany pracownikom co najmniej 1 tydzień przed rozpoczęciem okresu"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Harmonogram jest publikowany w e-Kadry w zakładce „Mój harmonogram\" oraz wywieszany w szatniach i przy wejściu na hale."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik sprawdza swój harmonogram w e-Kadry w dniu publikacji."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Błędy w harmonogramie (np. brak odpoczynku 11 godzin) zgłasza mistrzowi zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12456,
+  "output_tokens": 1794,
+  "cost_usd": 0.00294891,
+  "latency_s": 8.953806499950588
+ },
+ "response": {
+  "question_id": "Q092",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Графік на наступний місяць зазвичай публікують до 20-го числа попереднього місяця [S1]. Він має бути переданий працівникам щонайменше за 1 тиждень до початку періоду, на який складений [S1]. Переглянути його можна в e-Kadry у вкладці «Mój harmonogram», а також на дошках оголошень у роздягальнях і біля входу в зали [S1]. Перевіряйте свій графік в e-Kadry в день публікації. Якщо знайдете помилку, наприклад немає 11 годин відпочинку, повідомте майстра зміни [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "W praktyce spółki harmonogram na kolejny miesiąc publikuje się do 20. dnia miesiąca poprzedzającego.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "przekazywany pracownikom co najmniej 1 tydzień przed rozpoczęciem okresu",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "Harmonogram jest publikowany w e-Kadry w zakładce „Mój harmonogram\" oraz wywieszany w szatniach i przy wejściu na hale.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "Pracownik sprawdza swój harmonogram w e-Kadry w dniu publikacji.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#3",
+    "quote": "Błędy w harmonogramie (np. brak odpoczynku 11 godzin) zgłasza mistrzowi zmiany.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 3. Publikacja harmonogramu (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#3",
+    "dense": 0.5697
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "dense": 0.5289
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.528
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.5153
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#2",
+    "dense": 0.5069
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12456,
+   "output_tokens": 1794,
+   "cost_usd": 0.00294891,
+   "model_latency_s": 8.954
+  },
+  "latency_s": 8.956,
+  "model_action": "answer"
+ }
+}

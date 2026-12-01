@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Sieć Wi-Fi dla gości nazywa się „Wrzosmet-Gość” [S1]. Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych [S1]. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym, więc sprawdź je tam [S1]. Hasło zmieniane jest co miesiąc, dlatego zawsze patrz na aktualną kartkę na tablicy.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Sieć Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\"."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Hasło do sieci zmieniamy co miesiąc."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12193,
+  "output_tokens": 1327,
+  "cost_usd": 0.00266281,
+  "latency_s": 6.6684672080446035
+ },
+ "response": {
+  "question_id": "Q158",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Sieć Wi-Fi dla gości nazywa się „Wrzosmet-Gość” [S1]. Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych [S1]. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym, więc sprawdź je tam [S1]. Hasło zmieniane jest co miesiąc, dlatego zawsze patrz na aktualną kartkę na tablicy.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Sieć Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\".",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Hasło do sieci zmieniamy co miesiąc.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "dense": 0.7298
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#2",
+    "dense": 0.5299
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#6",
+    "dense": 0.5224
+   },
+   {
+    "chunk_id": "RODO-AI@1.1#5",
+    "dense": 0.5035
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.4912
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12193,
+   "output_tokens": 1327,
+   "cost_usd": 0.00266281,
+   "model_latency_s": 6.668
+  },
+  "latency_s": 6.67,
+  "model_action": "answer"
+ }
+}

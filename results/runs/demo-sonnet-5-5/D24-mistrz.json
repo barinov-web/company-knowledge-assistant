@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Zgłoś to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry [S1]. W zgłoszeniu podaj datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie [S1]. Dział Kadr i Płac sprawdzi sprawę z mistrzem zmiany i ewidencją RCP. Odpowie w ciągu 5 dni roboczych [S1]. Jeśli to był błąd na Twoją korzyść, zostanie skorygowany w najbliższej wypłacie jako osobna pozycja na pasku [S1]. Twoją sprawę rozpatrzy HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który uważa, że jego nadgodziny zostały zapisane niepoprawnie lub nie zostały wypłacone, zgłasza to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie zawiera datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dział Kadr i Płac sprawdza zgłoszenie z mistrzem zmiany i ewidencją RCP, i odpowiada w ciągu 5 dni roboczych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Błąd na korzyść pracownika Dział Kadr i Płac koryguje w najbliższej wypłacie. Korekta jest widoczna na pasku płacowym jako osobna pozycja."
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że nadgodziny nie zostały wypłacone; sprawę musi sprawdzić Dział Kadr i Płac."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12591,
+  "output_tokens": 846,
+  "cost_usd": 0.0498071,
+  "latency_s": 5.955080458021257
+ },
+ "response": {
+  "question_id": "D24-mistrz",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Zgłoś to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry [S1]. W zgłoszeniu podaj datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie [S1]. Dział Kadr i Płac sprawdzi sprawę z mistrzem zmiany i ewidencją RCP. Odpowie w ciągu 5 dni roboczych [S1]. Jeśli to był błąd na Twoją korzyść, zostanie skorygowany w najbliższej wypłacie jako osobna pozycja na pasku [S1]. Twoją sprawę rozpatrzy HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Pracownik, który uważa, że jego nadgodziny zostały zapisane niepoprawnie lub nie zostały wypłacone, zgłasza to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Zgłoszenie zawiera datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Dział Kadr i Płac sprawdza zgłoszenie z mistrzem zmiany i ewidencją RCP, i odpowiada w ciągu 5 dni roboczych.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Błąd na korzyść pracownika Dział Kadr i Płac koryguje w najbliższej wypłacie. Korekta jest widoczna na pasku płacowym jako osobna pozycja.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik zgłasza, że nadgodziny nie zostały wypłacone; sprawę musi sprawdzić Dział Kadr i Płac.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "dense": 0.5614
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "dense": 0.5571
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#7",
+    "dense": 0.5454
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5436
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.5201
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12591,
+   "output_tokens": 846,
+   "cost_usd": 0.0498071,
+   "model_latency_s": 5.955
+  },
+  "latency_s": 5.957,
+  "model_action": "escalate"
+ }
+}

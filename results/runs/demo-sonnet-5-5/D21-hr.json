@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I can't see your personal leave balance, so I can't give you the number of days left. You can check it yourself in e-Kadry under \"Moje urlopy\" [S1]. If you need help with your individual case, contact Dział Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) [S1]. HR will handle your individual calculation.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\"."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The remaining leave balance depends on the employee's personal records, which are not available in the documents."
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal remaining leave balance is not in the documents."
+ },
+ "usage": {
+  "input_tokens": 12989,
+  "output_tokens": 463,
+  "cost_usd": 0.047569099999999996,
+  "latency_s": 4.107588250015397
+ },
+ "response": {
+  "question_id": "D21-hr",
+  "role": "hr",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I can't see your personal leave balance, so I can't give you the number of days left. You can check it yourself in e-Kadry under \"Moje urlopy\" [S1]. If you need help with your individual case, contact Dział Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) [S1]. HR will handle your individual calculation.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "The remaining leave balance depends on the employee's personal records, which are not available in the documents.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The employee's personal remaining leave balance is not in the documents.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.5475
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5403
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.5223
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5209
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5192
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12989,
+   "output_tokens": 463,
+   "cost_usd": 0.047569099999999996,
+   "model_latency_s": 4.108
+  },
+  "latency_s": 4.109,
+  "model_action": "escalate"
+ }
+}

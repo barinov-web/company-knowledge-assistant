@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out the S1 note for production workers (role robotnik): they have no office computers and should ask HR (Dział Kadr i Płac) or the shift foreman for prints."
+ },
+ "usage": {
+  "input_tokens": 11581,
+  "output_tokens": 371,
+  "cost_usd": 0.0904972,
+  "latency_s": 4.6540151250083
+ }
+}

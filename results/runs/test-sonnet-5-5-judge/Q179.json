@@ -1,0 +1,35 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "Sick leave (zwolnienie lekarskie) is called L4"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct: 8% of base pay for a month with no unexcused absence. It adds the label 'L4' for sick leave, which is not in the passages."
+ },
+ "usage": {
+  "input_tokens": 11738,
+  "output_tokens": 604,
+  "cost_usd": 0.0964132,
+  "latency_s": 6.6620785419945605
+ }
+}

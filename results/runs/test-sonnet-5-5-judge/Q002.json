@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 3 quotes only the reporting sentence; the HR-informs-foreman sentence is supported by S1 but is not in the quote."
+ },
+ "usage": {
+  "input_tokens": 12369,
+  "output_tokens": 643,
+  "cost_usd": 0.1022412,
+  "latency_s": 7.083379457995761
+ }
+}

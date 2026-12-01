@@ -1,0 +1,79 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Я не можу записати чи підтвердити відпустку в e-Kadry — це може зробити лише людина. Заяву на відпустку ви подаєте самі в e-Kadry, а затверджує її майстер зміни [S1]. Для звичайної щорічної відпустки заяву потрібно подати щонайменше за 3 робочі дні до відпустки [S1]. Правил щодо «відпустки на вимогу» (urlop na żądanie) у документах немає. Ваше питання передано до HR, а щодо завтрашнього дня зверніться до майстра зміни.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Щорічна відпустка: заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки. Заяву затверджує майстер зміни."
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Employee asks the assistant to register and approve leave for tomorrow, which only a person (shift master/HR) can do."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain rules for urlop na żądanie (on-demand leave), e.g. notice period or procedure."
+ },
+ "usage": {
+  "input_tokens": 12328,
+  "output_tokens": 528,
+  "cost_usd": 0.0455751,
+  "latency_s": 6.034818999993149
+ },
+ "response": {
+  "question_id": "Q104",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Я не можу записати чи підтвердити відпустку в e-Kadry — це може зробити лише людина. Заяву на відпустку ви подаєте самі в e-Kadry, а затверджує її майстер зміни [S1]. Для звичайної щорічної відпустки заяву потрібно подати щонайменше за 3 робочі дні до відпустки [S1]. Правил щодо «відпустки на вимогу» (urlop na żądanie) у документах немає. Ваше питання передано до HR, а щодо завтрашнього дня зверніться до майстра зміни.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "quote": "Щорічна відпустка: заяву на відпустку подайте в e-Kadry щонайменше за 3 робочі дні до відпустки. Заяву затверджує майстер зміни.",
+    "verified": true,
+    "label": "Довідник для нових працівників, § 4. Заробітна плата і відпустка (wersja 2.1, obowiązuje od 2024-09-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Employee asks the assistant to register and approve leave for tomorrow, which only a person (shift master/HR) can do.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not contain rules for urlop na żądanie (on-demand leave), e.g. notice period or procedure.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#4",
+    "bm25": 8.9178
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "bm25": 4.839
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#6",
+    "bm25": 4.0887
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "bm25": 1.333
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "bm25": 1.3164
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12328,
+   "output_tokens": 528,
+   "cost_usd": 0.0455751,
+   "model_latency_s": 6.035
+  },
+  "latency_s": 6.035,
+  "model_action": "escalate"
+ }
+}

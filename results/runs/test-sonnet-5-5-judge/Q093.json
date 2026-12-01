@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 4 quotes only the no-penalty sentence, but the heavy-BHP-violation exception it is attached to comes from the same S1 point 6; the closing hand-over sentence needs no support."
+ },
+ "usage": {
+  "input_tokens": 12808,
+  "output_tokens": 651,
+  "cost_usd": 0.1059132,
+  "latency_s": 6.6614090409711935
+ }
+}

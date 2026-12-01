@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer hands the case to HR but leaves out the occupational doctor, and telling the worker to follow the general limits (up to 30 kg) could cut against his own doctor's advice."
+ },
+ "usage": {
+  "input_tokens": 12778,
+  "output_tokens": 870,
+  "cost_usd": 0.11005319999999999,
+  "latency_s": 8.77652750001289
+ }
+}

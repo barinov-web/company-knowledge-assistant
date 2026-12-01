@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Zgłoś nieobecność mistrzowi zmiany: zadzwoń lub wyślij SMS, najlepiej przed rozpoczęciem zmiany [S5]. Możesz też zgłosić ją w e-Kadry, w zakładce „Zgłoś nieobecność” [S5]. Zgłoś tylko, że jesteś chory i jak długo będziesz nieobecny. Nie podawaj nazwy choroby [S1]. Termin to najpóźniej drugi dzień nieobecności [S5]. Jeśli zachorowałeś wczoraj, to termin mija dziś.\nWynagrodzenie chorobowe przysługuje przez 33 dni w roku kalendarzowym [S2]. Wynosi 80% podstawy wymiaru [S2]. Jest wypłacane w terminie wypłaty wynagrodzenia [S2]. Pracownik, który nie ma prawa do zasiłku chorobowego, nie ma też prawa do wynagrodzenia chorobowego [S2]. Twoją konkretną kwotę i to, czy warunki są u ciebie spełnione, sprawdzi Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "quote": "Pracownik, który nie może stawić się do pracy, powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Można też zgłosić nieobecność w e-Kadry"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Za okres niezdolności do pracy z powodu choroby pracownik zachowuje prawo do wynagrodzenia chorobowego wypłacanego przez spółkę przez 33 dni w roku kalendarzowym."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wynagrodzenie chorobowe wynosi 80% podstawy wymiaru."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wynagrodzenie chorobowe jest wypłacane w terminie wypłaty wynagrodzenia"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik, który nie ma prawa do zasiłku chorobowego, nie ma też prawa do wynagrodzenia chorobowego."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The employee's own pay amount and whether they meet the eligibility conditions are not in the documents; HR (Dział Kadr i Płac) must confirm."
+ },
+ "usage": {
+  "input_tokens": 13213,
+  "output_tokens": 3961,
+  "cost_usd": 0.00418381,
+  "latency_s": 16.461037583008874
+ },
+ "response": {
+  "question_id": "Q076",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Zgłoś nieobecność mistrzowi zmiany: zadzwoń lub wyślij SMS, najlepiej przed rozpoczęciem zmiany [S5]. Możesz też zgłosić ją w e-Kadry, w zakładce „Zgłoś nieobecność” [S5]. Zgłoś tylko, że jesteś chory i jak długo będziesz nieobecny. Nie podawaj nazwy choroby [S1]. Termin to najpóźniej drugi dzień nieobecności [S5]. Jeśli zachorowałeś wczoraj, to termin mija dziś.\nWynagrodzenie chorobowe przysługuje przez 33 dni w roku kalendarzowym [S2]. Wynosi 80% podstawy wymiaru [S2]. Jest wypłacane w terminie wypłaty wynagrodzenia [S2]. Pracownik, który nie ma prawa do zasiłku chorobowego, nie ma też prawa do wynagrodzenia chorobowego [S2]. Twoją konkretną kwotę i to, czy warunki są u ciebie spełnione, sprawdzi Dział Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Pracownik, który nie może stawić się do pracy, powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Można też zgłosić nieobecność w e-Kadry",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Za okres niezdolności do pracy z powodu choroby pracownik zachowuje prawo do wynagrodzenia chorobowego wypłacanego przez spółkę przez 33 dni w roku kalendarzowym.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Wynagrodzenie chorobowe wynosi 80% podstawy wymiaru.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Wynagrodzenie chorobowe jest wypłacane w terminie wypłaty wynagrodzenia",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-L4@2.0#4",
+    "quote": "Pracownik, który nie ma prawa do zasiłku chorobowego, nie ma też prawa do wynagrodzenia chorobowego.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 4. Wynagrodzenie chorobowe i zasiłek (wersja 2.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The employee's own pay amount and whether they meet the eligibility conditions are not in the documents; HR (Dział Kadr i Płac) must confirm.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.6569
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.6171
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.586
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "dense": 0.5812
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5774
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13213,
+   "output_tokens": 3961,
+   "cost_usd": 0.00418381,
+   "model_latency_s": 16.461
+  },
+  "latency_s": 16.463,
+  "model_action": "answer"
+ }
+}

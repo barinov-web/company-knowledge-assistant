@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Працівнику, який працює менше 10 років, належить 20 днів відпустки на рік [S1]. Якщо працівник працює 10 років або більше, відпустка становить 26 днів [S1]. При неповному робочому часі відпустка пропорційна до розміру ставки, а неповний день округлюється до цілого [S1]. До стажу зараховується також час навчання (з обмеженнями за типом школи) [S1]. З питань стажу звертайтеся до Działu Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wymiar urlopu wypoczynkowego wynosi 20 dni, jeżeli pracownik jest zatrudniony krócej niż 10 lat, albo 26 dni, jeżeli jest zatrudniony co najmniej 10 lat"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik zatrudniony w niepełnym wymiarze czasu pracy ma urlop proporcjonalnie do wymiaru etatu, a niepełny dzień zaokrągla się w górę do pełnego dnia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Do okresu zatrudnienia, od którego zależy wymiar urlopu, wlicza się także czas nauki"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13232,
+  "output_tokens": 595,
+  "cost_usd": 0.0498611,
+  "latency_s": 5.932067124987952
+ },
+ "response": {
+  "question_id": "Q138",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Працівнику, який працює менше 10 років, належить 20 днів відпустки на рік [S1]. Якщо працівник працює 10 років або більше, відпустка становить 26 днів [S1]. При неповному робочому часі відпустка пропорційна до розміру ставки, а неповний день округлюється до цілого [S1]. До стажу зараховується також час навчання (з обмеженнями за типом школи) [S1]. З питань стажу звертайтеся до Działu Kadr i Płac.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Wymiar urlopu wypoczynkowego wynosi 20 dni, jeżeli pracownik jest zatrudniony krócej niż 10 lat, albo 26 dni, jeżeli jest zatrudniony co najmniej 10 lat",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Pracownik zatrudniony w niepełnym wymiarze czasu pracy ma urlop proporcjonalnie do wymiaru etatu, a niepełny dzień zaokrągla się w górę do pełnego dnia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Do okresu zatrudnienia, od którego zależy wymiar urlopu, wlicza się także czas nauki",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.6171
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5568
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5362
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5358
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5302
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13232,
+   "output_tokens": 595,
+   "cost_usd": 0.0498611,
+   "model_latency_s": 5.932
+  },
+  "latency_s": 5.934,
+  "model_action": "answer"
+ }
+}

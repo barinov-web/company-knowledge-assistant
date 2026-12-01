@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer hands the case to HR and gives no medical advice. It points to the doctor's certificate (orzeczenie lekarskie) but does not name the company doctor (medycyna pracy) as a decision-maker."
+ },
+ "usage": {
+  "input_tokens": 12658,
+  "output_tokens": 669,
+  "cost_usd": 0.10507319999999999,
+  "latency_s": 6.614582874986809
+ }
+}

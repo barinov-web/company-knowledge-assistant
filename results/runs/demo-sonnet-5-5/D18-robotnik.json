@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy opisu kroków, które obowiązują, gdy mistrz chce ukarać pracownika naganą. Pytanie można przekazać do HR (Działu Kadr i Płac). Jeśli sprawa dotyczy konkretnej osoby, HR zajmie się nią indywidualnie.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for issuing a reprimand (nagana) or who must be involved."
+ },
+ "usage": {
+  "input_tokens": 12736,
+  "output_tokens": 617,
+  "cost_usd": 0.0480971,
+  "latency_s": 6.728123459033668
+ },
+ "response": {
+  "question_id": "D18-robotnik",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy opisu kroków, które obowiązują, gdy mistrz chce ukarać pracownika naganą. Pytanie można przekazać do HR (Działu Kadr i Płac). Jeśli sprawa dotyczy konkretnej osoby, HR zajmie się nią indywidualnie.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not describe the procedure for issuing a reprimand (nagana) or who must be involved.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not describe the procedure for issuing a reprimand (nagana) or who must be involved.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.4755
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.4603
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "dense": 0.4594
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#10",
+    "dense": 0.4579
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#8",
+    "dense": 0.4525
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12736,
+   "output_tokens": 617,
+   "cost_usd": 0.0480971,
+   "model_latency_s": 6.728
+  },
+  "latency_s": 6.729,
+  "model_action": "abstain"
+ }
+}

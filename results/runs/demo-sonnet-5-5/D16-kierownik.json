@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o karcie Multisport. Pytanie można przekazać do HR. W dokumentach jest tylko karta RCP, czyli karta do rejestracji czasu pracy. Nie jest to karta sportowa.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about Multisport or any other sports or benefit card."
+ },
+ "usage": {
+  "input_tokens": 25503,
+  "output_tokens": 583,
+  "cost_usd": 0.050063300000000005,
+  "latency_s": 5.760487708961591
+ },
+ "response": {
+  "question_id": "D16-kierownik",
+  "role": "kierownik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o karcie Multisport. Pytanie można przekazać do HR. W dokumentach jest tylko karta RCP, czyli karta do rejestracji czasu pracy. Nie jest to karta sportowa.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents contain no information about Multisport or any other sports or benefit card.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents contain no information about Multisport or any other sports or benefit card.",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#4",
+    "dense": 0.4539
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#2",
+    "dense": 0.4325
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#2",
+    "dense": 0.4314
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#1",
+    "dense": 0.426
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.4208
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 25503,
+   "output_tokens": 583,
+   "cost_usd": 0.050063300000000005,
+   "model_latency_s": 5.76
+  },
+  "latency_s": 5.761,
+  "model_action": "abstain"
+ }
+}

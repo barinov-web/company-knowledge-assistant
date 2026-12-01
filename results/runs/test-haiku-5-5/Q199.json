@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Одразу повідомте майстра зміни, що загубили ключ. Чужий замок ніхто не знімає, навіть якщо власник на зміні. Майстер перевіряє, що вас немає в зоні, і намагається зв'язатися з вами по телефону. Далі майстер інформує Службу BHP (внутрішній 300) і керівника відділу. Служба BHP видає письмовий дозвіл на перерізання замка. Запасні ключі не дозволені, тому замок з втраченим ключем вилучають, а вам майстер видає новий замок з іншим номером. Рішення щодо замка приймають майстер і Служба BHP, тому ваш випадок передано людині.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Zgubiony klucz do kłódki pracownik zgłasza mistrzowi natychmiast."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Nikt nie zdejmuje cudzej kłódki, nawet jeśli praca została zakończona i właściciel jest na zmianie."
+   },
+   {
+    "source_id": "S2",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zapasowe klucze nie są dozwolone."
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Перерізання замка і подальші дії вимагають рішення майстра та письмового дозволу Служби BHP, які може дати лише людина."
+  },
+  "conflict": false,
+  "missing_info": "Документи не кажуть, чи можна працювати на лінії або скільки триватиме очікування до перерізання замка."
+ },
+ "usage": {
+  "input_tokens": 13064,
+  "output_tokens": 3319,
+  "cost_usd": 0.00383301,
+  "latency_s": 15.5838527919841
+ },
+ "response": {
+  "question_id": "Q199",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Одразу повідомте майстра зміни, що загубили ключ. Чужий замок ніхто не знімає, навіть якщо власник на зміні. Майстер перевіряє, що вас немає в зоні, і намагається зв'язатися з вами по телефону. Далі майстер інформує Службу BHP (внутрішній 300) і керівника відділу. Служба BHP видає письмовий дозвіл на перерізання замка. Запасні ключі не дозволені, тому замок з втраченим ключем вилучають, а вам майстер видає новий замок з іншим номером. Рішення щодо замка приймають майстер і Служба BHP, тому ваш випадок передано людині.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Zgubiony klucz do kłódki pracownik zgłasza mistrzowi natychmiast.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Nikt nie zdejmuje cudzej kłódki, nawet jeśli praca została zakończona i właściciel jest na zmianie.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon).",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Zapasowe klucze nie są dozwolone.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Перерізання замка і подальші дії вимагають рішення майстра та письмового дозволу Служби BHP, які може дати лише людина.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "Документи не кажуть, чи можна працювати на лінії або скільки триватиме очікування до перерізання замка.",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.5413
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "dense": 0.5275
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5073
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.4641
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "dense": 0.4584
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13064,
+   "output_tokens": 3319,
+   "cost_usd": 0.00383301,
+   "model_latency_s": 15.584
+  },
+  "latency_s": 15.586,
+  "model_action": "escalate"
+ }
+}

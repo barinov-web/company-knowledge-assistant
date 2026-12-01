@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly covers first aid, internal 112 and telling the shift foreman, but it misses the post-accident team (BHP specialist and social labour inspector), the 14-day protocol and stopping the machine; this gap comes from the passages, which do not cover it."
+ },
+ "usage": {
+  "input_tokens": 12524,
+  "output_tokens": 535,
+  "cost_usd": 0.1013212,
+  "latency_s": 5.8437236250028946
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "S1 does not say when the 3 days start, so \"od badań\" goes a little beyond the passage, but it is a fair reading of it."
+ },
+ "usage": {
+  "input_tokens": 12258,
+  "output_tokens": 466,
+  "cost_usd": 0.0978132,
+  "latency_s": 5.818458207999356
+ }
+}

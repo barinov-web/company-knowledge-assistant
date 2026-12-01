@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Gives both rules (7 calendar days in S1, 3 working days in S5) and sends the employee to HR; the 3-day decision deadline is supported by S1 but has no citation of its own."
+ },
+ "usage": {
+  "input_tokens": 12196,
+  "output_tokens": 641,
+  "cost_usd": 0.1008172,
+  "latency_s": 6.682597708015237
+ }
+}

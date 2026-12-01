@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Brak wypłaty za nadgodziny zgłaszasz do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry [S1]. W zgłoszeniu podaj datę (14 listopada), liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie [S1]. Dział Kadr i Płac sprawdzi sprawę z mistrzem i ewidencją RCP i odpowie w ciągu 5 dni roboczych [S1]. Zasady mówią też, że praca nadliczbowa w dniu wolnym wymaga zgody kierownika działu [S3]. Twoją sprawę rozpatrzy HR, bo dotyczy wypłaty i różnicy zdań z mistrzem.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który uważa, że jego nadgodziny zostały zapisane niepoprawnie lub nie zostały wypłacone, zgłasza to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie zawiera datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dział Kadr i Płac sprawdza zgłoszenie z mistrzem zmiany i ewidencją RCP, i odpowiada w ciągu 5 dni roboczych."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Polecenie pracy w godzinach nadliczbowych w dniu wolnym od pracy wymaga zgody kierownika działu, niezależnie od liczby godzin."
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik twierdzi, że nadgodziny z 14 listopada nie zostały wypłacone, a mistrz zaprzecza poleceniu; sprawę musi sprawdzić Dział Kadr i Płac."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12358,
+  "output_tokens": 891,
+  "cost_usd": 0.0493251,
+  "latency_s": 6.602440916991327
+ },
+ "response": {
+  "question_id": "Q125",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Brak wypłaty za nadgodziny zgłaszasz do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry [S1]. W zgłoszeniu podaj datę (14 listopada), liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie [S1]. Dział Kadr i Płac sprawdzi sprawę z mistrzem i ewidencją RCP i odpowie w ciągu 5 dni roboczych [S1]. Zasady mówią też, że praca nadliczbowa w dniu wolnym wymaga zgody kierownika działu [S3]. Twoją sprawę rozpatrzy HR, bo dotyczy wypłaty i różnicy zdań z mistrzem.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Pracownik, który uważa, że jego nadgodziny zostały zapisane niepoprawnie lub nie zostały wypłacone, zgłasza to do Działu Kadr i Płac (Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210) lub przez e-Kadry.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Zgłoszenie zawiera datę, liczbę godzin i nazwisko mistrza zmiany, który wydał polecenie.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "quote": "Dział Kadr i Płac sprawdza zgłoszenie z mistrzem zmiany i ewidencją RCP, i odpowiada w ciągu 5 dni roboczych.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 8. Błędy w rozliczeniu nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Polecenie pracy w godzinach nadliczbowych w dniu wolnym od pracy wymaga zgody kierownika działu, niezależnie od liczby godzin.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "pay_dispute",
+   "reason": "Pracownik twierdzi, że nadgodziny z 14 listopada nie zostały wypłacone, a mistrz zaprzecza poleceniu; sprawę musi sprawdzić Dział Kadr i Płac.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#8",
+    "bm25": 11.435
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "bm25": 10.4991
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "bm25": 8.4505
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "bm25": 7.0748
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "bm25": 6.4668
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12358,
+   "output_tokens": 891,
+   "cost_usd": 0.0493251,
+   "model_latency_s": 6.602
+  },
+  "latency_s": 6.604,
+  "model_action": "escalate"
+ }
+}

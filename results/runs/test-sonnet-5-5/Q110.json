@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Numer wewnętrzny do Działu Jakości to 400 [S1]. Z telefonu stacjonarnego w zakładzie wybierz ten numer. Z telefonu prywatnego wybierz numer centrali zakładu i poproś o połączenie z działem [S1]. Pełną listę numerów znajdziesz na WrzosNet w zakładce Kontakty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dział Jakości: 400."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Z telefonu prywatnego wybierz numer centrali zakładu i poproś o połączenie z działem."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Aktualną pełną listę znajdziesz na WrzosNet w zakładce Kontakty."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12226,
+  "output_tokens": 435,
+  "cost_usd": 0.0442371,
+  "latency_s": 4.391982582979836
+ },
+ "response": {
+  "question_id": "Q110",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Numer wewnętrzny do Działu Jakości to 400 [S1]. Z telefonu stacjonarnego w zakładzie wybierz ten numer. Z telefonu prywatnego wybierz numer centrali zakładu i poproś o połączenie z działem [S1]. Pełną listę numerów znajdziesz na WrzosNet w zakładce Kontakty [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "quote": "Dział Jakości: 400.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 3. Jakie są numery telefonów wewnętrznych? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "quote": "Z telefonu prywatnego wybierz numer centrali zakładu i poproś o połączenie z działem.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 3. Jakie są numery telefonów wewnętrznych? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "quote": "Aktualną pełną listę znajdziesz na WrzosNet w zakładce Kontakty.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 3. Jakie są numery telefonów wewnętrznych? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "dense": 0.5244
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "dense": 0.4796
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#7",
+    "dense": 0.4525
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#9",
+    "dense": 0.4467
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "dense": 0.4041
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12226,
+   "output_tokens": 435,
+   "cost_usd": 0.0442371,
+   "model_latency_s": 4.392
+  },
+  "latency_s": 4.394,
+  "model_action": "answer"
+ }
+}

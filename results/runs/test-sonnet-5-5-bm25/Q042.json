@@ -1,0 +1,96 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Do not log in through the link. Do not open links or attachments from unknown senders [S1]. In Outlook, click the \"Zgłoś phishing\" button. If you can't use it, forward the message to security@wrzosmet.example [S1]. Company emails end with @wrzosmet.example, so a message from another domain is suspicious [S1]. If you already clicked the link or entered your data, call IT Helpdesk right away on internal number 500 and change your password [S1]. To log in to company systems, type the address yourself or use a browser bookmark [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli dostałeś podejrzaną wiadomość w Outlooku, kliknij przycisk \"Zgłoś phishing\". Jeżeli nie możesz go użyć, prześlij wiadomość na adres security@wrzosmet.example."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Nie otwieraj załączników i linków z nieznanych źródeł. Nie loguj się do systemów firmowych przez link z wiadomości. Wpisuj adres sam lub użyj zakładki w przeglądarce."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli klikniesz w podejrzany link lub podasz dane, zadzwoń od razu do Helpdesku IT pod numer wewnętrzny 500 i zmień hasło."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Adresy poczty spółki mają końcówkę @wrzosmet.example. Wiadomość od \"spółki\" z innej domeny jest podejrzana."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 10447,
+  "output_tokens": 701,
+  "cost_usd": 0.0397811,
+  "latency_s": 5.057200499984901
+ },
+ "response": {
+  "question_id": "Q042",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Do not log in through the link. Do not open links or attachments from unknown senders [S1]. In Outlook, click the \"Zgłoś phishing\" button. If you can't use it, forward the message to security@wrzosmet.example [S1]. Company emails end with @wrzosmet.example, so a message from another domain is suspicious [S1]. If you already clicked the link or entered your data, call IT Helpdesk right away on internal number 500 and change your password [S1]. To log in to company systems, type the address yourself or use a browser bookmark [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#5",
+    "quote": "Jeżeli dostałeś podejrzaną wiadomość w Outlooku, kliknij przycisk \"Zgłoś phishing\". Jeżeli nie możesz go użyć, prześlij wiadomość na adres security@wrzosmet.example.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 5. Phishing i bezpieczeństwo poczty (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#5",
+    "quote": "Nie otwieraj załączników i linków z nieznanych źródeł. Nie loguj się do systemów firmowych przez link z wiadomości. Wpisuj adres sam lub użyj zakładki w przeglądarce.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 5. Phishing i bezpieczeństwo poczty (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#5",
+    "quote": "Jeżeli klikniesz w podejrzany link lub podasz dane, zadzwoń od razu do Helpdesku IT pod numer wewnętrzny 500 i zmień hasło.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 5. Phishing i bezpieczeństwo poczty (wersja 3.0, obowiązuje od 2026-02-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "IT-DOST@3.0#5",
+    "quote": "Adresy poczty spółki mają końcówkę @wrzosmet.example. Wiadomość od \"spółki\" z innej domeny jest podejrzana.",
+    "verified": true,
+    "label": "Systemy IT i dostępy, § 5. Phishing i bezpieczeństwo poczty (wersja 3.0, obowiązuje od 2026-02-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "IT-DOST@3.0#5",
+    "bm25": 12.3608
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 10447,
+   "output_tokens": 701,
+   "cost_usd": 0.0397811,
+   "model_latency_s": 5.057
+  },
+  "latency_s": 5.058,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Dokumenty podają różne terminy, więc HR musi potwierdzić, który obowiązuje. Procedura udzielania urlopów mówi, że wniosek w e-Kadry składa się co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S2]. Przy 5 dniach to byłoby za późno. Informator dla nowych pracowników mówi, że wniosek składa się co najmniej 3 dni robocze przed urlopem [S4]. Według tego terminu 5 dni może wystarczyć. Urlop zacząć możesz dopiero po akceptacji mistrza zmiany [S2]. Jeśli chodzi o nagłą sprawę, jest też urlop na żądanie (4 dni w roku). Zgłaszasz go telefonicznie do mistrza zmiany przed rozpoczęciem swojej zmiany i tego samego dnia zapisujesz wniosek w e-Kadry [S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S4",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym"
+   },
+   {
+    "source_id": "S3",
+    "quote": "wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": true,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12514,
+  "output_tokens": 1056,
+  "cost_usd": 0.0515991,
+  "latency_s": 9.45861337496899
+ },
+ "response": {
+  "question_id": "Q165",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Dokumenty podają różne terminy, więc HR musi potwierdzić, który obowiązuje. Procedura udzielania urlopów mówi, że wniosek w e-Kadry składa się co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S2]. Przy 5 dniach to byłoby za późno. Informator dla nowych pracowników mówi, że wniosek składa się co najmniej 3 dni robocze przed urlopem [S4]. Według tego terminu 5 dni może wystarczyć. Urlop zacząć możesz dopiero po akceptacji mistrza zmiany [S2]. Jeśli chodzi o nagłą sprawę, jest też urlop na żądanie (4 dni w roku). Zgłaszasz go telefonicznie do mistrza zmiany przed rozpoczęciem swojej zmiany i tego samego dnia zapisujesz wniosek w e-Kadry [S3].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "quote": "wniosek urlopowy złóż w e-Kadry co najmniej 3 dni robocze przed urlopem.",
+    "verified": true,
+    "label": "Informator dla nowych pracowników, § 4. Wynagrodzenie i urlop (wersja 2.1, obowiązuje od 2024-09-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": true,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "bm25": 13.988
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "bm25": 11.4257
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "bm25": 10.9389
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "bm25": 9.8244
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "bm25": 7.285
+   }
+  ],
+  "gate": false,
+  "checks": {
+   "conflict_ticket": "document owner"
+  },
+  "usage": {
+   "input_tokens": 12514,
+   "output_tokens": 1056,
+   "cost_usd": 0.0515991,
+   "model_latency_s": 9.459
+  },
+  "latency_s": 9.46,
+  "model_action": "answer"
+ }
+}

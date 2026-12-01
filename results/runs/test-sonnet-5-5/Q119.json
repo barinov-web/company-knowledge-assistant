@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Urlopu na żądanie masz 4 dni w każdym roku kalendarzowym. [S1] Te dni wchodzą w skład Twojego urlopu wypoczynkowego, nie są dodatkowe. [S1] Limit 4 dni jest łączny u wszystkich pracodawców w danym roku. Jeśli zmieniłeś pracę, powiedz Działowi Kadr i Płac, ile dni już wykorzystałeś. [S1] Ile dni zostało Ci dokładnie, sprawdzisz w e-Kadry: „Moje urlopy\". [S2]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym (art. 167² Kodeksu pracy). Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wymiar 4 dni jest łączny u wszystkich pracodawców w danym roku kalendarzowym (art. 167³ Kodeksu pracy)."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\"."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12733,
+  "output_tokens": 621,
+  "cost_usd": 0.048125100000000004,
+  "latency_s": 6.456667457998265
+ },
+ "response": {
+  "question_id": "Q119",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Urlopu na żądanie masz 4 dni w każdym roku kalendarzowym. [S1] Te dni wchodzą w skład Twojego urlopu wypoczynkowego, nie są dodatkowe. [S1] Limit 4 dni jest łączny u wszystkich pracodawców w danym roku. Jeśli zmieniłeś pracę, powiedz Działowi Kadr i Płac, ile dni już wykorzystałeś. [S1] Ile dni zostało Ci dokładnie, sprawdzisz w e-Kadry: „Moje urlopy\". [S2]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym (art. 167² Kodeksu pracy). Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Wymiar 4 dni jest łączny u wszystkich pracodawców w danym roku kalendarzowym (art. 167³ Kodeksu pracy).",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.6807
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.6146
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5999
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.5912
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.5722
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12733,
+   "output_tokens": 621,
+   "cost_usd": 0.048125100000000004,
+   "model_latency_s": 6.457
+  },
+  "latency_s": 6.459,
+  "model_action": "answer"
+ }
+}

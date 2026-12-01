@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 4 covers the timing but its quote leaves out the phone call to the shift supervisor; that detail is still in S1."
+ },
+ "usage": {
+  "input_tokens": 12307,
+  "output_tokens": 597,
+  "cost_usd": 0.1008252,
+  "latency_s": 6.346324916987214
+ }
+}

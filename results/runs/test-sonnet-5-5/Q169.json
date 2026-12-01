@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Копії документів про побут (дозвіл на проживання тощо) компанія зберігає весь час, поки іноземець працює [S1]. Після завершення роботи дані й документи зберігають додатково до 2 років від кінця календарного року, в якому роботу закінчено [S1]. Після цього строку документи безпечно знищують [S1]. Копії зберігаються в особових справах, а не в таблиці CUDZ-01 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Kopie dokumentów pobytowych spółka przechowuje przez cały okres wykonywania pracy przez cudzoziemca (art. 4 ust. 4)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "czyli do 2 lat od końca roku kalendarzowego, w którym zakończono pracę. Po tym okresie dokumenty niszczy się w sposób bezpieczny."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Kopie dokumentów przechowuje się w aktach osobowych, a nie w arkuszu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 14243,
+  "output_tokens": 522,
+  "cost_usd": 0.053175099999999996,
+  "latency_s": 4.518648500030395
+ },
+ "response": {
+  "question_id": "Q169",
+  "role": "hr",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Копії документів про побут (дозвіл на проживання тощо) компанія зберігає весь час, поки іноземець працює [S1]. Після завершення роботи дані й документи зберігають додатково до 2 років від кінця календарного року, в якому роботу закінчено [S1]. Після цього строку документи безпечно знищують [S1]. Копії зберігаються в особових справах, а не в таблиці CUDZ-01 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "quote": "Kopie dokumentów pobytowych spółka przechowuje przez cały okres wykonywania pracy przez cudzoziemca (art. 4 ust. 4).",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 5. Obowiązki pracodawcy przed rozpoczęciem pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "quote": "czyli do 2 lat od końca roku kalendarzowego, w którym zakończono pracę. Po tym okresie dokumenty niszczy się w sposób bezpieczny.",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 5. Obowiązki pracodawcy przed rozpoczęciem pracy (wersja 3.0, obowiązuje od 2026-03-05)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-CUDZ@3.0#8",
+    "quote": "Kopie dokumentów przechowuje się w aktach osobowych, a nie w arkuszu.",
+    "verified": true,
+    "label": "Legalizacja zatrudnienia cudzoziemców, § 8. Rejestr CUDZ-01 i alert 60 dni (wersja 3.0, obowiązuje od 2026-03-05)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-CUDZ@3.0#5",
+    "dense": 0.604
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#8",
+    "dense": 0.5893
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#1",
+    "dense": 0.5602
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#3",
+    "dense": 0.5524
+   },
+   {
+    "chunk_id": "PROC-CUDZ@3.0#6",
+    "dense": 0.5491
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 14243,
+   "output_tokens": 522,
+   "cost_usd": 0.053175099999999996,
+   "model_latency_s": 4.519
+  },
+  "latency_s": 4.52,
+  "model_action": "answer"
+ }
+}

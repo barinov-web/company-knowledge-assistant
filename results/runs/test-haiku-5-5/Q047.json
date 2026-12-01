@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o firmowym pikniku dla pracowników i rodzin w tym roku. Możesz zapytać o to dział HR, który przekaże termin.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention a company picnic or its date for this year."
+ },
+ "usage": {
+  "input_tokens": 12645,
+  "output_tokens": 430,
+  "cost_usd": 0.0023047099999999997,
+  "latency_s": 3.596399834030308
+ },
+ "response": {
+  "question_id": "Q047",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy informacji o firmowym pikniku dla pracowników i rodzin w tym roku. Możesz zapytać o to dział HR, który przekaże termin.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not mention a company picnic or its date for this year.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention a company picnic or its date for this year.",
+  "retrieved": [
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.4799
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.4688
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.4624
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.4609
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.458
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12645,
+   "output_tokens": 430,
+   "cost_usd": 0.0023047099999999997,
+   "model_latency_s": 3.596
+  },
+  "latency_s": 3.598,
+  "model_action": "abstain"
+ }
+}

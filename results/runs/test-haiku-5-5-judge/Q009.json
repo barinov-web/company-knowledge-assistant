@@ -1,0 +1,49 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "All required facts are present (30 days, MedPunkt, Dział Kadr i Płac); the answer leaves out that the company pays for the exam, but this is not a required fact."
+ },
+ "usage": {
+  "input_tokens": 13007,
+  "output_tokens": 1124,
+  "cost_usd": 0.11696519999999999,
+  "latency_s": 10.230261625023559
+ }
+}

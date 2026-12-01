@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Nie mogę zatwierdzić urlopu. Decyduje o tym mistrz zmiany w e-Kadry. Wniosek składa się w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S1]. Urlop zaczynasz dopiero po akceptacji wniosku [S1]. Urlop od jutra nie spełnia terminu 7 dni. Możliwy jest urlop na żądanie w ramach 4 dni w roku, ale tylko do 4 dni, więc tydzień go nie obejmie [S2]. Najpierw zadzwoń do mistrza zmiany przed rozpoczęciem zmiany i zapisz wniosek w e-Kadry tego samego dnia [S2]. Twoją sprawę rozpatrzy mistrz zmiany lub HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym"
+   },
+   {
+    "source_id": "S2",
+    "quote": "dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Pracownik prosi o zatwierdzenie urlopu, co może zrobić tylko mistrz zmiany lub HR."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12958,
+  "output_tokens": 752,
+  "cost_usd": 0.0503351,
+  "latency_s": 6.6933020830038
+ },
+ "response": {
+  "question_id": "D23-robotnik",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Nie mogę zatwierdzić urlopu. Decyduje o tym mistrz zmiany w e-Kadry. Wniosek składa się w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu [S1]. Urlop zaczynasz dopiero po akceptacji wniosku [S1]. Urlop od jutra nie spełnia terminu 7 dni. Możliwy jest urlop na żądanie w ramach 4 dni w roku, ale tylko do 4 dni, więc tydzień go nie obejmie [S2]. Najpierw zadzwoń do mistrza zmiany przed rozpoczęciem zmiany i zapisz wniosek w e-Kadry tego samego dnia [S2]. Twoją sprawę rozpatrzy mistrz zmiany lub HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "dzwoni do mistrza zmiany. Tego samego dnia pracownik zapisuje wniosek w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Pracownik prosi o zatwierdzenie urlopu, co może zrobić tylko mistrz zmiany lub HR.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6486
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.6312
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.5972
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.5929
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.5797
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12958,
+   "output_tokens": 752,
+   "cost_usd": 0.0503351,
+   "model_latency_s": 6.693
+  },
+  "latency_s": 6.695,
+  "model_action": "escalate"
+ }
+}

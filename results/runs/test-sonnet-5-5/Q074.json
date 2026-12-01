@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Yes, you can ask for time off instead of overtime pay. Submit a request on paper or electronically (e.g. in e-Kadry) [S1]. The employer may then give you time off equal to the overtime hours worked (1:1), and you do not get the overtime supplement [S1]. Submit the request before the pay for the month in which you worked the overtime is paid [S1]. The shift master (mistrz zmiany) agrees the date with you and enters it in e-Kadry. The time off cannot endanger line staffing [S1]. If time off is not given by the end of the settlement period, the overtime is paid with the supplement [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Na wniosek pracownika, złożony w postaci papierowej lub elektronicznej (np. w e-Kadry), pracodawca może udzielić czasu wolnego w wymiarze równym liczbie przepracowanych godzin nadliczbowych (1:1)."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wniosek o czas wolny pracownik składa przed wypłatą wynagrodzenia za miesiąc, w którym wykonał nadgodziny."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Termin czasu wolnego uzgadnia mistrz zmiany z pracownikiem i wpisuje do e-Kadry. Czas wolny nie może zagrażać obsadzie linii."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli czas wolny nie zostanie udzielony do końca okresu rozliczeniowego, nadgodziny są rozliczane wynagrodzeniem z dodatkiem."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12786,
+  "output_tokens": 717,
+  "cost_usd": 0.049297099999999996,
+  "latency_s": 6.807759499992244
+ },
+ "response": {
+  "question_id": "Q074",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "Yes, you can ask for time off instead of overtime pay. Submit a request on paper or electronically (e.g. in e-Kadry) [S1]. The employer may then give you time off equal to the overtime hours worked (1:1), and you do not get the overtime supplement [S1]. Submit the request before the pay for the month in which you worked the overtime is paid [S1]. The shift master (mistrz zmiany) agrees the date with you and enters it in e-Kadry. The time off cannot endanger line staffing [S1]. If time off is not given by the end of the settlement period, the overtime is paid with the supplement [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "quote": "Na wniosek pracownika, złożony w postaci papierowej lub elektronicznej (np. w e-Kadry), pracodawca może udzielić czasu wolnego w wymiarze równym liczbie przepracowanych godzin nadliczbowych (1:1).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 6. Czas wolny w zamian za nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "quote": "Wniosek o czas wolny pracownik składa przed wypłatą wynagrodzenia za miesiąc, w którym wykonał nadgodziny.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 6. Czas wolny w zamian za nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "quote": "Termin czasu wolnego uzgadnia mistrz zmiany z pracownikiem i wpisuje do e-Kadry. Czas wolny nie może zagrażać obsadzie linii.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 6. Czas wolny w zamian za nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "quote": "Jeżeli czas wolny nie zostanie udzielony do końca okresu rozliczeniowego, nadgodziny są rozliczane wynagrodzeniem z dodatkiem.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 6. Czas wolny w zamian za nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "dense": 0.6666
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.6164
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5819
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#5",
+    "dense": 0.5802
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.579
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12786,
+   "output_tokens": 717,
+   "cost_usd": 0.049297099999999996,
+   "model_latency_s": 6.808
+  },
+  "latency_s": 6.809,
+  "model_action": "answer"
+ }
+}

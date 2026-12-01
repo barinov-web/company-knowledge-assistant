@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citations 3 and 4 quote only part of their sentences: MedPunkt and the shift-schedule point come from S1 but are not in the quoted text."
+ },
+ "usage": {
+  "input_tokens": 12458,
+  "output_tokens": 685,
+  "cost_usd": 0.1037932,
+  "latency_s": 7.225443709001411
+ }
+}

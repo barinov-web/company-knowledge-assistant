@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Krzyczenie i wyzywanie przy wszystkich to zachowanie dotyczące Twojej godności. Według instrukcji, gdy konflikt trwa lub dotyczy takich zachowań, sprawę przekazuje się do Działu Kadr i Płac [S1]. Stosuje się wtedy przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji [S1]. Zgłoś sprawę do Działu Kadr i Płac. Warto zapisać fakty: datę, godzinę, miejsce i świadków. HR zajmie się Twoim przypadkiem.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli konflikt trwa lub dotyczy zachowań związanych z godnością pracownika, przekaż sprawę do Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Stosuj przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji."
+   }
+  ],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyczenie i wyzywanie przez przełożonego, co może być mobbingiem i wymaga obsługi przez HR."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13094,
+  "output_tokens": 593,
+  "cost_usd": 0.0492891,
+  "latency_s": 4.9055077089578845
+ },
+ "response": {
+  "question_id": "D22-mistrz",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "Krzyczenie i wyzywanie przy wszystkich to zachowanie dotyczące Twojej godności. Według instrukcji, gdy konflikt trwa lub dotyczy takich zachowań, sprawę przekazuje się do Działu Kadr i Płac [S1]. Stosuje się wtedy przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji [S1]. Zgłoś sprawę do Działu Kadr i Płac. Warto zapisać fakty: datę, godzinę, miejsce i świadków. HR zajmie się Twoim przypadkiem.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#7",
+    "quote": "Jeżeli konflikt trwa lub dotyczy zachowań związanych z godnością pracownika, przekaż sprawę do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 7. Konflikty, incydenty i eskalacja (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#7",
+    "quote": "Stosuj przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 7. Konflikty, incydenty i eskalacja (wersja 1.3, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyczenie i wyzywanie przez przełożonego, co może być mobbingiem i wymaga obsługi przez HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#7",
+    "dense": 0.4846
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.4726
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#8",
+    "dense": 0.451
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.4443
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#3",
+    "dense": 0.4382
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13094,
+   "output_tokens": 593,
+   "cost_usd": 0.0492891,
+   "model_latency_s": 4.906
+  },
+  "latency_s": 4.907,
+  "model_action": "escalate"
+ }
+}

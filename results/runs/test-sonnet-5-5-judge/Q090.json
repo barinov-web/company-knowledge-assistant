@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Small paraphrase: S1 lets the employee ask BHP about the status of the accident proceedings, and the answer says 'the accident procedure'; this is close enough and causes no factual error."
+ },
+ "usage": {
+  "input_tokens": 12703,
+  "output_tokens": 459,
+  "cost_usd": 0.10123320000000001,
+  "latency_s": 5.527597083011642
+ }
+}

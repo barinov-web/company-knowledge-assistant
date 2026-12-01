@@ -1,0 +1,27 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": false,
+  "unsupported_claims": [
+   "Advice to bring proof of the bus breakdown is not in the passages"
+  ],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Correct hand-over to HR or the foreman, but the advice to bring proof of the bus breakdown has no support in the passages."
+ },
+ "usage": {
+  "input_tokens": 11860,
+  "output_tokens": 709,
+  "cost_usd": 0.0994892,
+  "latency_s": 8.17687891703099
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Small gap only: the answer does not say this leave is not taken from annual leave (S3 point 5)."
+ },
+ "usage": {
+  "input_tokens": 12955,
+  "output_tokens": 552,
+  "cost_usd": 0.1051092,
+  "latency_s": 6.1073743749875575
+ }
+}

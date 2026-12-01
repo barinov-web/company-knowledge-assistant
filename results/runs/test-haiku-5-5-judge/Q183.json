@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": false,
+  "notes": "The facts and citations are right, but the question is in Polish and the answer is in English."
+ },
+ "usage": {
+  "input_tokens": 11567,
+  "output_tokens": 441,
+  "cost_usd": 0.0917852,
+  "latency_s": 5.503144208982121
+ }
+}

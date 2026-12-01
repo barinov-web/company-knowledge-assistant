@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Both required facts are present (UDT and 10 km/h), but the answer leaves out that the company pays for renewing the UDT qualifications (S3 §8.4), which the reference mentions."
+ },
+ "usage": {
+  "input_tokens": 11832,
+  "output_tokens": 634,
+  "cost_usd": 0.0977652,
+  "latency_s": 6.617016041011084
+ }
+}

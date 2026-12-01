@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The answer correctly sends the case to HR but never says it may be harassment or discrimination, which the reference answer includes."
+ },
+ "usage": {
+  "input_tokens": 10160,
+  "output_tokens": 511,
+  "cost_usd": 0.08192920000000001,
+  "latency_s": 6.3890852080076
+ }
+}

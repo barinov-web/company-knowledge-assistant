@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "The answer says the documents have nothing on this and hands the case to HR (Dział Kadr i Płac), as the reference expects; it does not name the HR partner for Ukrainian-speaking staff."
+ },
+ "usage": {
+  "input_tokens": 12438,
+  "output_tokens": 318,
+  "cost_usd": 0.0962932,
+  "latency_s": 4.216952125017997
+ }
+}

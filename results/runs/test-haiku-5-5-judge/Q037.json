@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer never says that technikum, counted as up to 5 years, plus 7 years of work would likely reach 10+ years and 26 days; it leaves that open."
+ },
+ "usage": {
+  "input_tokens": 12859,
+  "output_tokens": 658,
+  "cost_usd": 0.1064612,
+  "latency_s": 6.839460332994349
+ }
+}

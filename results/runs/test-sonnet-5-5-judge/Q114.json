@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Correctly hands over to HR but omits that the exam is mandatory and that without a valid certificate the employee may not work; the S2 advice about warning the foreman concerns work absence, not the exam."
+ },
+ "usage": {
+  "input_tokens": 12542,
+  "output_tokens": 532,
+  "cost_usd": 0.1014052,
+  "latency_s": 5.81149762502173
+ }
+}

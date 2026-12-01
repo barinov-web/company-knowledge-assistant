@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Не запускайте пресу. Самостійно ремонтувати захист або обходити його не можна [S1]. Що зробити:\n1. Не запускайте пресу. Поставте на неї табличку «Nie używać» (Не використовувати) [S1].\n2. Одразу скажіть мастеру зміни (mistrz zmiany) [S1].\n3. Зупиніть лінію, якщо вона працює [S5].\n4. Мастер повідомляє Службу BHP (внутрішній номер 300). Також зареєструйте проблему в e-Kadry у розділі «Zgłoś zagrożenie» [S5].\nДжерела не пояснюють, хто саме ремонтує захист і чи можна його зняти. Питання передайте мастеру зміни.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli którekolwiek zabezpieczenie nie działa, operator nie uruchamia prasy, oznacza ją tabliczką „Nie używać\" i natychmiast informuje mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zabezpieczenia nie wolno naprawiać samodzielnie ani omijać."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Operator zatrzymuje linię i woła mistrza zmiany, gdy"
+   },
+   {
+    "source_id": "S5",
+    "quote": "Mistrz informuje Służbę BHP (wewnętrzny 300)."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Każde zatrzymanie z powodu niesprawności zabezpieczeń zgłasza się w e-Kadry w zakładce „Zgłoś zagrożenie\"."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "none"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say who repairs the guard or whether it may be removed for repair."
+ },
+ "usage": {
+  "input_tokens": 13345,
+  "output_tokens": 2426,
+  "cost_usd": 0.0034427100000000003,
+  "latency_s": 11.559763957979158
+ },
+ "response": {
+  "question_id": "Q073",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Не запускайте пресу. Самостійно ремонтувати захист або обходити його не можна [S1]. Що зробити:\n1. Не запускайте пресу. Поставте на неї табличку «Nie używać» (Не використовувати) [S1].\n2. Одразу скажіть мастеру зміни (mistrz zmiany) [S1].\n3. Зупиніть лінію, якщо вона працює [S5].\n4. Мастер повідомляє Службу BHP (внутрішній номер 300). Також зареєструйте проблему в e-Kadry у розділі «Zgłoś zagrożenie» [S5].\nДжерела не пояснюють, хто саме ремонтує захист і чи можна його зняти. Питання передайте мастеру зміни.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "quote": "Jeżeli którekolwiek zabezpieczenie nie działa, operator nie uruchamia prasy, oznacza ją tabliczką „Nie używać\" i natychmiast informuje mistrza zmiany.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 2. Kontrola przed rozpoczęciem pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "quote": "Zabezpieczenia nie wolno naprawiać samodzielnie ani omijać.",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 2. Kontrola przed rozpoczęciem pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Operator zatrzymuje linię i woła mistrza zmiany, gdy",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Mistrz informuje Służbę BHP (wewnętrzny 300).",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "quote": "Każde zatrzymanie z powodu niesprawności zabezpieczeń zgłasza się w e-Kadry w zakładce „Zgłoś zagrożenie\".",
+    "verified": true,
+    "label": "Instrukcja stanowiskowa BHP: linie prasowania P1–P6 i pakowanie, § 7. Sytuacje nieprawidłowe i zatrzymanie linii (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say who repairs the guard or whether it may be removed for repair.",
+  "retrieved": [
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "dense": 0.5928
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#3",
+    "dense": 0.5764
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#5",
+    "dense": 0.5741
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#4",
+    "dense": 0.5593
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.546
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13345,
+   "output_tokens": 2426,
+   "cost_usd": 0.0034427100000000003,
+   "model_latency_s": 11.56
+  },
+  "latency_s": 11.561,
+  "model_action": "answer"
+ }
+}

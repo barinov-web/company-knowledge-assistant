@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer never applies the rules to this employee: it does not say that technikum likely counts as 5 years, so 7 + 5 likely gives 10+ years and 26 days. It only leaves the technikum question to HR."
+ },
+ "usage": {
+  "input_tokens": 12831,
+  "output_tokens": 613,
+  "cost_usd": 0.1053372,
+  "latency_s": 6.324027459020726
+ }
+}

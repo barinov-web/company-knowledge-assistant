@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy [S1]. Harmonogram na grudzień tworzy się z uwzględnieniem tego dnia [S1]. Swój harmonogram możesz sprawdzić w e-Kadry [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dzień 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy. Harmonogram na grudzień tworzy się z jego uwzględnieniem."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Pracownik widzi swój harmonogram w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12763,
+  "output_tokens": 408,
+  "cost_usd": 0.0461151,
+  "latency_s": 3.5043918340234086
+ },
+ "response": {
+  "question_id": "Q008",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy [S1]. Harmonogram na grudzień tworzy się z uwzględnieniem tego dnia [S1]. Swój harmonogram możesz sprawdzić w e-Kadry [S4].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#6",
+    "quote": "Dzień 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy. Harmonogram na grudzień tworzy się z jego uwzględnieniem.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 6. Soboty, niedziele i święta (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-PRACY@4.0#2",
+    "quote": "Pracownik widzi swój harmonogram w e-Kadry.",
+    "verified": true,
+    "label": "Regulamin pracy, § 2. Czas pracy (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#6",
+    "dense": 0.5788
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#11",
+    "dense": 0.4918
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.4451
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.4436
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.439
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12763,
+   "output_tokens": 408,
+   "cost_usd": 0.0461151,
+   "model_latency_s": 3.504
+  },
+  "latency_s": 3.505,
+  "model_action": "answer"
+ }
+}

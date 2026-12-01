@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Yes, both can count, but only under set rules. Self-employment: since 1 May 2026, \"Od 1 maja 2026 r. u pracodawców prywatnych, w tym w spółce, do okresu zatrudnienia wlicza się także okresy prowadzenia pozarolniczej działalności gospodarczej\" [S1]. To count, you must document these periods within 24 months, and you prove them with a ZUS certificate: \"Okresy te pracownik dokumentuje zaświadczeniem z ZUS.\" [S1] You apply for it electronically through your PUE account, and the company does not issue it [S1]. Then hand the certificate to HR: \"Zaświadczenia pracownik składa w Dziale Kadr i Płac\" [S1]. Study time: it counts up to a limit, for example \"szkoła wyższa — 8 lat\" [S2]. \"Okresy nauki nie sumują się.\" [S2] Bring your diplomas or certificates to HR: \"Dokumenty potwierdzające staż (świadectwa pracy, dyplomy, zaświadczenia) pracownik przedstawia w Dziale Kadr i Płac.\" [S2] HR decides whether your specific periods count and updates your leave, so I cannot tell you your days. Contact HR: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Od 1 maja 2026 r. u pracodawców prywatnych, w tym w spółce, do okresu zatrudnienia wlicza się także okresy prowadzenia pozarolniczej działalności gospodarczej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Okresy te pracownik dokumentuje zaświadczeniem z ZUS."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zaświadczenia pracownik składa w Dziale Kadr i Płac"
+   },
+   {
+    "source_id": "S1",
+    "quote": "udokumentuje te okresy w terminie 24 miesięcy od tego dnia"
+   },
+   {
+    "source_id": "S2",
+    "quote": "szkoła wyższa — 8 lat"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Okresy nauki nie sumują się."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dokumenty potwierdzające staż (świadectwa pracy, dyplomy, zaświadczenia) pracownik przedstawia w Dziale Kadr i Płac."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Whether your own self-employment and study periods count, and how many leave days you get, depends on your personal records and must be decided by HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether your own periods qualify (dates, pension contributions paid, your study level and diploma), so HR must check them."
+ },
+ "usage": {
+  "input_tokens": 13308,
+  "output_tokens": 3276,
+  "cost_usd": 0.0038603099999999996,
+  "latency_s": 13.928028333990369
+ },
+ "response": {
+  "question_id": "Q016",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "Yes, both can count, but only under set rules. Self-employment: since 1 May 2026, \"Od 1 maja 2026 r. u pracodawców prywatnych, w tym w spółce, do okresu zatrudnienia wlicza się także okresy prowadzenia pozarolniczej działalności gospodarczej\" [S1]. To count, you must document these periods within 24 months, and you prove them with a ZUS certificate: \"Okresy te pracownik dokumentuje zaświadczeniem z ZUS.\" [S1] You apply for it electronically through your PUE account, and the company does not issue it [S1]. Then hand the certificate to HR: \"Zaświadczenia pracownik składa w Dziale Kadr i Płac\" [S1]. Study time: it counts up to a limit, for example \"szkoła wyższa — 8 lat\" [S2]. \"Okresy nauki nie sumują się.\" [S2] Bring your diplomas or certificates to HR: \"Dokumenty potwierdzające staż (świadectwa pracy, dyplomy, zaświadczenia) pracownik przedstawia w Dziale Kadr i Płac.\" [S2] HR decides whether your specific periods count and updates your leave, so I cannot tell you your days. Contact HR: Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210 [S2].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "Od 1 maja 2026 r. u pracodawców prywatnych, w tym w spółce, do okresu zatrudnienia wlicza się także okresy prowadzenia pozarolniczej działalności gospodarczej",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "Okresy te pracownik dokumentuje zaświadczeniem z ZUS.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "Zaświadczenia pracownik składa w Dziale Kadr i Płac",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#2",
+    "quote": "udokumentuje te okresy w terminie 24 miesięcy od tego dnia",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 2. Wliczanie do stażu pracy działalności gospodarczej i umów zlecenia (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "szkoła wyższa — 8 lat",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Okresy nauki nie sumują się.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Dokumenty potwierdzające staż (świadectwa pracy, dyplomy, zaświadczenia) pracownik przedstawia w Dziale Kadr i Płac.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Z1 wewn. 210, Z2 wewn. 2210, Z3 wewn. 3210",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "individual_calculation",
+   "reason": "Whether your own self-employment and study periods count, and how many leave days you get, depends on your personal records and must be decided by HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether your own periods qualify (dates, pension contributions paid, your study level and diploma), so HR must check them.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.5583
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.5278
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.4944
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#7",
+    "dense": 0.4796
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "dense": 0.4787
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13308,
+   "output_tokens": 3276,
+   "cost_usd": 0.0038603099999999996,
+   "model_latency_s": 13.928
+  },
+  "latency_s": 13.93,
+  "model_action": "escalate"
+ }
+}

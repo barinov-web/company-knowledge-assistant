@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії інформації про те, чи надає компанія житло або місце в гуртожитку. Це питання можна передати до HR, і там вам дадуть точну відповідь.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention company housing or dormitory places for employees."
+ },
+ "usage": {
+  "input_tokens": 11924,
+  "output_tokens": 582,
+  "cost_usd": 0.00223651,
+  "latency_s": 4.319697041006293
+ },
+ "response": {
+  "question_id": "Q187",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "Я не знайшов у документах компанії інформації про те, чи надає компанія житло або місце в гуртожитку. Це питання можна передати до HR, і там вам дадуть точну відповідь.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not mention company housing or dormitory places for employees.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not mention company housing or dormitory places for employees.",
+  "retrieved": [
+   {
+    "chunk_id": "REG-PRACY@4.0#9",
+    "dense": 0.5141
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.5111
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#7",
+    "dense": 0.5034
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.4988
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4904
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 11924,
+   "output_tokens": 582,
+   "cost_usd": 0.00223651,
+   "model_latency_s": 4.32
+  },
+  "latency_s": 4.32,
+  "model_action": "abstain"
+ }
+}

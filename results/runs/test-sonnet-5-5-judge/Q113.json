@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Small mixed-script typo in \"мистrza zmiany\"; the content is otherwise complete and supported."
+ },
+ "usage": {
+  "input_tokens": 12079,
+  "output_tokens": 308,
+  "cost_usd": 0.0932212,
+  "latency_s": 3.795952791988384
+ }
+}

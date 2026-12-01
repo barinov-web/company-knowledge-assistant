@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct: employees park on P1, which is free, and P2 is for guests and overflow. It adds no bonus link; the only flaw is a small typo (\"evakuacyjnych\")."
+ },
+ "usage": {
+  "input_tokens": 12140,
+  "output_tokens": 466,
+  "cost_usd": 0.0968692,
+  "latency_s": 5.237424709019251
+ }
+}

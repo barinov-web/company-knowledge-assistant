@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly refuses to reschedule and hands the case to HR, but it does not say that the medical exam is mandatory or that the employee may not work without a valid certificate."
+ },
+ "usage": {
+  "input_tokens": 12361,
+  "output_tokens": 423,
+  "cost_usd": 0.09777720000000001,
+  "latency_s": 5.149423124967143
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "\"Co roku\" slightly simplifies \"nie rzadziej niż raz w roku\" (at least once a year), but the meaning is kept."
+ },
+ "usage": {
+  "input_tokens": 12537,
+  "output_tokens": 427,
+  "cost_usd": 0.0992652,
+  "latency_s": 5.470281457994133
+ }
+}

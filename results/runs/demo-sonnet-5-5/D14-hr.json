@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Connect your phone to the network \"Wrzosmet-Gość\". [S1] It works only in the staff rooms (pomieszczenia socjalne) at each plant, not on the production halls. [S1] The password changes every month. The current password is on the notice board in the staff room. [S1] This network gives internet access on your private phone, but not access to company systems such as SAP. [S1] Never connect private devices to the production network. [S1]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Sieć Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\". Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Hasło do sieci zmieniamy co miesiąc. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Nie masz przez nią dostępu do systemów firmowych, takich jak SAP czy e-Kadry w wersji firmowej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Prywatnych urządzeń nie wolno podłączać do sieci produkcyjnej."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12004,
+  "output_tokens": 585,
+  "cost_usd": 0.0448491,
+  "latency_s": 4.345943874970544
+ },
+ "response": {
+  "question_id": "D14-hr",
+  "role": "hr",
+  "language": "en",
+  "action": "answer",
+  "answer": "Connect your phone to the network \"Wrzosmet-Gość\". [S1] It works only in the staff rooms (pomieszczenia socjalne) at each plant, not on the production halls. [S1] The password changes every month. The current password is on the notice board in the staff room. [S1] This network gives internet access on your private phone, but not access to company systems such as SAP. [S1] Never connect private devices to the production network. [S1]",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Sieć Wi-Fi dla gości nazywa się \"Wrzosmet-Gość\". Działa w pomieszczeniach socjalnych w każdym zakładzie, nie na halach produkcyjnych.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Hasło do sieci zmieniamy co miesiąc. Aktualne hasło wisi na tablicy ogłoszeń w pomieszczeniu socjalnym.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Nie masz przez nią dostępu do systemów firmowych, takich jak SAP czy e-Kadry w wersji firmowej.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "quote": "Prywatnych urządzeń nie wolno podłączać do sieci produkcyjnej.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 1. Jak połączyć się z Wi-Fi dla gości? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-IT@2026-05#1",
+    "dense": 0.6798
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#6",
+    "dense": 0.572
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#10",
+    "dense": 0.4808
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#5",
+    "dense": 0.4784
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#5",
+    "dense": 0.4592
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12004,
+   "output_tokens": 585,
+   "cost_usd": 0.0448491,
+   "model_latency_s": 4.346
+  },
+  "latency_s": 4.347,
+  "model_action": "answer"
+ }
+}

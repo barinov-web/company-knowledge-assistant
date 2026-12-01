@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Співчуваю вам через втрату батька. Вам належить 2 дні оплачуваного звільнення від роботи за смерть і похорон батька [S3]. За цей час ви зберігаєте зарплату [S3]. Ці дні не входять до норми відпустки [S3]. Як це оформити:\n1. Подайте заяву в e-Kadry, у вкладці «Zgłoś nieobecność», тип: zwolnienie okolicznościowe. Зробіть це найпізніше на другий день відсутності [S3].\n2. Якщо про це відомо заздалегідь, попередьте мастера зміни [S3].\n3. Після повернення на роботу принесіть документ до Działu Kadr i Płac, наприклад відпис aktu zgonu [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Za czas zwolnienia pracownik zachowuje wynagrodzenie."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zwolnienie okolicznościowe nie wchodzi w skład wymiaru urlopu wypoczynkowego."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Dokument potwierdzający okoliczność (np. odpis aktu małżeństwa, odpis aktu urodzenia dziecka, odpis aktu zgonu"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13284,
+  "output_tokens": 1916,
+  "cost_usd": 0.00317551,
+  "latency_s": 9.676927791035268
+ },
+ "response": {
+  "question_id": "Q048",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "answer",
+  "answer": "Співчуваю вам через втрату батька. Вам належить 2 дні оплачуваного звільнення від роботи за смерть і похорон батька [S3]. За цей час ви зберігаєте зарплату [S3]. Ці дні не входять до норми відпустки [S3]. Як це оформити:\n1. Подайте заяву в e-Kadry, у вкладці «Zgłoś nieobecność», тип: zwolnienie okolicznościowe. Зробіть це найпізніше на другий день відсутності [S3].\n2. Якщо про це відомо заздалегідь, попередьте мастера зміни [S3].\n3. Після повернення на роботу принесіть документ до Działu Kadr i Płac, наприклад відпис aktu zgonu [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Za czas zwolnienia pracownik zachowuje wynagrodzenie.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Zwolnienie okolicznościowe nie wchodzi w skład wymiaru urlopu wypoczynkowego.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Dokument potwierdzający okoliczność (np. odpis aktu małżeństwa, odpis aktu urodzenia dziecka, odpis aktu zgonu",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5546
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.5494
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.5364
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "dense": 0.5291
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5187
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13284,
+   "output_tokens": 1916,
+   "cost_usd": 0.00317551,
+   "model_latency_s": 9.677
+  },
+  "latency_s": 9.679,
+  "model_action": "answer"
+ }
+}

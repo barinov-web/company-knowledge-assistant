@@ -1,0 +1,123 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie. Pracownica w ciąży nie może pracować w porze nocnej ani w godzinach nadliczbowych. Mistrz zmiany nie przydziela jej zmiany III [S1]. Zakaz jest bezwzględny, więc zgoda pracownicy nic nie zmienia [S2]. Porą nocną w spółce jest czas od 22:00 do 6:00 i obejmuje ona całą zmianę III [S4]. Ciążę zgłaszasz do Działu Kadr i Płac zaraz po uzyskaniu zaświadczenia. HR informuje mistrza, że jesteś wyłączona ze zmiany III, bez szczegółów medycznych [S1]. Jeśli już pracujesz w nocy do chwili zgłoszenia, spółka zmienia harmonogram. Gdy to niemożliwe, przenosi do innej pracy lub zwalnia z obowiązku świadczenia pracy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej ani w godzinach nadliczbowych (art. 178 § 1 Kodeksu pracy). Mistrz zmiany nie przydziela jej zmiany III."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zakaz jest bezwzględny: nie wpływa na niego zgoda pracownicy (art. 178 § 1 Kodeksu pracy)."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Obejmuje ona w całości zmianę III."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia."
+   },
+   {
+    "source_id": "S1",
+    "quote": "spółka zmienia jej harmonogram, a gdy nie jest to możliwe, przenosi ją do innej pracy lub zwalnia z obowiązku świadczenia pracy zgodnie z przepisami."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12660,
+  "output_tokens": 881,
+  "cost_usd": 0.0504331,
+  "latency_s": 6.095091500028502
+ },
+ "response": {
+  "question_id": "Q002",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie. Pracownica w ciąży nie może pracować w porze nocnej ani w godzinach nadliczbowych. Mistrz zmiany nie przydziela jej zmiany III [S1]. Zakaz jest bezwzględny, więc zgoda pracownicy nic nie zmienia [S2]. Porą nocną w spółce jest czas od 22:00 do 6:00 i obejmuje ona całą zmianę III [S4]. Ciążę zgłaszasz do Działu Kadr i Płac zaraz po uzyskaniu zaświadczenia. HR informuje mistrza, że jesteś wyłączona ze zmiany III, bez szczegółów medycznych [S1]. Jeśli już pracujesz w nocy do chwili zgłoszenia, spółka zmienia harmonogram. Gdy to niemożliwe, przenosi do innej pracy lub zwalnia z obowiązku świadczenia pracy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica w ciąży nie może być zatrudniana w porze nocnej ani w godzinach nadliczbowych (art. 178 § 1 Kodeksu pracy). Mistrz zmiany nie przydziela jej zmiany III.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "quote": "Zakaz jest bezwzględny: nie wpływa na niego zgoda pracownicy (art. 178 § 1 Kodeksu pracy).",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 7. Kto nie może pracować w nadgodzinach (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "REG-WYN@2.0#6",
+    "quote": "Porą nocną w spółce jest czas od 22:00 do 6:00. Obejmuje ona w całości zmianę III.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 6. Dodatek za pracę w nocy (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "Pracownica zgłasza ciążę do Działu Kadr i Płac niezwłocznie po uzyskaniu zaświadczenia.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#8",
+    "quote": "spółka zmienia jej harmonogram, a gdy nie jest to możliwe, przenosi ją do innej pracy lub zwalnia z obowiązku świadczenia pracy zgodnie z przepisami.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 8. Praca w nocy a ciąża i opieka nad dzieckiem (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#8",
+    "dense": 0.7388
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "dense": 0.6823
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5477
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#6",
+    "dense": 0.5458
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#2",
+    "dense": 0.539
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12660,
+   "output_tokens": 881,
+   "cost_usd": 0.0504331,
+   "model_latency_s": 6.095
+  },
+  "latency_s": 6.097,
+  "model_action": "answer"
+ }
+}

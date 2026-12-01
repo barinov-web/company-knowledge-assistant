@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer gives both periods and the safer 60-day choice, but it sends the employee to HR instead of Helpdesk IT (ext. 500), which the passages name for IT and password matters."
+ },
+ "usage": {
+  "input_tokens": 11611,
+  "output_tokens": 481,
+  "cost_usd": 0.0929372,
+  "latency_s": 5.464960749959573
+ }
+}

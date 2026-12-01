@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy miesięcznego limitu nadgodzin na jedną osobę. Mogę podać tylko pokrewne zasady. Szczegółowe limity miesięczne określa Instrukcja dla mistrzów zmiany [S1]. Mistrz może polecić do 2 godzin nadliczbowych na zmianę, a więcej wymaga zgody kierownika działu [S1]. Limit roczny wynosi 150 godzin na pracownika w roku kalendarzowym [S2]. Pytanie o limit miesięczny można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Szczegółowe limity miesięczne na pracownika i sposób zatwierdzania w e-Kadry określa Instrukcja dla mistrzów zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany może polecić pracownikowi pracę w godzinach nadliczbowych w wymiarze do 2 godzin na zmianę."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Limit godzin nadliczbowych na jednego pracownika wynosi 150 godzin w roku kalendarzowym"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The monthly per-employee overtime limit is not stated; it is in the Instrukcja dla mistrzów zmiany, which is not available."
+ },
+ "usage": {
+  "input_tokens": 12518,
+  "output_tokens": 869,
+  "cost_usd": 0.0497451,
+  "latency_s": 6.725873417046387
+ },
+ "response": {
+  "question_id": "D19-robotnik",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy miesięcznego limitu nadgodzin na jedną osobę. Mogę podać tylko pokrewne zasady. Szczegółowe limity miesięczne określa Instrukcja dla mistrzów zmiany [S1]. Mistrz może polecić do 2 godzin nadliczbowych na zmianę, a więcej wymaga zgody kierownika działu [S1]. Limit roczny wynosi 150 godzin na pracownika w roku kalendarzowym [S2]. Pytanie o limit miesięczny można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Szczegółowe limity miesięczne na pracownika i sposób zatwierdzania w e-Kadry określa Instrukcja dla mistrzów zmiany.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Mistrz zmiany może polecić pracownikowi pracę w godzinach nadliczbowych w wymiarze do 2 godzin na zmianę.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "quote": "Limit godzin nadliczbowych na jednego pracownika wynosi 150 godzin w roku kalendarzowym",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 4. Limity nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The monthly per-employee overtime limit is not stated; it is in the Instrukcja dla mistrzów zmiany, which is not available.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The monthly per-employee overtime limit is not stated; it is in the Instrukcja dla mistrzów zmiany, which is not available.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.6328
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.538
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5347
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5181
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.496
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12518,
+   "output_tokens": 869,
+   "cost_usd": 0.0497451,
+   "model_latency_s": 6.726
+  },
+  "latency_s": 6.727,
+  "model_action": "abstain"
+ }
+}

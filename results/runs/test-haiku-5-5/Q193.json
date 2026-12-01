@@ -1,0 +1,66 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy miesięcznego limitu nadgodzin, który mistrz zmiany może zlecić bez zgody kierownika. Nie znalazłem też kodu, który mistrz wpisuje wtedy w e-Kadry. Pytanie można przekazać do Działu Kadr i Płac (HR), który potwierdzi zasady.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "Brak informacji w dokumentach; pytanie można przekazać do HR."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the monthly overtime limit for a foreman's order without manager consent, nor the e-Kadry code; the referenced Instrukcja dla mistrzów zmiany is not available."
+ },
+ "usage": {
+  "input_tokens": 12434,
+  "output_tokens": 1606,
+  "cost_usd": 0.0028505099999999997,
+  "latency_s": 8.642705083009787
+ },
+ "response": {
+  "question_id": "Q193",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmy miesięcznego limitu nadgodzin, który mistrz zmiany może zlecić bez zgody kierownika. Nie znalazłem też kodu, który mistrz wpisuje wtedy w e-Kadry. Pytanie można przekazać do Działu Kadr i Płac (HR), który potwierdzi zasady.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not state the monthly overtime limit for a foreman's order without manager consent, nor the e-Kadry code; the referenced Instrukcja dla mistrzów zmiany is not available.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not state the monthly overtime limit for a foreman's order without manager consent, nor the e-Kadry code; the referenced Instrukcja dla mistrzów zmiany is not available.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.6553
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.6274
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.5969
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.5956
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "dense": 0.5787
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12434,
+   "output_tokens": 1606,
+   "cost_usd": 0.0028505099999999997,
+   "model_latency_s": 8.643
+  },
+  "latency_s": 8.644,
+  "model_action": "abstain"
+ }
+}

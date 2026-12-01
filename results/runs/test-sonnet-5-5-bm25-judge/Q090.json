@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [],
+  "language_ok": true,
+  "notes": "No passages were given, so the answer only hands the case to BHP. It leaves out the reference facts: every accident must be reported, the foreman may not discourage reporting, and BHP is ext. 300. It also says HR, then BHP."
+ },
+ "usage": {
+  "input_tokens": 9031,
+  "output_tokens": 431,
+  "cost_usd": 0.0712972,
+  "latency_s": 5.130562290956732
+ }
+}

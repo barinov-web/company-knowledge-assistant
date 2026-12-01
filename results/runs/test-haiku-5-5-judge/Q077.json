@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Minor: the conclusion that the bonus comes on the 8th leaves out the S5 rule that pay moves to the previous working day when the 8th is a day off."
+ },
+ "usage": {
+  "input_tokens": 11777,
+  "output_tokens": 723,
+  "cost_usd": 0.09910519999999999,
+  "latency_s": 7.822120250028092
+ }
+}

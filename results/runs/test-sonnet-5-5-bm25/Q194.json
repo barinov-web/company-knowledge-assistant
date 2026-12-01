@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Z ZFŚS możesz dostać pożyczkę mieszkaniową na remont lub modernizację mieszkania albo domu. Maksymalna kwota to 10 000 zł [S1]. Oprocentowanie wynosi 3% w skali roku [S1]. Pożyczkę spłacasz w ciągu 36 miesięcy, w ratach potrącanych z wynagrodzenia za Twoją pisemną zgodą [S1]. Musisz pracować w spółce co najmniej 12 miesięcy i nie możesz mieć innej niespłaconej pożyczki z ZFŚS [S1]. Wniosek składasz w e-Kadry [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może otrzymać pożyczkę mieszkaniową na remont lub modernizację mieszkania lub domu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Maksymalna kwota pożyczki wynosi 10 000 zł."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Oprocentowanie wynosi 3% w skali roku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pożyczkę spłacasz w ciągu 36 miesięcy, w ratach potrącanych z wynagrodzenia. Potrącenie następuje za Twoją pisemną zgodą."
+   },
+   {
+    "source_id": "S1",
+    "quote": "O pożyczkę możesz się ubiegać, jeżeli jesteś zatrudniony w spółce co najmniej 12 miesięcy i nie masz innej niespłaconej pożyczki z ZFŚS."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wniosek o pożyczkę składasz w e-Kadry."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12370,
+  "output_tokens": 754,
+  "cost_usd": 0.0480031,
+  "latency_s": 6.045612582995091
+ },
+ "response": {
+  "question_id": "Q194",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Z ZFŚS możesz dostać pożyczkę mieszkaniową na remont lub modernizację mieszkania albo domu. Maksymalna kwota to 10 000 zł [S1]. Oprocentowanie wynosi 3% w skali roku [S1]. Pożyczkę spłacasz w ciągu 36 miesięcy, w ratach potrącanych z wynagrodzenia za Twoją pisemną zgodą [S1]. Musisz pracować w spółce co najmniej 12 miesięcy i nie możesz mieć innej niespłaconej pożyczki z ZFŚS [S1]. Wniosek składasz w e-Kadry [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Pracownik może otrzymać pożyczkę mieszkaniową na remont lub modernizację mieszkania lub domu.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Maksymalna kwota pożyczki wynosi 10 000 zł.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Oprocentowanie wynosi 3% w skali roku.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Pożyczkę spłacasz w ciągu 36 miesięcy, w ratach potrącanych z wynagrodzenia. Potrącenie następuje za Twoją pisemną zgodą.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "O pożyczkę możesz się ubiegać, jeżeli jesteś zatrudniony w spółce co najmniej 12 miesięcy i nie masz innej niespłaconej pożyczki z ZFŚS.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "quote": "Wniosek o pożyczkę składasz w e-Kadry.",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 5. Pożyczki mieszkaniowe (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#5",
+    "bm25": 21.9962
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#2",
+    "bm25": 8.9102
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "bm25": 5.7574
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#3",
+    "bm25": 3.6511
+   },
+   {
+    "chunk_id": "ZFSS-PPK@2026#4",
+    "bm25": 3.2978
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12370,
+   "output_tokens": 754,
+   "cost_usd": 0.0480031,
+   "model_latency_s": 6.046
+  },
+  "latency_s": 6.046,
+  "model_action": "answer"
+ }
+}

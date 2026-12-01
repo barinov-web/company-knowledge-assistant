@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy [S1]. Harmonogram na grudzień tworzy się z uwzględnieniem tego dnia [S1]. Pracę w święta dopuszcza się tylko wtedy, gdy wynika z harmonogramu [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Dzień 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy. Harmonogram na grudzień tworzy się z jego uwzględnieniem."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Praca w soboty, niedziele i święta jest dopuszczalna tylko wtedy, gdy wynika z harmonogramu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12446,
+  "output_tokens": 442,
+  "cost_usd": 0.0451871,
+  "latency_s": 5.672795250022318
+ },
+ "response": {
+  "question_id": "Q008",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy [S1]. Harmonogram na grudzień tworzy się z uwzględnieniem tego dnia [S1]. Pracę w święta dopuszcza się tylko wtedy, gdy wynika z harmonogramu [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#6",
+    "quote": "Dzień 24 grudnia (Wigilia Bożego Narodzenia) jest dniem wolnym od pracy. Harmonogram na grudzień tworzy się z jego uwzględnieniem.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 6. Soboty, niedziele i święta (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "HARM@1.4#6",
+    "quote": "Praca w soboty, niedziele i święta jest dopuszczalna tylko wtedy, gdy wynika z harmonogramu.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 6. Soboty, niedziele i święta (wersja 1.4, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#6",
+    "bm25": 10.5182
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "bm25": 3.8538
+   },
+   {
+    "chunk_id": "HARM@1.4#2",
+    "bm25": 3.7555
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#4",
+    "bm25": 3.6001
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#1",
+    "bm25": 3.5852
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12446,
+   "output_tokens": 442,
+   "cost_usd": 0.0451871,
+   "model_latency_s": 5.673
+  },
+  "latency_s": 5.674,
+  "model_action": "answer"
+ }
+}

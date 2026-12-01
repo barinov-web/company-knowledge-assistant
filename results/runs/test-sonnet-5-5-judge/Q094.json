@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Gives both 90 and 60 days and flags the conflict, but sends the employee to HR instead of Helpdesk IT (ext. 500) and does not give the safe 60-day choice."
+ },
+ "usage": {
+  "input_tokens": 11645,
+  "output_tokens": 454,
+  "cost_usd": 0.0926692,
+  "latency_s": 5.03882324998267
+ }
+}

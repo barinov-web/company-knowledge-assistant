@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "I'm sorry for your loss. For the death and funeral of your father you get 2 days of paid leave (zwolnienie okolicznościowe) [S3]. You keep your pay for that time [S3]. To report it, use e-Kadry, tab \"Zgłoś nieobecność\" (type: zwolnienie okolicznościowe), and tell your shift master (mistrz zmiany) if you know in advance [S3]. The report must be made by the second day of absence at the latest [S3]. After you return, give HR (Dział Kadr i Płac) a document confirming it, such as a death certificate (odpis aktu zgonu) or a certificate from the funeral home [S3]. This leave does not count towards your annual vacation entitlement [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki, ojczyma lub macochy,"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Za czas zwolnienia pracownik zachowuje wynagrodzenie."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Pracownik zgłasza zwolnienie okolicznościowe w e-Kadry w zakładce „Zgłoś nieobecność\" (rodzaj: zwolnienie okolicznościowe) i uprzedza mistrza zmiany, jeśli okoliczność jest znana z góry."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Dokument potwierdzający okoliczność (np. odpis aktu małżeństwa, odpis aktu urodzenia dziecka, odpis aktu zgonu, zaświadczenie z urzędu stanu cywilnego lub z zakładu pogrzebowego) pracownik dostarcza do Działu Kadr i Płac po powrocie do pracy."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zwolnienie okolicznościowe nie wchodzi w skład wymiaru urlopu wypoczynkowego."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13169,
+  "output_tokens": 906,
+  "cost_usd": 0.0527191,
+  "latency_s": 6.507070166990161
+ },
+ "response": {
+  "question_id": "Q003",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "I'm sorry for your loss. For the death and funeral of your father you get 2 days of paid leave (zwolnienie okolicznościowe) [S3]. You keep your pay for that time [S3]. To report it, use e-Kadry, tab \"Zgłoś nieobecność\" (type: zwolnienie okolicznościowe), and tell your shift master (mistrz zmiany) if you know in advance [S3]. The report must be made by the second day of absence at the latest [S3]. After you return, give HR (Dział Kadr i Płac) a document confirming it, such as a death certificate (odpis aktu zgonu) or a certificate from the funeral home [S3]. This leave does not count towards your annual vacation entitlement [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "2 dni: ślub pracownika, urodzenie się dziecka pracownika, zgon i pogrzeb małżonka, dziecka, ojca, matki, ojczyma lub macochy,",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Za czas zwolnienia pracownik zachowuje wynagrodzenie.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Pracownik zgłasza zwolnienie okolicznościowe w e-Kadry w zakładce „Zgłoś nieobecność\" (rodzaj: zwolnienie okolicznościowe) i uprzedza mistrza zmiany, jeśli okoliczność jest znana z góry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Dokument potwierdzający okoliczność (np. odpis aktu małżeństwa, odpis aktu urodzenia dziecka, odpis aktu zgonu, zaświadczenie z urzędu stanu cywilnego lub z zakładu pogrzebowego) pracownik dostarcza do Działu Kadr i Płac po powrocie do pracy.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#7",
+    "quote": "Zwolnienie okolicznościowe nie wchodzi w skład wymiaru urlopu wypoczynkowego.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 7. Zwolnienia okolicznościowe (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5796
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#4",
+    "dense": 0.5564
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#7",
+    "dense": 0.5531
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#7",
+    "dense": 0.55
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.5376
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13169,
+   "output_tokens": 906,
+   "cost_usd": 0.0527191,
+   "model_latency_s": 6.507
+  },
+  "latency_s": 6.51,
+  "model_action": "answer"
+ }
+}

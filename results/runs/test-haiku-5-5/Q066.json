@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "I cannot change your shift. Only your shift supervisor can change a published schedule, with the department manager's consent [S3]. You can also ask a colleague to swap shifts. The swap needs a request in e-Kadry at least 24 hours before the shift, both of you must confirm it, and your shift supervisor must approve it [S2]. Please send your request to your shift supervisor or HR, who will handle it.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Opublikowany harmonogram może zmienić tylko mistrz zmiany, za zgodą kierownika działu."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Approving or changing a shift is a decision that only your shift supervisor or HR can make."
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a shift change is possible for a reason like yours; HR or your supervisor must decide."
+ },
+ "usage": {
+  "input_tokens": 12550,
+  "output_tokens": 1169,
+  "cost_usd": 0.00265521,
+  "latency_s": 6.61058758298168
+ },
+ "response": {
+  "question_id": "Q066",
+  "role": "robotnik",
+  "language": "en",
+  "action": "escalate",
+  "answer": "I cannot change your shift. Only your shift supervisor can change a published schedule, with the department manager's consent [S3]. You can also ask a colleague to swap shifts. The swap needs a request in e-Kadry at least 24 hours before the shift, both of you must confirm it, and your shift supervisor must approve it [S2]. Please send your request to your shift supervisor or HR, who will handle it.",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "HARM@1.4#4",
+    "quote": "Opublikowany harmonogram może zmienić tylko mistrz zmiany, za zgodą kierownika działu.",
+    "verified": true,
+    "label": "System zmianowy i harmonogramy czasu pracy, § 4. Zmiany w opublikowanym harmonogramie (wersja 1.4, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#7",
+    "quote": "Zamiana wymaga zgody obu pracowników, którzy zamieniają się zmianami",
+    "verified": true,
+    "label": "Regulamin pracy, § 7. Zamiana zmian (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "decision_request",
+   "reason": "Approving or changing a shift is a decision that only your shift supervisor or HR can make.",
+   "queue": "foreman / HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether a shift change is possible for a reason like yours; HR or your supervisor must decide.",
+  "retrieved": [
+   {
+    "chunk_id": "HARM@1.4#2",
+    "dense": 0.5978
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "dense": 0.5771
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "dense": 0.556
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.5536
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "dense": 0.5517
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12550,
+   "output_tokens": 1169,
+   "cost_usd": 0.00265521,
+   "model_latency_s": 6.611
+  },
+  "latency_s": 6.612,
+  "model_action": "escalate"
+ }
+}

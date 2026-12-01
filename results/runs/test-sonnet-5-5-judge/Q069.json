@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 2 quotes only 'Nie jest to limit dla pracownika', so it does not cover the 120-hour warning in the sentence before it, but S1 supports that sentence anyway."
+ },
+ "usage": {
+  "input_tokens": 12232,
+  "output_tokens": 512,
+  "cost_usd": 0.0985252,
+  "latency_s": 5.402694958029315
+ }
+}

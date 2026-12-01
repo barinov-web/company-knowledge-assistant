@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer is correct, but it sends the employee to BHP (ext. 300) directly only if the foreman cannot be reached, even though this foreman is the one discouraging the report."
+ },
+ "usage": {
+  "input_tokens": 12723,
+  "output_tokens": 528,
+  "cost_usd": 0.1027732,
+  "latency_s": 5.881195249967277
+ }
+}

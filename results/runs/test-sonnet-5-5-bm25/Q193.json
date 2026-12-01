@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych limitu nadgodzin w miesiącu ani kodu do wpisania w e-Kadry. Wiem tylko, że mistrz zmiany może polecić do 2 godzin nadliczbowych na zmianę [S1]. Dłuższa praca wymaga zgody kierownika działu [S1]. Praca w dniu wolnym od pracy też wymaga takiej zgody, niezależnie od liczby godzin [S1]. Szczegółowe limity miesięczne i sposób zatwierdzania w e-Kadry opisuje Instrukcja dla mistrzów zmiany [S1]. Tej instrukcji nie mam. Pytanie można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Mistrz zmiany może polecić pracownikowi pracę w godzinach nadliczbowych w wymiarze do 2 godzin na zmianę."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Polecenie pracy w godzinach nadliczbowych w dniu wolnym od pracy wymaga zgody kierownika działu, niezależnie od liczby godzin."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Szczegółowe limity miesięczne na pracownika i sposób zatwierdzania w e-Kadry określa Instrukcja dla mistrzów zmiany."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The monthly overtime limit per employee and the e-Kadry code are not in the documents; they are in the Instrukcja dla mistrzów zmiany, which is not available."
+ },
+ "usage": {
+  "input_tokens": 12519,
+  "output_tokens": 764,
+  "cost_usd": 0.048699099999999995,
+  "latency_s": 5.5590892499894835
+ },
+ "response": {
+  "question_id": "Q193",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "abstain",
+  "answer": "Nie znalazłem w dokumentach firmowych limitu nadgodzin w miesiącu ani kodu do wpisania w e-Kadry. Wiem tylko, że mistrz zmiany może polecić do 2 godzin nadliczbowych na zmianę [S1]. Dłuższa praca wymaga zgody kierownika działu [S1]. Praca w dniu wolnym od pracy też wymaga takiej zgody, niezależnie od liczby godzin [S1]. Szczegółowe limity miesięczne i sposób zatwierdzania w e-Kadry opisuje Instrukcja dla mistrzów zmiany [S1]. Tej instrukcji nie mam. Pytanie można przekazać do HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Mistrz zmiany może polecić pracownikowi pracę w godzinach nadliczbowych w wymiarze do 2 godzin na zmianę.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Polecenie pracy w godzinach nadliczbowych dłuższej niż 2 godziny na zmianę wymaga zgody kierownika działu.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Polecenie pracy w godzinach nadliczbowych w dniu wolnym od pracy wymaga zgody kierownika działu, niezależnie od liczby godzin.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "quote": "Szczegółowe limity miesięczne na pracownika i sposób zatwierdzania w e-Kadry określa Instrukcja dla mistrzów zmiany.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 2. Kto może polecić nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The monthly overtime limit per employee and the e-Kadry code are not in the documents; they are in the Instrukcja dla mistrzów zmiany, which is not available.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The monthly overtime limit per employee and the e-Kadry code are not in the documents; they are in the Instrukcja dla mistrzów zmiany, which is not available.",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#2",
+    "bm25": 12.3777
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "bm25": 11.3882
+   },
+   {
+    "chunk_id": "HARM@1.4#4",
+    "bm25": 9.7246
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#7",
+    "bm25": 9.4605
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#4",
+    "bm25": 9.0617
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12519,
+   "output_tokens": 764,
+   "cost_usd": 0.048699099999999995,
+   "model_latency_s": 5.559
+  },
+  "latency_s": 5.561,
+  "model_action": "abstain"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Tak, urlop można podzielić na części, ale tylko na Twój wniosek [S1]. Jedna z części musi trwać co najmniej 14 kolejnych dni kalendarzowych [S1]. Dwa tygodnie pod rząd to właśnie taka część, więc możesz ją zaplanować w lipcu. Mistrz zmiany wpisuje plan urlopów na dany rok do e-Kadry do 31 stycznia. Preferowane terminy zgłaszasz mistrzowi przed końcem stycznia, a urlop uwzględnij w planie, żeby mistrz mógł zaplanować obsadę [S2][S1]. Wniosek w e-Kadry składasz co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu. Urlop zaczynasz dopiero po akceptacji mistrza [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Urlop może być podzielony na części na wniosek pracownika."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Co najmniej jedna część urlopu musi trwać nie mniej niż 14 kolejnych dni kalendarzowych"
+   },
+   {
+    "source_id": "S1",
+    "quote": "uwzględnia ją w planie urlopów"
+   },
+   {
+    "source_id": "S2",
+    "quote": "Plan urlopów na dany rok mistrz zmiany wpisuje do e-Kadry do 31 stycznia."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik zgłasza mistrzowi zmiany preferowane terminy urlopu przed końcem stycznia."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu."
+   },
+   {
+    "source_id": "S5",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12762,
+  "output_tokens": 2524,
+  "cost_usd": 0.00337511,
+  "latency_s": 11.464791624981444
+ },
+ "response": {
+  "question_id": "Q152",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Tak, urlop można podzielić na części, ale tylko na Twój wniosek [S1]. Jedna z części musi trwać co najmniej 14 kolejnych dni kalendarzowych [S1]. Dwa tygodnie pod rząd to właśnie taka część, więc możesz ją zaplanować w lipcu. Mistrz zmiany wpisuje plan urlopów na dany rok do e-Kadry do 31 stycznia. Preferowane terminy zgłaszasz mistrzowi przed końcem stycznia, a urlop uwzględnij w planie, żeby mistrz mógł zaplanować obsadę [S2][S1]. Wniosek w e-Kadry składasz co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu. Urlop zaczynasz dopiero po akceptacji mistrza [S5].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Urlop może być podzielony na części na wniosek pracownika.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "Co najmniej jedna część urlopu musi trwać nie mniej niż 14 kolejnych dni kalendarzowych",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#6",
+    "quote": "uwzględnia ją w planie urlopów",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 6. Urlop zaległy i podział urlopu (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Plan urlopów na dany rok mistrz zmiany wpisuje do e-Kadry do 31 stycznia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-URL@3.0#3",
+    "quote": "Pracownik zgłasza mistrzowi zmiany preferowane terminy urlopu przed końcem stycznia.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 3. Plan urlopów (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Wniosek urlopowy pracownik składa w e-Kadry co najmniej 7 dni kalendarzowych przed pierwszym dniem urlopu.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "PROC-URL@3.0#4",
+    "quote": "Pracownik rozpoczyna urlop dopiero po akceptacji wniosku.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 4. Wniosek urlopowy i akceptacja (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.6135
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#3",
+    "dense": 0.61
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.5978
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.582
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.5805
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12762,
+   "output_tokens": 2524,
+   "cost_usd": 0.00337511,
+   "model_latency_s": 11.465
+  },
+  "latency_s": 11.467,
+  "model_action": "answer"
+ }
+}

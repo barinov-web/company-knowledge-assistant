@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out the 100% sick-pay rate and the HR phone extensions, and it sends the commuting-accident case to BHP rather than HR, so it only mentions HR as a hand-over."
+ },
+ "usage": {
+  "input_tokens": 11506,
+  "output_tokens": 678,
+  "cost_usd": 0.0960372,
+  "latency_s": 8.3048610840342
+ }
+}

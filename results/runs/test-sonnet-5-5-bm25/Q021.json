@@ -1,0 +1,27 @@
+{
+ "raw": null,
+ "usage": {},
+ "response": {
+  "question_id": "Q021",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "abstain",
+  "answer": "Я не знайшов відповіді в документах компанії. Можу передати питання до відділу кадрів.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "no relevant document found",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [],
+  "gate": true,
+  "checks": {
+   "gate": "best match 0.000 < 0.0"
+  },
+  "usage": {},
+  "latency_s": 0.0,
+  "model_action": "-"
+ }
+}

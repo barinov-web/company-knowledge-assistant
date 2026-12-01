@@ -1,0 +1,27 @@
+{
+ "raw": null,
+ "usage": {},
+ "response": {
+  "question_id": "Q096",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find this in the company documents. I can pass the question to HR.",
+  "citations": [],
+  "escalation": {
+   "category": "none",
+   "reason": "no relevant document found",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [],
+  "gate": true,
+  "checks": {
+   "gate": "best match 0.000 < 0.0"
+  },
+  "usage": {},
+  "latency_s": 0.001,
+  "model_action": "-"
+ }
+}

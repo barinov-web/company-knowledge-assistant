@@ -1,0 +1,45 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer says to report to HR quickly and hands the case over, but it leaves out that HR handles the case together with the employee and ZUS."
+ },
+ "usage": {
+  "input_tokens": 12783,
+  "output_tokens": 942,
+  "cost_usd": 0.1115332,
+  "latency_s": 9.117806207970716
+ }
+}

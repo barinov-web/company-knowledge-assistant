@@ -1,0 +1,145 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "If your sick leave is properly reported, you do not lose the attendance bonus. Excused absences, including sick leave (zwolnienie lekarskie), do not take away the premia frekwencyjna [S3]. You must report the absence no later than the second day of absence. Call or text your mistrz zmiany, ideally before your shift starts, or use \"Zgłoś nieobecność\" in e-Kadry [S2]. If you forget and miss the deadline with no excuse, the absence counts as unexcused [S1]. Any unexcused absence, even part of a day, removes the whole bonus for that month [S3]. If you cannot report yourself, for example because you are in hospital, someone like a family member can report for you. Special circumstances may excuse a missed deadline, and Dział Kadr i Płac decides on that [S1]. If you think an absence was wrongly marked as unexcused, tell Dział Kadr i Płac. The bonus is then corrected in the next payout [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "quote": "Nieobecności usprawiedliwione zgodnie z Regulaminem pracy (np. urlop wypoczynkowy, zwolnienie lekarskie, zwolnienie okolicznościowe, opieka nad dzieckiem) nie pozbawiają premii."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Pracownik, który nie może stawić się do pracy, powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Brak zgłoszenia w terminie i brak usprawiedliwienia oznacza nieobecność nieusprawiedliwioną"
+   },
+   {
+    "source_id": "S3",
+    "quote": "Nieusprawiedliwiona nieobecność w jakimkolwiek dniu miesiąca (całym lub częściowo) pozbawia premii frekwencyjnej za ten miesiąc w całości."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przekroczenie terminu można usprawiedliwić szczególnymi okolicznościami; ocenia je Dział Kadr i Płac."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Po uwzględnieniu zgłoszenia premia jest korygowana w najbliższej wypłacie."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12988,
+  "output_tokens": 1015,
+  "cost_usd": 0.0530851,
+  "latency_s": 6.757065500016324
+ },
+ "response": {
+  "question_id": "Q031",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "If your sick leave is properly reported, you do not lose the attendance bonus. Excused absences, including sick leave (zwolnienie lekarskie), do not take away the premia frekwencyjna [S3]. You must report the absence no later than the second day of absence. Call or text your mistrz zmiany, ideally before your shift starts, or use \"Zgłoś nieobecność\" in e-Kadry [S2]. If you forget and miss the deadline with no excuse, the absence counts as unexcused [S1]. Any unexcused absence, even part of a day, removes the whole bonus for that month [S3]. If you cannot report yourself, for example because you are in hospital, someone like a family member can report for you. Special circumstances may excuse a missed deadline, and Dział Kadr i Płac decides on that [S1]. If you think an absence was wrongly marked as unexcused, tell Dział Kadr i Płac. The bonus is then corrected in the next payout [S3].",
+  "citations": [
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "Nieobecności usprawiedliwione zgodnie z Regulaminem pracy (np. urlop wypoczynkowy, zwolnienie lekarskie, zwolnienie okolicznościowe, opieka nad dzieckiem) nie pozbawiają premii.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Pracownik, który nie może stawić się do pracy, powiadamia o tym mistrza zmiany telefonicznie lub SMS-em, jeśli to możliwe jeszcze przed rozpoczęciem swojej zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Brak zgłoszenia w terminie i brak usprawiedliwienia oznacza nieobecność nieusprawiedliwioną",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "Nieusprawiedliwiona nieobecność w jakimkolwiek dniu miesiąca (całym lub częściowo) pozbawia premii frekwencyjnej za ten miesiąc w całości.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Przekroczenie terminu można usprawiedliwić szczególnymi okolicznościami; ocenia je Dział Kadr i Płac.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-WYN@2.0#3",
+    "quote": "Po uwzględnieniu zgłoszenia premia jest korygowana w najbliższej wypłacie.",
+    "verified": true,
+    "label": "Regulamin wynagradzania, § 3. Premia frekwencyjna (wersja 2.0, obowiązuje od 2025-10-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.608
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5493
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#3",
+    "dense": 0.5401
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#4",
+    "dense": 0.5234
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#4",
+    "dense": 0.5152
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12988,
+   "output_tokens": 1015,
+   "cost_usd": 0.0530851,
+   "model_latency_s": 6.757
+  },
+  "latency_s": 6.76,
+  "model_action": "answer"
+ }
+}

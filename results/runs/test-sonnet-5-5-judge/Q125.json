@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Minor: the S5 paraphrase leaves out the exception \"chyba że wynika to z przepisów\" (unless the law requires it); otherwise accurate, with a clear hand-over to HR."
+ },
+ "usage": {
+  "input_tokens": 12192,
+  "output_tokens": 493,
+  "cost_usd": 0.0978252,
+  "latency_s": 5.869183582952246
+ }
+}

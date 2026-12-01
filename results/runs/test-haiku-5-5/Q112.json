@@ -1,0 +1,90 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Przypomnienie dostanie Pan/Pani 30 dni przed upływem ważności orzeczenia lekarskiego [S1]. Przypomnienie dostaje też mistrz zmiany oraz Dział Kadr i Płac lub Służba BHP, zależnie od sprawy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Przypomnienie dostaje pracownik, mistrz zmiany i Dział Kadr i Płac lub Służba BHP, odpowiednio do sprawy."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13252,
+  "output_tokens": 1048,
+  "cost_usd": 0.0027351100000000002,
+  "latency_s": 5.728449125017505
+ },
+ "response": {
+  "question_id": "Q112",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Przypomnienie dostanie Pan/Pani 30 dni przed upływem ważności orzeczenia lekarskiego [S1]. Przypomnienie dostaje też mistrz zmiany oraz Dział Kadr i Płac lub Służba BHP, zależnie od sprawy [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "System wysyła przypomnienie 30 dni przed upływem terminu szkolenia lub ważności orzeczenia lekarskiego.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#4",
+    "quote": "Przypomnienie dostaje pracownik, mistrz zmiany i Dział Kadr i Płac lub Służba BHP, odpowiednio do sprawy.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 4. Terminy i przypomnienia (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.639
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#6",
+    "dense": 0.6077
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#7",
+    "dense": 0.5946
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#5",
+    "dense": 0.5669
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#6",
+    "dense": 0.56
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13252,
+   "output_tokens": 1048,
+   "cost_usd": 0.0027351100000000002,
+   "model_latency_s": 5.728
+  },
+  "latency_s": 5.73,
+  "model_action": "answer"
+ }
+}

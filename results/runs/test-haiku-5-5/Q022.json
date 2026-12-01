@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Zgubione rzeczy z Zakładu 2 zgłoś na portierni przy bramie [S1]. Rzeczy przechowujemy przez 3 miesiące, potem są przekazywane na cele charytatywne albo utylizowane [S1]. Jeśli zgubiłeś kartę RCP, zgłoś ją do Helpdesku IT (wewnętrznie 500) i na recepcji, a nie szukaj jej sam w innych zakładach [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "W Zakładzie 2 i Zakładzie 3 zgłoś sprawę na portierni przy bramie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Rzeczy przechowujemy przez 3 miesiące."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgubioną kartę RCP zgłoś do Helpdesku IT (wewnętrznie 500) oraz na recepcji"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12184,
+  "output_tokens": 1283,
+  "cost_usd": 0.0026390100000000002,
+  "latency_s": 6.58334037498571
+ },
+ "response": {
+  "question_id": "Q022",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Zgubione rzeczy z Zakładu 2 zgłoś na portierni przy bramie [S1]. Rzeczy przechowujemy przez 3 miesiące, potem są przekazywane na cele charytatywne albo utylizowane [S1]. Jeśli zgubiłeś kartę RCP, zgłoś ją do Helpdesku IT (wewnętrznie 500) i na recepcji, a nie szukaj jej sam w innych zakładach [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "quote": "W Zakładzie 2 i Zakładzie 3 zgłoś sprawę na portierni przy bramie.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 5. Gdzie szukać rzeczy znalezionych lub zgubionych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "quote": "Rzeczy przechowujemy przez 3 miesiące.",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 5. Gdzie szukać rzeczy znalezionych lub zgubionych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "quote": "Zgubioną kartę RCP zgłoś do Helpdesku IT (wewnętrznie 500) oraz na recepcji",
+    "verified": true,
+    "label": "FAQ z WrzosNet: szatnie, parking, stołówka, transport, § 5. Gdzie szukać rzeczy znalezionych lub zgubionych? (wersja 2026-06, obowiązuje od 2026-06-15)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.608
+   },
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.5027
+   },
+   {
+    "chunk_id": "IT-DOST@3.0#2",
+    "dense": 0.4941
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4906
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#2",
+    "dense": 0.4895
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12184,
+   "output_tokens": 1283,
+   "cost_usd": 0.0026390100000000002,
+   "model_latency_s": 6.583
+  },
+  "latency_s": 6.585,
+  "model_action": "answer"
+ }
+}

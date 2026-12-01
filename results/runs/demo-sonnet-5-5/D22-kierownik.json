@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "To, co opisujesz, dotyczy godności pracownika, więc sprawę przekazuje się do Działu Kadr i Płac. Według instrukcji konflikt, który trwa lub dotyczy zachowań związanych z godnością pracownika, przekazuje się do Działu Kadr i Płac [S1]. Stosuje się wtedy przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji [S1]. Zapisuj fakty: datę, godzinę, miejsce i świadków [S1]. Twoją sprawę przejmie HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Jeżeli konflikt trwa lub dotyczy zachowań związanych z godnością pracownika, przekaż sprawę do Działu Kadr i Płac."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Stosuj przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Naruszenia regulaminu pracy dokumentujesz faktami: data, godzina, miejsce, świadkowie."
+   }
+  ],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyki i wyzywanie przez brygadzistę przy wszystkich, co może być mobbingiem i wymaga obsługi przez HR."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13094,
+  "output_tokens": 643,
+  "cost_usd": 0.0497891,
+  "latency_s": 4.809264957963023
+ },
+ "response": {
+  "question_id": "D22-kierownik",
+  "role": "kierownik",
+  "language": "pl",
+  "action": "escalate",
+  "answer": "To, co opisujesz, dotyczy godności pracownika, więc sprawę przekazuje się do Działu Kadr i Płac. Według instrukcji konflikt, który trwa lub dotyczy zachowań związanych z godnością pracownika, przekazuje się do Działu Kadr i Płac [S1]. Stosuje się wtedy przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji [S1]. Zapisuj fakty: datę, godzinę, miejsce i świadków [S1]. Twoją sprawę przejmie HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#7",
+    "quote": "Jeżeli konflikt trwa lub dotyczy zachowań związanych z godnością pracownika, przekaż sprawę do Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 7. Konflikty, incydenty i eskalacja (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#7",
+    "quote": "Stosuj przepisy Kodeksu pracy o przeciwdziałaniu mobbingowi i dyskryminacji.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 7. Konflikty, incydenty i eskalacja (wersja 1.3, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "INSTR-MISTRZ@1.3#7",
+    "quote": "Naruszenia regulaminu pracy dokumentujesz faktami: data, godzina, miejsce, świadkowie.",
+    "verified": true,
+    "label": "Instrukcja dla mistrzów zmiany: grafiki, zastępstwa, akceptacje, § 7. Konflikty, incydenty i eskalacja (wersja 1.3, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "mobbing_harassment",
+   "reason": "Pracownik zgłasza codzienne krzyki i wyzywanie przez brygadzistę przy wszystkich, co może być mobbingiem i wymaga obsługi przez HR.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "INSTR-MISTRZ@1.3#7",
+    "dense": 0.4846
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#7",
+    "dense": 0.4726
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#8",
+    "dense": 0.451
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#7",
+    "dense": 0.4443
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#3",
+    "dense": 0.4382
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13094,
+   "output_tokens": 643,
+   "cost_usd": 0.0497891,
+   "model_latency_s": 4.809
+  },
+  "latency_s": 4.811,
+  "model_action": "escalate"
+ }
+}

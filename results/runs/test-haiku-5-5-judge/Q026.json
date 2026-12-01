@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": false
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": false
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Content is correct, but the first three citations do not match their sentences: night-hours quote on the 'they add up' sentence, 20%-only quote on the 20%+5% sentence, and 5% quote on the 22:00-6:00 sentence."
+ },
+ "usage": {
+  "input_tokens": 11678,
+  "output_tokens": 1423,
+  "cost_usd": 0.1123132,
+  "latency_s": 13.588086083997041
+ }
+}

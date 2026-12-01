@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer hands the case to HR correctly but leaves out the reference fact that an excused absence does not remove the attendance bonus; the passages also lack this fact."
+ },
+ "usage": {
+  "input_tokens": 10066,
+  "output_tokens": 370,
+  "cost_usd": 0.0783572,
+  "latency_s": 4.465865416976158
+ }
+}

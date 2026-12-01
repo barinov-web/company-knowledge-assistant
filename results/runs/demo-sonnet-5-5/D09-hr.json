@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, w procedurach chorobę zgłasza się mistrzowi zmiany, a nie telefonicznie do Kadr. Jeśli to możliwe, zadzwoń lub wyślij SMS do mistrza zmiany przed rozpoczęciem swojej zmiany [S1]. Możesz też zgłosić nieobecność w e-Kadry, w zakładce „Zgłoś nieobecność\", z telefonu, komputera lub kiosku [S1]. Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności [S3]. Podajesz tylko, że jesteś chory, i przewidywany czas nieobecności [S1]. Numer 210 to nadal Dział Kadr i Płac w Z1 [S2], ale zgłoszenie choroby nie wymaga dzwonienia tam. E-ZLA trafia do Działu Kadr i Płac automatycznie [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "jeżeli to możliwe, przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłoszenie można też zrobić w e-Kadry, w zakładce „Zgłoś nieobecność\", z telefonu, komputera lub kiosku."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dział Kadr i Płac: 210 (Z1), 2210 (Z2), 3210 (Z3)."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12524,
+  "output_tokens": 2097,
+  "cost_usd": 0.062049099999999996,
+  "latency_s": 13.380537958990317
+ },
+ "response": {
+  "question_id": "D09-hr",
+  "role": "hr",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, w procedurach chorobę zgłasza się mistrzowi zmiany, a nie telefonicznie do Kadr. Jeśli to możliwe, zadzwoń lub wyślij SMS do mistrza zmiany przed rozpoczęciem swojej zmiany [S1]. Możesz też zgłosić nieobecność w e-Kadry, w zakładce „Zgłoś nieobecność\", z telefonu, komputera lub kiosku [S1]. Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności [S3]. Podajesz tylko, że jesteś chory, i przewidywany czas nieobecności [S1]. Numer 210 to nadal Dział Kadr i Płac w Z1 [S2], ale zgłoszenie choroby nie wymaga dzwonienia tam. E-ZLA trafia do Działu Kadr i Płac automatycznie [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "jeżeli to możliwe, przed rozpoczęciem swojej zmiany pracownik dzwoni lub wysyła SMS do mistrza zmiany.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Zgłoszenie można też zrobić w e-Kadry, w zakładce „Zgłoś nieobecność\", z telefonu, komputera lub kiosku.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-L4@2.0#2",
+    "quote": "Zgłaszając chorobę, pracownik podaje tylko: że jest chory i przewidywany czas nieobecności.",
+    "verified": true,
+    "label": "Zwolnienia lekarskie i opieka nad dzieckiem, § 2. Jak zgłosić chorobę (wersja 2.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Zgłoszenie musi nastąpić najpóźniej w drugim dniu nieobecności w pracy.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "quote": "Dział Kadr i Płac: 210 (Z1), 2210 (Z2), 3210 (Z3).",
+    "verified": true,
+    "label": "FAQ z WrzosNet: telefony, drukarki, Wi-Fi, § 3. Jakie są numery telefonów wewnętrznych? (wersja 2026-05, obowiązuje od 2026-05-20)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "REG-PRACY@4.0#5",
+    "quote": "Trafia ono do Działu Kadr i Płac automatycznie, pracownik nie dostarcza papierowego dokumentu.",
+    "verified": true,
+    "label": "Regulamin pracy, § 5. Usprawiedliwianie nieobecności (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-L4@2.0#2",
+    "dense": 0.5632
+   },
+   {
+    "chunk_id": "WIKI-IT@2026-05#3",
+    "dense": 0.5363
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#5",
+    "dense": 0.5108
+   },
+   {
+    "chunk_id": "INFO-NOWI-UK@2.1#7",
+    "dense": 0.5072
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#7",
+    "dense": 0.5052
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12524,
+   "output_tokens": 2097,
+   "cost_usd": 0.062049099999999996,
+   "model_latency_s": 13.381
+  },
+  "latency_s": 13.382,
+  "model_action": "answer"
+ }
+}

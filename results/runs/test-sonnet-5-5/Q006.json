@@ -1,0 +1,134 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Jako mistrz zmiany postępuj według procedury awaryjnej: 1) Nikt nie zdejmuje cudzej kłódki [S1]. 2) Sprawdź, że kolegi nie ma w strefie, i spróbuj skontaktować się z nim telefonicznie [S1]. 3) Poinformuj Służbę BHP (wewnętrzny 300) i kierownika działu [S1]. 4) Poczekaj na pisemną zgodę BHP na przecięcie kłódki [S1]. 5) Sprawdźcie strefę razem z przedstawicielem BHP i zapisz przecięcie kłódki w SAP w raporcie zmiany [S1]. 6) Właściciel kłódki ma być poinformowany przed następną zmianą [S1]. 7) Zapasowe klucze nie są dozwolone. Kłódkę wycofuje się z użycia, a kolega dostaje od mistrza nową kłódkę z innym numerem [S1]. Przy zmianie zmiany podaj mistrzowi przejmującemu właścicieli otwartych blokad LOTO [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Kłódkę zdejmuje wyłącznie osoba, która ją założyła. Nikt nie zdejmuje cudzej kłódki, nawet jeśli praca została zakończona i właściciel jest na zmianie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon). Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki. Mistrz i przedstawiciel Służby BHP razem sprawdzają strefę, a przecięcie kłódki zapisują w SAP w raporcie zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Właściciel kłódki jest o tym informowany przed rozpoczęciem następnej zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Zapasowe klucze nie są dozwolone. Kłódkę z zagubionym kluczem wycofuje się z użycia, a pracownik dostaje nową kłódkę z innym numerem od mistrza."
+   },
+   {
+    "source_id": "S3",
+    "quote": "a w razie otwartych blokad LOTO podaje ich właścicieli."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12794,
+  "output_tokens": 1683,
+  "cost_usd": 0.0589891,
+  "latency_s": 10.437520875013433
+ },
+ "response": {
+  "question_id": "Q006",
+  "role": "mistrz",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Jako mistrz zmiany postępuj według procedury awaryjnej: 1) Nikt nie zdejmuje cudzej kłódki [S1]. 2) Sprawdź, że kolegi nie ma w strefie, i spróbuj skontaktować się z nim telefonicznie [S1]. 3) Poinformuj Służbę BHP (wewnętrzny 300) i kierownika działu [S1]. 4) Poczekaj na pisemną zgodę BHP na przecięcie kłódki [S1]. 5) Sprawdźcie strefę razem z przedstawicielem BHP i zapisz przecięcie kłódki w SAP w raporcie zmiany [S1]. 6) Właściciel kłódki ma być poinformowany przed następną zmianą [S1]. 7) Zapasowe klucze nie są dozwolone. Kłódkę wycofuje się z użycia, a kolega dostaje od mistrza nową kłódkę z innym numerem [S1]. Przy zmianie zmiany podaj mistrzowi przejmującemu właścicieli otwartych blokad LOTO [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Kłódkę zdejmuje wyłącznie osoba, która ją założyła. Nikt nie zdejmuje cudzej kłódki, nawet jeśli praca została zakończona i właściciel jest na zmianie.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "mistrz sprawdza, że właściciela nie ma w strefie i próbuje się z nim skontaktować (telefon). Następnie informuje Służbę BHP (wewnętrzny 300) i kierownika działu.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Służba BHP wydaje pisemną zgodę na przecięcie kłódki. Mistrz i przedstawiciel Służby BHP razem sprawdzają strefę, a przecięcie kłódki zapisują w SAP w raporcie zmiany.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Właściciel kłódki jest o tym informowany przed rozpoczęciem następnej zmiany.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "quote": "Zapasowe klucze nie są dozwolone. Kłódkę z zagubionym kluczem wycofuje się z użycia, a pracownik dostaje nową kłódkę z innym numerem od mistrza.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 6. Zdjęcie blokady i zgubiony klucz (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "quote": "a w razie otwartych blokad LOTO podaje ich właścicieli.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 8. Przekazanie zmiany (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#6",
+    "dense": 0.6215
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "dense": 0.5521
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "dense": 0.5391
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#5",
+    "dense": 0.514
+   },
+   {
+    "chunk_id": "WIKI-FAQ@2026-06#4",
+    "dense": 0.4983
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12794,
+   "output_tokens": 1683,
+   "cost_usd": 0.0589891,
+   "model_latency_s": 10.438
+  },
+  "latency_s": 10.439,
+  "model_action": "answer"
+ }
+}

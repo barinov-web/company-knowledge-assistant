@@ -1,0 +1,49 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   },
+   {
+    "index": 5,
+    "supports": true
+   },
+   {
+    "index": 6,
+    "supports": true
+   },
+   {
+    "index": 7,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer leaves out a key condition from the reference: self-employment counts only if pension and disability contributions were paid. It just says 'under set rules'. It also does not mention contract work."
+ },
+ "usage": {
+  "input_tokens": 13184,
+  "output_tokens": 848,
+  "cost_usd": 0.1128612,
+  "latency_s": 9.234520917001646
+ }
+}

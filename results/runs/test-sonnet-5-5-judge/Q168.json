@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly says the department manager must agree, but it leaves out the required 100% night overtime supplement; the passages it saw do not state that rate."
+ },
+ "usage": {
+  "input_tokens": 11944,
+  "output_tokens": 400,
+  "cost_usd": 0.0939812,
+  "latency_s": 4.892876041994896
+ }
+}

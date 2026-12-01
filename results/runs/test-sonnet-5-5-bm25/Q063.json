@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "abstain",
+  "answer": "I could not find any information about a daycare or kindergarten at the plant in the company documents. What I can say is that the ZFŚS (company social benefits fund) can be used by employees and their children who are dependent on them [S1]. Benefits depend on your life, family and financial situation and are limited by the fund's budget for the year [S1]. I can't confirm from the documents that the fund covers daycare costs. You can ask the Dział Kadr i Płac (HR): ext. 210 (Z1), 2210 (Z2), 3210 (Z3) [S1]. I can also pass your question to HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "członkowie rodzin pracowników: współmałżonek i dzieci pozostające na utrzymaniu"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Świadczenia i dopłaty przyznajemy w zależności od sytuacji życiowej, rodzinnej i materialnej osoby uprawnionej"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pytania o fundusz kieruj do Działu Kadr i Płac: wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3)."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the plant has a daycare or kindergarten, or whether ZFŚS pays for childcare."
+ },
+ "usage": {
+  "input_tokens": 12778,
+  "output_tokens": 604,
+  "cost_usd": 0.0481351,
+  "latency_s": 4.943280833016615
+ },
+ "response": {
+  "question_id": "Q063",
+  "role": "robotnik",
+  "language": "en",
+  "action": "abstain",
+  "answer": "I could not find any information about a daycare or kindergarten at the plant in the company documents. What I can say is that the ZFŚS (company social benefits fund) can be used by employees and their children who are dependent on them [S1]. Benefits depend on your life, family and financial situation and are limited by the fund's budget for the year [S1]. I can't confirm from the documents that the fund covers daycare costs. You can ask the Dział Kadr i Płac (HR): ext. 210 (Z1), 2210 (Z2), 3210 (Z3) [S1]. I can also pass your question to HR.",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "quote": "członkowie rodzin pracowników: współmałżonek i dzieci pozostające na utrzymaniu",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 1. Kto może korzystać z ZFŚS (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "quote": "Świadczenia i dopłaty przyznajemy w zależności od sytuacji życiowej, rodzinnej i materialnej osoby uprawnionej",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 1. Kto może korzystać z ZFŚS (wersja 2026, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "quote": "Pytania o fundusz kieruj do Działu Kadr i Płac: wewnętrznie 210 (Z1), 2210 (Z2), 3210 (Z3).",
+    "verified": true,
+    "label": "Regulamin ZFŚS i zasady PPK, § 1. Kto może korzystać z ZFŚS (wersja 2026, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "The documents do not say whether the plant has a daycare or kindergarten, or whether ZFŚS pays for childcare.",
+   "queue": "HR"
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the plant has a daycare or kindergarten, or whether ZFŚS pays for childcare.",
+  "retrieved": [
+   {
+    "chunk_id": "ZFSS-PPK@2026#1",
+    "bm25": 0.0858
+   },
+   {
+    "chunk_id": "INFO-NOWI@2.1#1",
+    "bm25": 0.0834
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#1",
+    "bm25": 0.0824
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#1",
+    "bm25": 0.0823
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#2",
+    "bm25": 0.0823
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12778,
+   "output_tokens": 604,
+   "cost_usd": 0.0481351,
+   "model_latency_s": 4.943
+  },
+  "latency_s": 4.945,
+  "model_action": "abstain"
+ }
+}

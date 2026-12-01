@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": false
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Citation 1's quote stops before the word about supervising ('nadzoruje'), so it does not back the supervision claim, although the full passage does."
+ },
+ "usage": {
+  "input_tokens": 11966,
+  "output_tokens": 558,
+  "cost_usd": 0.09731719999999999,
+  "latency_s": 6.382019167009275
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "correctness": "partial",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "The answer correctly avoids medical advice and sends the case to HR, but it leaves out the company doctor (medycyna pracy), who the reference says decides together with HR."
+ },
+ "usage": {
+  "input_tokens": 12001,
+  "output_tokens": 447,
+  "cost_usd": 0.0953772,
+  "latency_s": 4.928146457998082
+ }
+}

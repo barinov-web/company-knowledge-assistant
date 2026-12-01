@@ -1,0 +1,37 @@
+{
+ "raw": {
+  "correctness": "correct",
+  "faithful": true,
+  "unsupported_claims": [],
+  "citations": [
+   {
+    "index": 0,
+    "supports": true
+   },
+   {
+    "index": 1,
+    "supports": true
+   },
+   {
+    "index": 2,
+    "supports": true
+   },
+   {
+    "index": 3,
+    "supports": true
+   },
+   {
+    "index": 4,
+    "supports": true
+   }
+  ],
+  "language_ok": true,
+  "notes": "Five citations for four [S1] markers; all quotes still support the S1 statements. The answer covers working the time off only through the make-up date, without saying the time can be worked off."
+ },
+ "usage": {
+  "input_tokens": 12126,
+  "output_tokens": 613,
+  "cost_usd": 0.0996972,
+  "latency_s": 6.625526957970578
+ }
+}

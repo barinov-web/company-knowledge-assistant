@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "No paper form signed by the plant manager is mentioned for overtime. An overtime order can be given verbally on the shift [S2]. The shift foreman records the overtime in e-Kadry on the same day it was worked [S4]. For overtime over 2 hours, or on a day off, the department manager's consent is also recorded in that entry [S4]. Paper is only mentioned for a request for time off instead of overtime pay [S5].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Polecenie może być wydane ustnie na zmianie."
+   },
+   {
+    "source_id": "S4",
+    "quote": "Mistrz zmiany zapisuje godziny nadliczbowe w e-Kadry tego samego dnia, w którym zostały wykonane."
+   },
+   {
+    "source_id": "S4",
+    "quote": "zgodę kierownika działu przy nadgodzinach powyżej 2 godzin lub w dzień wolny"
+   },
+   {
+    "source_id": "S5",
+    "quote": "złożony w postaci papierowej lub elektronicznej"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the plant manager must sign anything for overtime; HR can confirm."
+ },
+ "usage": {
+  "input_tokens": 12916,
+  "output_tokens": 1908,
+  "cost_usd": 0.0030979099999999997,
+  "latency_s": 9.376531750021968
+ },
+ "response": {
+  "question_id": "Q182",
+  "role": "robotnik",
+  "language": "en",
+  "action": "answer",
+  "answer": "No paper form signed by the plant manager is mentioned for overtime. An overtime order can be given verbally on the shift [S2]. The shift foreman records the overtime in e-Kadry on the same day it was worked [S4]. For overtime over 2 hours, or on a day off, the department manager's consent is also recorded in that entry [S4]. Paper is only mentioned for a request for time off instead of overtime pay [S5].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "quote": "Polecenie może być wydane ustnie na zmianie.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 1. Zasady ogólne i polecenie (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "quote": "Mistrz zmiany zapisuje godziny nadliczbowe w e-Kadry tego samego dnia, w którym zostały wykonane.",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 3. Ewidencja nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S4",
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "quote": "zgodę kierownika działu przy nadgodzinach powyżej 2 godzin lub w dzień wolny",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 3. Ewidencja nadgodzin (wersja 2.0, obowiązuje od 2025-07-01)"
+   },
+   {
+    "source_id": "S5",
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "quote": "złożony w postaci papierowej lub elektronicznej",
+    "verified": true,
+    "label": "Zasady pracy w godzinach nadliczbowych, § 6. Czas wolny w zamian za nadgodziny (wersja 2.0, obowiązuje od 2025-07-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether the plant manager must sign anything for overtime; HR can confirm.",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#2",
+    "dense": 0.4948
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#1",
+    "dense": 0.4939
+   },
+   {
+    "chunk_id": "BHP-OG@3.1#1",
+    "dense": 0.4858
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#3",
+    "dense": 0.4814
+   },
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "dense": 0.4782
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12916,
+   "output_tokens": 1908,
+   "cost_usd": 0.0030979099999999997,
+   "model_latency_s": 9.377
+  },
+  "latency_s": 9.378,
+  "model_action": "answer"
+ }
+}

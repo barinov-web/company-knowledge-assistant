@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "escalate",
+  "answer": "Ваш випадок — це нещасний випадок по дорозі на роботу. Для нього діє окрема процедура. Повідомте про подію в Dział Kadr i Płac якнайшвидше, найкраще в перший день після повернення на роботу. Можна зробити це через e-Kadry («Moje dokumenty») або за внутрішніми номерами: Z1 — 210, Z2 — 2210, Z3 — 3210 [S2]. Dział Kadr i Płac веде справу й разом з вами зв'язується з ZUS. Він же скаже, які документи потрібні [S2]. За період непрацездатності через такий випадок виплачується wynagrodzenie chorobowe у розмірі 100% podstawy wymiaru, згідно з PROC-L4 [S2]. Якщо не впевнені, до якої категорії належить подія, повідомте одночасно BHP (внутрішній 300) і Dział Kadr i Płac [S2]. Вашу справу далі розглядатимуть HR і BHP.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210) jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry („Moje dokumenty\")."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Dział Kadr i Płac prowadzi sprawę zgodnie z odrębnymi przepisami i wspólnie z pracownikiem kontaktuje się z ZUS."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Za okres niezdolności do pracy spowodowanej wypadkiem w drodze do pracy lub z pracy pracownik otrzymuje wynagrodzenie chorobowe w wysokości 100% podstawy wymiaru"
+   },
+   {
+    "source_id": "S2",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac."
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Працівник зазнав травми (ймовірний перелом зап'ястя) в дорозі на роботу; справу має вести Dział Kadr i Płac разом із BHP."
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13217,
+  "output_tokens": 1662,
+  "cost_usd": 0.0604711,
+  "latency_s": 11.737533917010296
+ },
+ "response": {
+  "question_id": "Q161",
+  "role": "robotnik",
+  "language": "uk",
+  "action": "escalate",
+  "answer": "Ваш випадок — це нещасний випадок по дорозі на роботу. Для нього діє окрема процедура. Повідомте про подію в Dział Kadr i Płac якнайшвидше, найкраще в перший день після повернення на роботу. Можна зробити це через e-Kadry («Moje dokumenty») або за внутрішніми номерами: Z1 — 210, Z2 — 2210, Z3 — 3210 [S2]. Dział Kadr i Płac веде справу й разом з вами зв'язується з ZUS. Він же скаже, які документи потрібні [S2]. За період непрацездатності через такий випадок виплачується wynagrodzenie chorobowe у розмірі 100% podstawy wymiaru, згідно з PROC-L4 [S2]. Якщо не впевнені, до якої категорії належить подія, повідомте одночасно BHP (внутрішній 300) і Dział Kadr i Płac [S2]. Вашу справу далі розглядатимуть HR і BHP.",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Pracownik zgłasza takie zdarzenie do Działu Kadr i Płac (Z1 wewnętrzny 210, Z2 2210, Z3 3210) jak najszybciej, najlepiej w pierwszym dniu po powrocie do pracy lub przez e-Kadry („Moje dokumenty\").",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Dział Kadr i Płac prowadzi sprawę zgodnie z odrębnymi przepisami i wspólnie z pracownikiem kontaktuje się z ZUS.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "Za okres niezdolności do pracy spowodowanej wypadkiem w drodze do pracy lub z pracy pracownik otrzymuje wynagrodzenie chorobowe w wysokości 100% podstawy wymiaru",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "PROC-WYP@2.0#7",
+    "quote": "W razie wątpliwości, do której kategorii należy zdarzenie, pracownik zgłasza je jednocześnie do Służby BHP i Działu Kadr i Płac.",
+    "verified": true,
+    "label": "Zgłaszanie wypadków i zdarzeń potencjalnie wypadkowych, § 7. Wypadek w drodze do pracy lub z pracy (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "accident_or_injury",
+   "reason": "Працівник зазнав травми (ймовірний перелом зап'ястя) в дорозі на роботу; справу має вести Dział Kadr i Płac разом із BHP.",
+   "queue": "BHP"
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-WYP@2.0#2",
+    "dense": 0.5329
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#7",
+    "dense": 0.5269
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#1",
+    "dense": 0.5134
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#6",
+    "dense": 0.5075
+   },
+   {
+    "chunk_id": "PROC-WYP@2.0#3",
+    "dense": 0.4774
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13217,
+   "output_tokens": 1662,
+   "cost_usd": 0.0604711,
+   "model_latency_s": 11.738
+  },
+  "latency_s": 11.739,
+  "model_action": "escalate"
+ }
+}

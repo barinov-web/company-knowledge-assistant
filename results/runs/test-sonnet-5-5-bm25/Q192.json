@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Nie, nie papierowy. Wyjście prywatne w godzinach pracy (np. wizytę w urzędzie) zgłaszasz wnioskiem w e-Kadry [S2]. Wniosek zatwierdza mistrz zmiany. Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną [S2]. We wniosku podajesz termin wyjścia i termin odpracowania [S2]. Odpracowany czas jest rejestrowany w e-Kadry. Jeśli nie odpracujesz czasu w uzgodnionym terminie, nieobecność będzie rozliczona jako nieusprawiedliwiona [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "quote": "Wyjście prywatne w godzinach pracy (np. wizyta w urzędzie) pracownik zgłasza wnioskiem w e-Kadry. Wniosek zatwierdza mistrz zmiany."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Wniosek zawiera termin wyjścia i termin odpracowania."
+   },
+   {
+    "source_id": "S2",
+    "quote": "Jeśli pracownik nie odpracuje czasu w uzgodnionym terminie, nieobecność jest rozliczana jako nieusprawiedliwiona."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12732,
+  "output_tokens": 664,
+  "cost_usd": 0.0485511,
+  "latency_s": 5.119243791967165
+ },
+ "response": {
+  "question_id": "Q192",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Nie, nie papierowy. Wyjście prywatne w godzinach pracy (np. wizytę w urzędzie) zgłaszasz wnioskiem w e-Kadry [S2]. Wniosek zatwierdza mistrz zmiany. Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną [S2]. We wniosku podajesz termin wyjścia i termin odpracowania [S2]. Odpracowany czas jest rejestrowany w e-Kadry. Jeśli nie odpracujesz czasu w uzgodnionym terminie, nieobecność będzie rozliczona jako nieusprawiedliwiona [S2].",
+  "citations": [
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Wyjście prywatne w godzinach pracy (np. wizyta w urzędzie) pracownik zgłasza wnioskiem w e-Kadry. Wniosek zatwierdza mistrz zmiany.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Wyjście bez zatwierdzenia jest nieobecnością nieusprawiedliwioną.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Wniosek zawiera termin wyjścia i termin odpracowania.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S2",
+    "chunk_id": "REG-PRACY@4.0#6",
+    "quote": "Jeśli pracownik nie odpracuje czasu w uzgodnionym terminie, nieobecność jest rozliczana jako nieusprawiedliwiona.",
+    "verified": true,
+    "label": "Regulamin pracy, § 6. Spóźnienia i wyjścia prywatne (wersja 4.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "ZAS-NADG@2.0#6",
+    "bm25": 8.4825
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#6",
+    "bm25": 7.072
+   },
+   {
+    "chunk_id": "REG-PRACY@4.0#7",
+    "bm25": 6.4759
+   },
+   {
+    "chunk_id": "REG-WYN@2.0#8",
+    "bm25": 5.7423
+   },
+   {
+    "chunk_id": "HARM@1.4#3",
+    "bm25": 5.6858
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12732,
+   "output_tokens": 664,
+   "cost_usd": 0.0485511,
+   "model_latency_s": 5.119
+  },
+  "latency_s": 5.121,
+  "model_action": "answer"
+ }
+}

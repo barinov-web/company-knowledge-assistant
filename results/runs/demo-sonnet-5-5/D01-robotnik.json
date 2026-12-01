@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Masz prawo do 4 dni urlopu na żądanie w każdym roku kalendarzowym. Te dni wchodzą w skład Twojego urlopu wypoczynkowego, nie są dodatkowe [S1]. Jeśli zmieniłeś/zmieniłaś pracę w tym roku, poinformuj Dział Kadr i Płac, ile dni już wykorzystałeś/wykorzystałaś u poprzedniego pracodawcy [S1].\n\nJak go wziąć:\n1. Najpóźniej przed rozpoczęciem swojej zmiany zadzwoń do mistrza zmiany [S1].\n2. Tego samego dnia zapisz wniosek w e-Kadry [S1].\n3. Nie podajesz powodu urlopu [S1].\n\nMistrz zmiany może odmówić tylko wtedy, gdy wykorzystałeś/wykorzystałaś już limit 4 dni [S1]. Ile dni zostało Ci w tym roku, sprawdzisz w e-Kadry: „Moje urlopy\" [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik, który zmienił pracę, informuje Dział Kadr i Płac, ile dni urlopu na żądanie wykorzystał wcześniej."
+   },
+   {
+    "source_id": "S1",
+    "quote": "wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Tego samego dnia pracownik zapisuje wniosek w e-Kadry."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik nie zgłasza powodu urlopu na żądanie."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Odmowa jest możliwa tylko wtedy, gdy pracownik wykorzystał już limit 4 dni."
+   },
+   {
+    "source_id": "S3",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\"."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 12698,
+  "output_tokens": 1003,
+  "cost_usd": 0.0518051,
+  "latency_s": 7.575667375000194
+ },
+ "response": {
+  "question_id": "D01-robotnik",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Masz prawo do 4 dni urlopu na żądanie w każdym roku kalendarzowym. Te dni wchodzą w skład Twojego urlopu wypoczynkowego, nie są dodatkowe [S1]. Jeśli zmieniłeś/zmieniłaś pracę w tym roku, poinformuj Dział Kadr i Płac, ile dni już wykorzystałeś/wykorzystałaś u poprzedniego pracodawcy [S1].\n\nJak go wziąć:\n1. Najpóźniej przed rozpoczęciem swojej zmiany zadzwoń do mistrza zmiany [S1].\n2. Tego samego dnia zapisz wniosek w e-Kadry [S1].\n3. Nie podajesz powodu urlopu [S1].\n\nMistrz zmiany może odmówić tylko wtedy, gdy wykorzystałeś/wykorzystałaś już limit 4 dni [S1]. Ile dni zostało Ci w tym roku, sprawdzisz w e-Kadry: „Moje urlopy\" [S3].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik może skorzystać z urlopu na żądanie w wymiarze 4 dni w każdym roku kalendarzowym",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Dni te wchodzą w skład wymiaru urlopu wypoczynkowego, nie są dodatkowe.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik, który zmienił pracę, informuje Dział Kadr i Płac, ile dni urlopu na żądanie wykorzystał wcześniej.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "wniosek o urlop na żądanie pracownik zgłasza najpóźniej przed rozpoczęciem swojej zmiany: dzwoni do mistrza zmiany.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Tego samego dnia pracownik zapisuje wniosek w e-Kadry.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Pracownik nie zgłasza powodu urlopu na żądanie.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROC-URL@3.0#5",
+    "quote": "Odmowa jest możliwa tylko wtedy, gdy pracownik wykorzystał już limit 4 dni.",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 5. Urlop na żądanie (wersja 3.0, obowiązuje od 2026-01-01)"
+   },
+   {
+    "source_id": "S3",
+    "chunk_id": "PROC-URL@3.0#1",
+    "quote": "Saldo swojego urlopu pracownik sprawdza w e-Kadry: „Moje urlopy\".",
+    "verified": true,
+    "label": "Procedura udzielania urlopów wypoczynkowych, § 1. Wymiar urlopu i staż pracy (wersja 3.0, obowiązuje od 2026-01-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "PROC-URL@3.0#5",
+    "dense": 0.7773
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#4",
+    "dense": 0.6802
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#1",
+    "dense": 0.6605
+   },
+   {
+    "chunk_id": "PROC-URL@3.0#6",
+    "dense": 0.6445
+   },
+   {
+    "chunk_id": "HARM@1.4#5",
+    "dense": 0.6209
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 12698,
+   "output_tokens": 1003,
+   "cost_usd": 0.0518051,
+   "model_latency_s": 7.576
+  },
+  "latency_s": 7.578,
+  "model_action": "answer"
+ }
+}

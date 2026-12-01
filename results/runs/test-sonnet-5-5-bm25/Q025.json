@@ -1,0 +1,101 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Lista kontrolna przed uruchomieniem linii prasowej ma 7 punktów. Operator wykonuje je w podanej kolejności przed każdym uruchomieniem na początku zmiany i po dłuższym postoju [S1]. Linię uruchamia się dopiero po zakończeniu wszystkich 7 punktów [S1]. Wynik kontroli wpisujesz w karcie kontroli przy prasie [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Operator wykonuje 7 punktów w tej kolejności, przed każdym uruchomieniem linii na początku zmiany i po dłuższym postoju:"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Linię uruchamia się dopiero po zakończeniu wszystkich 7 punktów."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Wynik kontroli operator wpisuje w karcie kontroli przy prasie."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": ""
+ },
+ "usage": {
+  "input_tokens": 13323,
+  "output_tokens": 487,
+  "cost_usd": 0.049145100000000004,
+  "latency_s": 3.9309661249862984
+ },
+ "response": {
+  "question_id": "Q025",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Lista kontrolna przed uruchomieniem linii prasowej ma 7 punktów. Operator wykonuje je w podanej kolejności przed każdym uruchomieniem na początku zmiany i po dłuższym postoju [S1]. Linię uruchamia się dopiero po zakończeniu wszystkich 7 punktów [S1]. Wynik kontroli wpisujesz w karcie kontroli przy prasie [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "quote": "Operator wykonuje 7 punktów w tej kolejności, przed każdym uruchomieniem linii na początku zmiany i po dłuższym postoju:",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 2. Uruchomienie linii: lista kontrolna (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "quote": "Linię uruchamia się dopiero po zakończeniu wszystkich 7 punktów.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 2. Uruchomienie linii: lista kontrolna (wersja 4.2, obowiązuje od 2026-03-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "quote": "Wynik kontroli operator wpisuje w karcie kontroli przy prasie.",
+    "verified": true,
+    "label": "Uruchomienie i zatrzymanie linii prasowej, LOTO, przekazanie zmiany, § 2. Uruchomienie linii: lista kontrolna (wersja 4.2, obowiązuje od 2026-03-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "",
+  "retrieved": [
+   {
+    "chunk_id": "SOP-LINIA@4.2#2",
+    "bm25": 22.2903
+   },
+   {
+    "chunk_id": "BHP-PRASY@2.0#2",
+    "bm25": 12.6007
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#8",
+    "bm25": 9.8638
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#1",
+    "bm25": 9.4847
+   },
+   {
+    "chunk_id": "SOP-LINIA@4.2#5",
+    "bm25": 7.259
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13323,
+   "output_tokens": 487,
+   "cost_usd": 0.049145100000000004,
+   "model_latency_s": 3.931
+  },
+  "latency_s": 3.932,
+  "model_action": "answer"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "raw": {
+  "action": "answer",
+  "answer": "Pierwsze szkolenie okresowe masz w ciągu 12 miesięcy od rozpoczęcia pracy na stanowisku robotniczym [S1]. Kolejne szkolenia odbywają się nie rzadziej niż raz na 3 lata [S1]. Jeśli Twoje stanowisko jest na liście prac szczególnie niebezpiecznych, szkolenie jest co roku [S1]. Dokładny termin sprawdzisz w e-Kadry w zakładce „Moje szkolenia” [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "quote": "Pracownicy na stanowiskach robotniczych przechodzą pierwsze szkolenie okresowe w okresie do 12 miesięcy od rozpoczęcia pracy"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata."
+   },
+   {
+    "source_id": "S1",
+    "quote": "Na stanowiskach, na których są wykonywane prace szczególnie niebezpieczne, szkolenie okresowe odbywa się nie rzadziej niż raz w roku"
+   },
+   {
+    "source_id": "S1",
+    "quote": "Pracownik sprawdza w e-Kadry w zakładce „Moje szkolenia\", jaki obowiązuje go termin."
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether your specific position is on the list of especially dangerous work; the Służba BHP keeps that list."
+ },
+ "usage": {
+  "input_tokens": 13122,
+  "output_tokens": 2121,
+  "cost_usd": 0.0032456099999999995,
+  "latency_s": 9.146945165994111
+ },
+ "response": {
+  "question_id": "Q036",
+  "role": "robotnik",
+  "language": "pl",
+  "action": "answer",
+  "answer": "Pierwsze szkolenie okresowe masz w ciągu 12 miesięcy od rozpoczęcia pracy na stanowisku robotniczym [S1]. Kolejne szkolenia odbywają się nie rzadziej niż raz na 3 lata [S1]. Jeśli Twoje stanowisko jest na liście prac szczególnie niebezpiecznych, szkolenie jest co roku [S1]. Dokładny termin sprawdzisz w e-Kadry w zakładce „Moje szkolenia” [S1].",
+  "citations": [
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Pracownicy na stanowiskach robotniczych przechodzą pierwsze szkolenie okresowe w okresie do 12 miesięcy od rozpoczęcia pracy",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Kolejne szkolenia okresowe odbywają się nie rzadziej niż raz na 3 lata.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Na stanowiskach, na których są wykonywane prace szczególnie niebezpieczne, szkolenie okresowe odbywa się nie rzadziej niż raz w roku",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   },
+   {
+    "source_id": "S1",
+    "chunk_id": "PROG-SZK@2.0#3",
+    "quote": "Pracownik sprawdza w e-Kadry w zakładce „Moje szkolenia\", jaki obowiązuje go termin.",
+    "verified": true,
+    "label": "Szkolenia BHP i badania lekarskie, § 3. Szkolenia okresowe (wersja 2.0, obowiązuje od 2025-05-01)"
+   }
+  ],
+  "escalation": {
+   "category": "none",
+   "reason": "",
+   "queue": ""
+  },
+  "conflict": false,
+  "missing_info": "The documents do not say whether your specific position is on the list of especially dangerous work; the Służba BHP keeps that list.",
+  "retrieved": [
+   {
+    "chunk_id": "PROG-SZK@2.0#3",
+    "dense": 0.7854
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#2",
+    "dense": 0.6282
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#4",
+    "dense": 0.6156
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#8",
+    "dense": 0.5814
+   },
+   {
+    "chunk_id": "PROG-SZK@2.0#1",
+    "dense": 0.5768
+   }
+  ],
+  "gate": false,
+  "checks": {},
+  "usage": {
+   "input_tokens": 13122,
+   "output_tokens": 2121,
+   "cost_usd": 0.0032456099999999995,
+   "model_latency_s": 9.147
+  },
+  "latency_s": 9.148,
+  "model_action": "answer"
+ }
+}

@@ -40,3 +40,23 @@ class FakeReranker:
 def kb():
     from cka import kb as kbmod
     return kbmod.build(FIXTURES, encoder=FakeEncoder(), reranker=FakeReranker())
+
+
+class FakeBrain:
+    """Returns a fixed JSON answer and records what it was sent."""
+    name = "fake"
+    model = "fake"
+
+    def __init__(self, raw=None):
+        self.raw = raw
+        self.calls = []
+
+    def complete_json(self, system, user, schema, key=None):
+        from cka.brain import Usage
+        self.calls.append(user)
+        return self.raw, Usage(100, 20, 0.001, 0.5)
+
+
+def answer(text, quote, source="S1", action="answer", category="none", conflict=False):
+    return {"action": action, "answer": text, "citations": [{"source_id": source, "quote": quote}] if quote else [],
+            "escalation": {"category": category, "reason": ""}, "conflict": conflict, "missing_info": ""}

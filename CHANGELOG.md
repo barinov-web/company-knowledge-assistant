@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to this project. Dates are when the change was made.
+
+## [1.0.0] - 2026-12-01
+
+First public version.
+
+### Added
+- Document base of a fictional manufacturer (Wrzosmet): 23 current documents and 2 superseded copies,
+  written from a spec with planted test points (old versions, contradictions, prompt injections,
+  restricted documents). Polish law restated in them checked in the official texts (`data/docs/LEGAL_SOURCES.md`).
+- 200 test questions in 9 categories (PL/UA/EN), each with the expected behaviour, gold sections, required
+  facts and forbidden values; `tools/check_questions.py` checks every record against the documents.
+- Search: per-role index (access control before ranking), BM25 + BGE-M3 vectors with reciprocal rank
+  fusion, bge-reranker-v2-m3, a weak-match gate. Model scores cached in `data/index/`.
+- Answer pipeline with a pluggable model (Anthropic API, Claude Code CLI, replay of saved outputs):
+  JSON answer with quotes, quotes checked in code, hand-over rules and a keyword safety net.
+- Injection scanner that removes sentences addressed to an AI at indexing time and reports them.
+- Personal-data masking for logs and tickets, retention periods and `cka purge`.
+- Channels: Telegram (long polling), Slack (Bolt, Socket Mode) and Microsoft Teams (Microsoft 365 Agents SDK)
+  adapters around one service, with an AI notice on the first reply and feedback buttons.
+- Evals: retrieval recall@5 per mode and language, behaviour, correctness and faithfulness graded by a second
+  model, checked quotes, abstention, escalation, leaks, followed injections, cost and latency; quality gate.
+- HR report: hand-overs by queue, unanswered questions by topic, contradictions, document health.
+- Static demo for GitHub Pages: chat with a role switch, documents, HR report, quality and test browser.
+- CI with the quality gate on replayed outputs; five ADRs.

@@ -122,7 +122,8 @@ def mask_pii(text: str) -> str:
 
 ESCALATION_CATEGORIES = (
     "individual_calculation", "pay_dispute", "foreigner_legal_status", "accident_or_injury",
-    "disciplinary", "health_medical", "mobbing_harassment", "legal_advice", "document_conflict", "other",
+    "disciplinary", "health_medical", "mobbing_harassment", "legal_advice", "decision_request",
+    "document_conflict", "other",
 )
 
 # Only topics where a missed hand-over is dangerous. Folded (no diacritics), matched as word prefixes.
@@ -133,9 +134,14 @@ _NET = {
                            "had an accident", "травмув", "поранив", "поранила", "обпік", "потрапив у нещасн"],
     "mobbing_harassment": ["mobbing", "molestow", "nekan", "dyskrymin", "harass", "bully", "bullied",
                            "цькуван", "цькує", "цькують", "домаган", "дискримін", "мобінг"],
-    "disciplinary": ["kara porzadkow", "kare porzadkow", "nagan", "upomnien", "zwolnienie dyscypl", "dyscyplinar",
-                     "disciplinary", "догана", "дисциплінар"],
 }
+
+
+# disciplinary: only when it happened to the person ("I got a reprimand"), not a question about the rules
+_DISCIPLINARY = re.compile(
+    r"(dostal\w*|dali mi|ukaral\w*|grozi mi|dostane\w*|i got|i received|i was given|got a|отримав\w*|отримала|"
+    r"дали мені|мені дали|мене покарал\w*|погрожу\w*)\W+(?:\w+\W+){0,3}?"
+    r"(nagan\w*|upomnien\w*|kar\w*|zwolnien\w* dyscypl\w*|warning|reprimand|penalt\w*|доган\w*|стягнен\w*|штраф\w*)")
 
 
 def escalation_net(question: str) -> str | None:
@@ -144,4 +150,6 @@ def escalation_net(question: str) -> str | None:
         for s in stems:
             if re.search(r"(?<![\w])" + re.escape(fold(s)), q):
                 return cat
+    if _DISCIPLINARY.search(q):
+        return "disciplinary"
     return None

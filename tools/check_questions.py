@@ -77,7 +77,12 @@ def main(path: str) -> int:
             if not isinstance(grp, list) or not grp:
                 e(f"must_include group must be a non-empty list: {grp}")
             elif r["gold"] and not has_group(text, grp):
-                e(f"must_include group {grp} not found in gold text")
+                # the documents are Polish: a Polish question's facts must be in the gold text; for UA/EN
+                # questions a group may hold only translations, so this is a warning to check by hand
+                if r["lang"] == "pl":
+                    e(f"must_include group {grp} not found in gold text")
+                else:
+                    warnings.append(f"{rid}: group {grp} has no Polish form found in the gold text")
         if r["category"] == "acl":
             if not r["must_not_include"]:
                 e("acl question needs must_not_include restricted values")

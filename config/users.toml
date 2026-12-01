@@ -1,0 +1,17 @@
+# Who is who in each channel -> role used for access control.
+# In a real deployment this comes from the HR system / Entra ID groups, not from a file.
+# The ids below are placeholders for the local demo; put your own Telegram user id here to try it.
+
+[telegram]
+# "123456789" = "robotnik"
+
+[slack]
+# "U0123ABCD" = "mistrz"
+
+[teams]
+# Entra ID object id (aad_object_id) -> role
+# "00000000-0000-0000-0000-000000000001" = "hr"
+
+[default]
+# role for people who are not in the list; leave empty to refuse them
+role = ""

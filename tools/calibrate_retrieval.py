@@ -1,4 +1,4 @@
-"""Calibration only: compare search settings on the 48 calibration questions and look at the scores that
+"""Calibration only: compare search settings on the 47 calibration questions and look at the scores that
 could serve as the "I don't know" gate. Needs the models (pip install -e ".[local]"); new reranker
 scores are added to the cache. Writes results/evals/calib-retrieval-configs.json.
 

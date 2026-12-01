@@ -16,7 +16,7 @@ the best match is too weak to answer.
 - **Search modes built and measured:** BM25 (diacritics folded, words cut to 6 characters), BGE-M3 dense
   vectors, both fused with reciprocal rank fusion (hybrid), and either list reranked by
   `bge-reranker-v2-m3` (top 20 candidates). The top 5 chunks go to the model.
-- **Default chosen on the calibration questions only** (48 questions, 34 with gold sections;
+- **Default chosen on the calibration questions only** (47 questions, 34 with gold sections;
   `tools/calibrate_retrieval.py`, `results/evals/calib-retrieval-configs.json`). Gold section in the top 5:
   dense 100%; hybrid 77.9% (BM25 adds noise for Ukrainian questions: 62.5%); hybrid with keywords only for
   Polish questions 97.1%; hybrid + reranker 92.6%; dense + reranker 95.6%. I expected hybrid + reranker to

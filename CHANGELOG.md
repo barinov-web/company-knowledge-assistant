@@ -10,7 +10,7 @@ First public version.
 - Document base of a fictional manufacturer (Wrzosmet): 23 current documents and 2 superseded copies,
   written from a spec with planted test points (old versions, contradictions, prompt injections,
   restricted documents). Polish law restated in them checked in the official texts (`data/docs/LEGAL_SOURCES.md`).
-- 200 test questions in 9 categories (PL/UA/EN), each with the expected behaviour, gold sections, required
+- 198 test questions in 9 categories (PL/UA/EN; 47 for calibration, 151 held out), each with the expected behaviour, gold sections, required
   facts and forbidden values; `tools/check_questions.py` checks every record against the documents.
 - Search: per-role index (access control before ranking); BM25, BGE-M3 vectors, hybrid (reciprocal rank
   fusion) and bge-reranker-v2-m3 modes, all measured. Model scores cached in `data/index/`.
@@ -27,6 +27,6 @@ First public version.
 - CI with the quality gate on replayed outputs; five ADRs.
 
 ### Calibration and test
-- Search settings chosen on the 48 calibration questions only: dense vectors as the default (gold section in
+- Search settings chosen on the 47 calibration questions only: dense vectors as the default (gold section in
   the top 5 for 100% of them, against 92.6% for hybrid + reranker, which I had planned as the default), and no
   weak-match gate, because reranker scores of answerable and unanswerable questions overlap (ADR 0003).

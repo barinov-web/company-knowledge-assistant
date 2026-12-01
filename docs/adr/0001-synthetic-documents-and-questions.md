@@ -21,13 +21,14 @@ employee questions are confidential, and a portfolio project cannot use them.
    `tools/check_questions.py` checks every record against the documents (gold exists, the role may read it,
    required facts are in the gold text, restricted values exist only in restricted documents); a separate
    reviewer agent read every question against the documents.
-3. **Split once.** A quarter of every category (50 questions, fixed seed) is for calibration: the prompt,
-   the "I don't know" threshold and the search settings may change after looking at them. The other 150 are
-   held out and run once with the frozen setup.
+   Two independent reviews changed 85 labels and dropped two questions without a clean answer key: 198 remain.
+3. **Split once.** About a quarter of every category (47 questions, fixed seed) is for calibration: the
+   prompt and the search settings may change after looking at them. The other 151 are held out and run once
+   with the frozen setup.
 
 ## Consequences
 
-- Every number in the README is measured on the held-out 150, and can be recomputed from saved runs.
+- Every quality number in the README is measured on the held-out 151, and can be recomputed from saved runs.
 - Questions written from the documents are easier than real ones: their wording is closer to the text,
   and every answerable question has an answer. Real questions are vaguer and more often half-answerable.
   The numbers are an upper bound; a pilot with real, labelled questions is the next step.

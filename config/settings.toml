@@ -5,7 +5,7 @@ name = "claude-sonnet-5-5"     # default model for --brain api (ANTHROPIC_API_KE
 
 [retrieval]
 mode = "dense"                 # bm25 | dense | hybrid | hybrid_rerank | dense_rerank
-                               # chosen on the 48 calibration questions only (ADR 0003,
+                               # chosen on the 47 calibration questions only (ADR 0003,
                                # results/evals/calib-retrieval-configs.json): dense found the gold section
                                # in the top 5 for all of them; the other modes missed 1-15%
 pool = 20                      # candidates passed to the reranker (rerank modes only)

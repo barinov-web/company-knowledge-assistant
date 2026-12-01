@@ -28,13 +28,15 @@ def test_first_reply_carries_the_ai_notice_then_not_again(kb, tmp_path):
     assert s.reply("telegram", "111", "A ile dni urlopu na żądanie?").disclosure == ""
 
 
-def test_abstain_creates_a_masked_ticket(kb, tmp_path):
+def test_i_dont_know_offers_hr_and_the_ticket_is_masked(kb, tmp_path):
     s = service(kb, tmp_path, raw=answer("Nie wiem.", None, action="abstain"))
     r = s.reply("telegram", "111", "Mój PESEL 92071314765, czy jest Multisport?")
-    assert r.ticket_id and "→" in r.status or r.status
+    assert not r.ticket_id and [a for _, a in r.buttons] == ["to_hr"]
+    assert not list((tmp_path / "t").glob("*.json"))  # no ticket until the employee asks for one
+    assert "92071314765" not in (tmp_path / "log.jsonl").read_text()
+    assert "HR" in s.feedback("telegram", "111", "to_hr")
     files = list((tmp_path / "t").glob("*.json"))
     assert len(files) == 1 and "92071314765" not in files[0].read_text()
-    assert "92071314765" not in (tmp_path / "log.jsonl").read_text()
 
 
 def test_telegram_update_roundtrip(kb, tmp_path):
@@ -85,6 +87,17 @@ def test_teams_turn_uses_entra_object_id(kb, tmp_path):
             sent.append(msg)
 
     asyncio.run(teams.handle_turn(s, Ctx()))
-    assert "4 dni" in sent[0] and "**Procedura urlopowa" in sent[0]
+    msg = sent[0]
+    assert "4 dni" in msg["text"] and "**Procedura urlopowa" in msg["text"]
+    card_sent = msg["attachments"][0]
+    assert card_sent["contentType"] == "application/vnd.microsoft.card.adaptive"
+    assert [a["data"]["cka"] for a in card_sent["content"]["actions"]]  # feedback buttons are on the card
     card = teams.to_adaptive_card(s.reply("teams", "aad-1", "Ile dni urlopu na żądanie?"))
     assert card["type"] == "AdaptiveCard" and card["actions"][0]["type"] == "Action.Submit"
+
+
+def test_slack_button_pattern_matches_every_button(kb, tmp_path):
+    s = service(kb, tmp_path)
+    blocks = slack.to_blocks(s.reply("slack", "U1", "Ile dni urlopu na żądanie?"))
+    ids = [el["action_id"] for b in blocks if b["type"] == "actions" for el in b["elements"]]
+    assert ids and all(slack.BUTTON_ACTIONS.match(i) for i in ids)

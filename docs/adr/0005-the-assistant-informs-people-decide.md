@@ -17,13 +17,16 @@ Questions can contain health data and identifiers (RODO).
   that is our reading, to be confirmed by the company's lawyer before a real rollout.
 - **Hand-over to a person** for: an employee's own numbers (remaining leave, seniority, pay), pay or overtime
   disputes, a specific foreigner's right to work, accidents and injuries, disciplinary matters, health,
-  mobbing and harassment, requests to approve or decide. The model chooses the category; a keyword safety
-  net in code adds a hand-over for accidents, mobbing and disciplinary matters if the model missed one.
-  Every hand-over opens a ticket in the right queue (HR, BHP, document owner).
+  mobbing and harassment, requests to approve or decide. The model chooses the category. A keyword backstop in
+  code adds a hand-over for some phrasings of a personal accident, bullying or a reprimand if the model
+  missed one; it is not complete (on the 151 test questions it would have caught 3 of the 6 such cases by
+  itself), so the model stays the main check.
+  Every hand-over opens a ticket in the right queue (HR, BHP, document owner). After an answer or an
+  "I don't know" the employee gets a "Pass to HR" button instead of an automatic ticket.
 - **Transparency:** the first reply in every channel says it is an AI assistant that can make mistakes and
   that a person decides individual cases.
 - **Privacy:** questions are logged with PESEL, phone numbers, e-mails, IBANs and names masked, without the
-  answer text, and deleted after 30 days; employees are told not to type health details.
+  answer text, and deleted after 30 days; the first reply asks employees not to type health details or ID numbers.
 
 ## Consequences
 

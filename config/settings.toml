@@ -7,7 +7,8 @@ name = "claude-sonnet-5-5"     # default model for --brain api (ANTHROPIC_API_KE
 mode = "dense"                 # bm25 | dense | hybrid | hybrid_rerank | dense_rerank
                                # chosen on the 47 calibration questions only (ADR 0003,
                                # results/evals/calib-retrieval-configs.json): dense found the gold section
-                               # in the top 5 for all of them; the other modes missed 1-15%
+                               # in the top 5 for all of them; the other modes 77.9-97.1% (keywords
+                               # alone were not in the calibration comparison; on the test they found 48.5%)
 pool = 20                      # candidates passed to the reranker (rerank modes only)
 top_k = 5                      # chunks given to the model
 min_rerank_score = 0.0         # weak-match gate for rerank modes: below this the assistant says "I don't
@@ -15,7 +16,8 @@ min_rerank_score = 0.0         # weak-match gate for rerank modes: below this th
                                # reranker scores of answerable and unanswerable questions overlap
 
 [privacy]
-mask_logs = true               # PESEL, phone, e-mail, IBAN and first names are masked in logs and tickets
+mask_logs = true               # the question log keeps only masked text (PESEL, phone, e-mail, IBAN, names);
+                               # false = no question log at all (questions are never logged unmasked)
 log_retention_days = 30        # question logs are deleted after 30 days (`cka purge`)
 ticket_retention_days = 365    # HR tickets follow the HR case retention
 

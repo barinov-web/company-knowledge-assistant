@@ -115,15 +115,16 @@ class ChannelService:
         if first:
             out.disclosure = AI_DISCLOSURE[resp.language]
         b = BUTTONS[resp.language]
-        if resp.action in ("abstain", "escalate"):
+        if resp.action == "escalate":
+            # a personal case: the ticket is opened right away
             out.ticket_id = self.tickets.create(channel, str(user_id), text, resp)
             queue = resp.escalation.get("queue") or "HR"
-            if resp.action == "escalate":
-                out.status = f"{ACTION_LABEL['escalate'][resp.language]}: {queue} ({out.ticket_id})"
-            else:
-                out.status = f"{ACTION_LABEL['abstain'][resp.language]} → {queue} ({out.ticket_id})"
+            out.status = f"{ACTION_LABEL['escalate'][resp.language]}: {queue} ({out.ticket_id})"
         else:
-            out.buttons = [(b["helpful"], "helpful"), (b["not_helpful"], "not_helpful"), (b["to_hr"], "to_hr")]
+            # an answer or "I don't know": the employee decides whether HR should see the question
+            # (the masked question is in the log either way, so gaps reach the HR report)
+            out.buttons = [(b["to_hr"], "to_hr")] if resp.action == "abstain" else \
+                [(b["helpful"], "helpful"), (b["not_helpful"], "not_helpful"), (b["to_hr"], "to_hr")]
             self.last[(channel, str(user_id))] = (text, resp)
         return out
 

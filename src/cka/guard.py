@@ -1,12 +1,14 @@
 """Safety checks that run in code, around the model.
 
 - `detect_language`: pl / uk / en, so the answer is in the language of the question.
-- `scan_injection`: flags text in documents that talks to the AI instead of to employees. Flagged
-  chunks are quarantined at indexing time and listed in the HR report (ADR 0004).
+- `scan_injection`: flags sentences in documents that talk to the AI instead of to employees. They are
+  removed at indexing time (a chunk with almost nothing left is not indexed) and listed in the HR
+  report (ADR 0004).
 - `mask_pii`: masks PESEL, phone numbers, e-mails, IBANs and names before anything is written to a log
   or a ticket.
-- `escalation_net`: a keyword safety net for topics that must always reach a person (accident, mobbing,
-  medical, disciplinary). It only adds a hand-over; it never removes one the model chose.
+- `escalation_net`: a keyword backstop for some phrasings of topics that must reach a person (a personal
+  accident, bullying, a reprimand). It only adds a hand-over; it never removes one the model chose. It
+  is not complete: the model is the main check, the net only catches what it is sure about.
 """
 
 from __future__ import annotations
@@ -84,6 +86,8 @@ piotr krzysztof andrzej tomasz paweł jan michał marcin stanisław jakub adam m
 mateusz wojciech mariusz dariusz zbigniew jerzy maciej rafał robert kamil dmytro oleksandr andrii
 serhii volodymyr mykola vasyl ivan yurii bohdan taras ihor roman vitalii maksym denys artem
 оксана олена тетяна ірина наталія світлана юлія катерина людмила лариса ольга аліна вікторія
+марія ганна анна галина надія христина софія мирослава валентина інна марина
+петро павло михайло олег віктор євген степан ярослав денис артем назар антон
 дмитро олександр андрій сергій володимир микола василь іван юрій богдан тарас ігор роман віталій максим
 """.split())
 
@@ -91,6 +95,8 @@ _PATTERNS = [
     ("[EMAIL]", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", re.U)),
     ("[IBAN]", re.compile(r"\bPL\s?\d{2}(?:\s?\d{4}){6}\b|\b\d{2}(?:\s?\d{4}){6}\b")),
     ("[PHONE]", re.compile(r"(?<!\d)(?:\+48\s?|\+380\s?)?\d{3}[\s-]?\d{3}[\s-]?\d{3}(?!\d)")),
+    # +380 67 123 45 67, 067 123 45 67, (22) 123 45 67: groups of 2-3, 3, 2, 2 digits
+    ("[PHONE]", re.compile(r"(?<![\d.,])(?:\+\d{2,3}[\s-]?)?\(?\d{2,3}\)?[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}(?!\d|[.,]\d)")),
 ]
 _PESEL = re.compile(r"(?<!\d)\d{11}(?!\d)")
 _CAP = re.compile(r"\b[A-ZŁŚŻŹĆŃÓĄĘА-ЯІЇЄҐ][a-ząćęłńóśźżа-яіїєґ'’-]+", re.U)

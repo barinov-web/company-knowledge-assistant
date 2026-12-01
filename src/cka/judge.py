@@ -1,7 +1,8 @@
 """A second model grades the answers: correctness against the reference, faithfulness to the passages,
 whether each citation supports its statement, and the answer language.
 
-The judge never sees the expected action or the test category, only what it needs to grade the text.
+The judge does not see the test category. For hand-over questions it is told that a hand-over is expected,
+so it grades the general part of the answer instead of marking the hand-over itself as missing facts.
 Its raw outputs are saved like any other run (results/runs/<run>-judge/), so the grades can be
 replayed without a key.
 """

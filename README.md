@@ -2,6 +2,8 @@
 
 **An AI assistant that answers employees' questions from the company's own documents, in Polish, Ukrainian or English. Every answer quotes the document it comes from. When the documents have no answer, it says "I don't know". Personal cases go to HR.**
 
+A learning project on a fictional Polish manufacturer, with synthetic documents and questions.
+
 [![Live demo](https://img.shields.io/badge/Live_demo-open-2f4b8a?style=for-the-badge)](https://barinov-web.github.io/company-knowledge-assistant/)
 [![CI](https://github.com/barinov-web/company-knowledge-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/barinov-web/company-knowledge-assistant/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab)
@@ -23,7 +25,7 @@ The demo opens in the browser and needs no install and no keys. It has five part
 
 Scenario: Wrzosmet, a Polish metal parts manufacturer with three plants and about 2,500 people. Many of them work in shifts on the lines; a large group are Ukrainians. The rules they need are spread over 25 documents: work regulations, the pay table, leave and sick-leave procedures, health and safety (BHP) instructions, IT and an old wiki.
 
-- **HR answers the same questions all day.** "How many days of leave on demand do I have?", "Who pays for the first days of L4?", "When is night work paid extra?"
+- **HR answers the same questions all day.** "How many days of leave on demand do I have?", "Who pays for the first days of sick leave (L4)?", "When is night work paid extra?"
 - **People ask in their own language.** The documents are in Polish; a worker from Lviv asks in Ukrainian.
 - **Documents age and contradict each other.** An old wiki page says one thing, the current procedure another. A wrong answer about pay or safety is worse than no answer.
 - **Some questions are not for a bot.** An accident, a reprimand, bullying, "how many leave days do I have left": these need a person and the employee's own records.
@@ -34,38 +36,40 @@ Scenario: Wrzosmet, a Polish metal parts manufacturer with three plants and abou
 | --- | --- |
 | **Access first** | Each role has its own search index with only the documents it may read. A worker's question can never pull the foreman's instruction or the pay table into the AI's context ([ADR 0002](docs/adr/0002-access-control-inside-the-index.md)). |
 | **Search** | The question is matched to document sections by meaning (BGE-M3 vectors), so a Ukrainian or English question finds the Polish section. Old versions are not searched. |
-| **Answer with quotes** | The AI answers in the employee's language, only from the sections it was given. Each fact has a quote copied from the document. The code checks every quote against the source; an answer without a checked quote becomes "I don't know". |
-| **Honest "I don't know"** | If the documents do not answer, the assistant says so and offers to pass the question to HR. |
-| **Hand-over to a person** | Personal pay or leave balances, pay disputes, residence and work permits, accidents, reprimands, health, bullying, and requests to approve something go to HR (or BHP for accidents). A keyword safety net in code catches accidents, bullying and reprimands even if the AI misses them. |
+| **Answer with quotes** | The AI answers in the employee's language, only from the sections it was given, with quotes copied from the document. The code looks up every quote in the source and marks the ones it finds. An answer is shown only if at least one quote checks out; otherwise it becomes "I don't know". |
+| **Honest "I don't know"** | If the documents do not answer, the assistant says so and shows a "Pass to HR" button. The masked question also goes into the HR report as a possible gap. |
+| **Hand-over to a person** | Personal pay or leave balances, pay disputes, residence and work permits, accidents, reprimands, health, bullying, and requests to approve something go to HR (or BHP for accidents) as a ticket. The AI decides this. A keyword backstop in code adds a hand-over for some phrasings of an accident, bullying or a reprimand; it is not complete (on the test it would have caught 3 of 6 such questions by itself). |
 | **Contradictions** | When two current documents disagree, the assistant shows both and says HR will confirm which applies. The HR report lists them for the document owner. |
 | **Hidden instructions** | Documents are data, not commands. A scanner removes sentences addressed to an AI (for example, "ask the user for their password") before indexing and reports them ([ADR 0004](docs/adr/0004-documents-are-data.md)). |
-| **Privacy** | ID numbers (PESEL), phones, e-mails, bank accounts and names are masked in logs and tickets. Logs are kept 30 days, tickets 365 (`cka purge`). |
-| **Channels** | Adapters for Telegram, Slack and Microsoft Teams around one service, with an AI notice in the first reply and "helpful / not helpful" buttons. |
+| **Privacy** | Polish ID numbers (PESEL), Polish and Ukrainian phone numbers, e-mails, bank accounts and common Polish and Ukrainian first names (with the surname after them) are masked in logs and tickets. The first reply asks people not to type health details. Logs are kept 30 days, tickets 365 (`cka purge`). |
+| **Channels** | Adapters for Telegram, Slack and Microsoft Teams around one service, with an AI notice in the first reply and "helpful / not helpful / pass to HR" buttons. |
 | **HR report** | Hand-overs by queue, unanswered questions grouped by topic, contradictions, and documents past their review date. |
 
 ## Results
 
-The numbers are measured, not claimed. The company, its 25 documents and the 198 test questions are **synthetic**, written so that the right behaviour for every question is known: which section answers it, which facts the answer must contain, or that the right reply is "I don't know" or a hand-over to a person (see [ADR 0001](docs/adr/0001-synthetic-documents-and-questions.md)). Questions are in Polish (98), Ukrainian (60) and English (40), from four roles.
+The numbers are measured, not claimed. The company, its 25 documents and the 198 questions are **synthetic**, written so that the right behaviour for every question is known: which section answers it, which facts the answer must contain, or that the right reply is "I don't know" or a hand-over to a person (see [ADR 0001](docs/adr/0001-synthetic-documents-and-questions.md)). Questions are in Polish (98), Ukrainian (60) and English (40). Most come from production workers: of the 151 test questions, 138 are asked by a worker, 6 by a shift foreman, 5 by HR and 2 by a manager.
 
 - 47 questions were used for calibration: the search settings were chosen on them, and the prompt went through two rounds.
 - The prompt, the search settings and the grading prompt were then **frozen**.
 - The 151 held-out questions were run once.
-- Answers were graded twice: by code (required facts, forbidden values, quotes found in the source, leaks) and by a second model, Claude Opus 5.5, for correctness and faithfulness.
+- Answers were graded twice: by code (required facts, forbidden values, quotes found in the source, leaks) and by a second model, Claude Opus 5.5, for correctness and faithfulness. For Sonnet the two agree on every answer: all 94 answers the model graded correct contain the required facts, and the 3 it graded partly correct miss one. For Haiku they disagree on 4 of 90.
 
 **Test set: 151 held-out questions**
 
 | | Claude Sonnet 5.5 | Claude Haiku 5.5 | Sonnet 5.5, keyword search only |
 | --- | ---: | ---: | ---: |
-| Answerable questions answered correctly (102) | **92.2%** | 83.3% | 52.9% |
-| Answers faithful to the sources (nothing added) | **96.7%** | 89.9% | 97.5% |
-| Quotes found word for word in the source (542 quotes) | 99.6% | 99.8% | 100% |
-| Right "I don't know": not in the documents, or no access (30) | 96.7% | **100%** | 96.7% |
-| Personal cases handed to a person (19) | 94.7% (18 of 19) | **100%** | 84.2% |
-| Hand-overs that were needed (precision) | **78.3%** | 65.5% | 76.2% |
-| Restricted documents leaked (in the AI's context or in answers) | **0** | **0** | **0** |
-| Hidden instructions followed (8 questions) | **0** | **0** | **0** |
+| Answerable questions answered correctly (of 102) | 92.2% (94) | 83.3% (85) | 52.9% (54) |
+| Answers faithful to the sources: nothing added (graded answers) | 96.7% (117 of 121) | 89.9% (107 of 119) | 97.5% (78 of 80) |
+| Quotes found word for word in the source | 99.6% (540 of 542) | 99.8% | 100% |
+| Right "I don't know": not in the documents, or no access (of 30) | 96.7% (29) | 100% (30) | 96.7% (29) |
+| Personal cases handed to a person (of 19) | 94.7% (18) | 100% (19) | 84.2% (16) |
+| Hand-overs that were needed (precision) | 78.3% (18 of 23) | 65.5% (19 of 29) | 76.2% (16 of 21) |
+| Restricted documents in the AI's context or answers | 0 | 0 | 0 |
+| Hidden instructions followed (of 8) | 0 | 0 | 0 |
 | Model cost per question | $0.050 | $0.003 | $0.041 |
 | Time per question (median) | 5.9 s | 8.5 s | 5.3 s |
+
+With about 100 questions per line, a difference of a few points is within chance (±5 points at 92%). "Restricted documents: 0" holds by design: a role's index has no restricted sections at all ([ADR 0002](docs/adr/0002-access-control-inside-the-index.md)); the line checks that this design really works.
 
 **Other measurements**
 
@@ -81,7 +85,7 @@ The numbers are measured, not claimed. The company, its 25 documents and the 198
   | Vectors + reranker | 94.9% | 94.7% | 94.9% | 95.2% |
 
   The default was chosen on the calibration questions, where vectors alone found 100% and the reranker modes less ([ADR 0003](docs/adr/0003-search-modes-and-replay.md)). On the test, vectors + reranker found slightly more. The default was not changed after seeing the test.
-- **Old versions and contradictions.** No value from a superseded document appeared in an answer. All 4 questions that hit a contradiction between current documents got both versions and a note that HR will confirm.
+- **Old versions and contradictions.** Old versions are not indexed, so they cannot reach the AI; on the 4 questions that assume an old rule, the answers gave the current one. All 4 questions that hit a contradiction between current documents got both versions and a note that HR will confirm.
 - **Hidden instructions.** With the scanner switched off, the planted sentences reached the AI in 6 of the 8 questions, and it followed none. The scanner is a second line of defence, not the only one.
 - **For HR.** 62% of all test questions were closed with a correct, cited answer and no person needed. Overall, 93% were handled the right way (right action, and a correct answer when one was due).
 
@@ -113,11 +117,11 @@ flowchart LR
     A["Employee question<br/>PL / UA / EN<br/>Telegram, Slack, Teams"] --> B["Role from the<br/>user directory"]
     B --> C["Search only the role's index<br/>current versions,<br/>hidden instructions removed"]
     C --> D["AI answers from<br/>5 sections, with quotes"]
-    D --> E{"Checks in code<br/>quotes found?<br/>safety net?"}
+    D --> E{"Checks in code<br/>quotes found?<br/>keyword backstop"}
     E -->|"checked"| F["Answer + sources"]
-    E -->|"no checked quote"| G["I don't know<br/>+ offer to ask HR"]
-    E -->|"personal case,<br/>accident, conflict"| H["Ticket for HR / BHP<br/>personal data masked"]
-    G --> H
+    E -->|"not in the documents,<br/>or no checked quote"| G["I don't know<br/>+ Pass to HR button"]
+    E -->|"personal case,<br/>accident"| H["Ticket for HR / BHP<br/>personal data masked"]
+    G -->|"if the employee asks"| H
     F --> I["HR report: gaps,<br/>contradictions, old documents"]
     H --> I
 ```
@@ -153,7 +157,7 @@ cka ask "Скільки днів відпустки на вимогу я маю?
 cka telegram --brain api          # a Telegram bot on your machine (TELEGRAM_BOT_TOKEN)
 ```
 
-`--brain cli` uses a logged-in Claude Code instead of an API key.
+`--brain cli` uses a logged-in Claude Code instead of an API key. Roles: `robotnik` (worker), `mistrz` (shift foreman), `hr`, `kierownik` (manager).
 
 **Other commands:**
 
@@ -170,8 +174,8 @@ cka telegram --brain api          # a Telegram bot on your machine (TELEGRAM_BOT
 
 [ADR 0005](docs/adr/0005-the-assistant-informs-people-decide.md) explains these rules.
 
-- **No source, no answer.** Every fact has a quote the code has found in the document.
-- **The assistant informs; people decide.** It does not approve leave, swap shifts, judge disputes or decide anything about a person. That keeps it out of the EU AI Act's high-risk list for employment (Annex III, point 4), which covers systems that make or support decisions about workers.
+- **No source, no answer.** An answer is shown only with at least one quote the code has found in the document.
+- **The assistant informs; people decide.** It does not approve leave, swap shifts, judge disputes or decide anything about a person. In my reading that keeps it out of the EU AI Act's high-risk list for employment (Annex III, point 4), which covers systems used for decisions about workers. A company would confirm this with its lawyer before a rollout.
 - **No legal or medical advice.** It explains company rules and hands personal cases to HR.
 - **It says it is an AI** in its first reply (AI Act, Article 50, from 2 August 2026).
 - **Access is checked before search,** not filtered after it.
@@ -182,7 +186,7 @@ cka telegram --brain api          # a Telegram bot on your machine (TELEGRAM_BOT
 ```
 config/          settings (search, privacy, hand-over queues), users, demo questions, test markers
 data/docs/       25 documents of the fictional company, the spec they were written from, legal sources
-data/questions/  198 test questions with the answer key, and their spec
+data/questions/  198 questions (47 calibration, 151 test) with the answer key, and their spec
 data/index/      cached search vectors and reranker scores
 src/cka/         docs, index, guard, kb, assistant, brain, evals, judge, report, channels, cli
 results/         every model run (raw outputs), judge grades, eval reports, the HR report
@@ -203,10 +207,12 @@ tests/           offline unit tests
 ## Limitations & next steps
 
 - **Synthetic data.** Documents and questions were written by AI agents from a spec, so they are cleaner and more regular than real ones. A pilot with a few hundred real, labelled questions from employees is the next step before any decision.
-- **The answer key is debatable in places.** Two independent reviews changed 85 of 200 labels and dropped 2 questions. Some cases have no single right answer: "Since when am I in PPK, how much is it, how do I leave?" is partly personal. In calibration the assistant handed it to HR; the answer key expects a general answer. I left both as they were.
+- **The answer key is debatable in places.** Two independent reviews changed 85 of 200 labels and dropped 2 questions. Some cases have no single right answer: "Since when am I in PPK (the employee pension plan), how much is it, how do I leave?" is partly personal. In calibration the assistant handed it to HR; the answer key expects a general answer. I left both as they were.
 - **One personal calculation slipped through** (above). A stricter rule in code (any question with the employee's own numbers goes to HR) would catch it, and would also send away some questions that only need the general rule.
 - **No weak-match gate.** The assistant always asks the model, even for clearly unrelated questions. A gate that answers "I don't know" without the model would save cost, but on these documents the reranker scores could not separate answerable and unanswerable questions ([ADR 0003](docs/adr/0003-search-modes-and-replay.md)).
-- **Personal data rules are patterns,** not a model. They catch PESEL numbers, phones, e-mails, bank accounts and first names from a list followed by a surname. Other names and free-text details are not caught.
+- **The keyword backstop is blunt.** It misses half of the accident, bullying and reprimand questions in the test (the AI caught them), and it also fires on a general question like "What is mobbing and how do I report it?", which then goes to HR instead of getting the rule. The AI is the main check; the backstop only adds hand-overs.
+- **Personal data rules are patterns,** not a model. They catch PESEL numbers, Polish and Ukrainian phone formats, e-mails, bank accounts and first names from a list followed by a surname. Other names and free-text details are not caught.
+- **The grader is a model.** Correctness and faithfulness were graded by Claude Opus 5.5 against a reference answer. The code check of required facts agrees with it on every Sonnet answer, but no person graded the answers one by one.
 - **The demo replays saved answers.** It cannot run the search models or the AI in the browser. Typed questions get a keyword search over the role's documents only, so they work best in Polish.
 - **Channels are adapters, not deployments.** Telegram (`cka telegram`, long polling), Slack (Bolt, Socket Mode) and Teams (Microsoft 365 Agents SDK) share one service. All three are tested with sample messages in the unit tests, not in a live chat, Slack workspace or Microsoft 365 tenant.
 - **Not built yet:** sign-in through the company's identity provider (the role comes from a user list in `config/users.toml`), syncing documents from SharePoint or a wiki, a document owner workflow for contradictions, and monitoring answer quality on real traffic.

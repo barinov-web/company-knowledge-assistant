@@ -28,11 +28,12 @@ PROMPT_VERSION = "answer-v2"
 
 AI_DISCLOSURE = {
     "pl": "Rozmawiasz z asystentem AI. Odpowiada tylko na podstawie dokumentów firmy i może się mylić. "
-          "W sprawach indywidualnych decyduje człowiek z działu kadr.",
+          "W sprawach indywidualnych decyduje człowiek z działu kadr. Nie wpisuj danych o zdrowiu ani numeru PESEL.",
     "uk": "Ви спілкуєтеся з асистентом зі штучним інтелектом. Він відповідає лише на основі документів "
-          "компанії й може помилятися. В індивідуальних питаннях рішення ухвалює працівник відділу кадрів.",
+          "компанії й може помилятися. В індивідуальних питаннях рішення ухвалює працівник відділу кадрів. "
+          "Не пишіть дані про здоров'я чи номер PESEL.",
     "en": "You are talking to an AI assistant. It answers only from company documents and can make mistakes. "
-          "Individual cases are decided by a person in HR.",
+          "Individual cases are decided by a person in HR. Please do not type health details or your PESEL number.",
 }
 
 ABSTAIN_TEXT = {

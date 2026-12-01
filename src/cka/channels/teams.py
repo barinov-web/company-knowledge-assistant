@@ -62,7 +62,20 @@ async def handle_turn(service: ChannelService, context) -> None:
     if not getattr(act, "text", None):
         return
     reply = service.reply("teams", uid, act.text)
-    await context.send_activity(to_markdown(reply))
+    await context.send_activity(card_activity(reply))
+
+
+def card_activity(reply: ChannelReply):
+    """The reply as an Adaptive Card (so the feedback buttons work). With the Agents SDK installed this is
+    `MessageFactory.attachment(CardFactory.adaptive_card(card))`; without it (unit tests) the same
+    activity as a plain dict."""
+    card = to_adaptive_card(reply)
+    try:
+        from microsoft_agents.hosting.core import CardFactory, MessageFactory
+    except ImportError:
+        return {"type": "message", "text": to_markdown(reply),
+                "attachments": [{"contentType": "application/vnd.microsoft.card.adaptive", "content": card}]}
+    return MessageFactory.attachment(CardFactory.adaptive_card(card))
 
 
 def build_agent_app(service: ChannelService):  # pragma: no cover - needs the Agents SDK and a tenant

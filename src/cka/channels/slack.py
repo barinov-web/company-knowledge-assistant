@@ -7,7 +7,11 @@ Tested on mocks; `pip install slack_bolt` to run it against a workspace.
 
 from __future__ import annotations
 
+import re
+
 from . import ChannelReply, ChannelService
+
+BUTTON_ACTIONS = re.compile(r"^cka_")  # the action_id of every button in to_blocks
 
 
 def to_blocks(reply: ChannelReply) -> list[dict]:
@@ -50,7 +54,7 @@ def build_app(service: ChannelService, bot_token: str):  # pragma: no cover - ne
     def on_message(event, say):
         handle_message(service, event, say)
 
-    @app.action({"action_id": r"cka_.*"})  # noqa
+    @app.action(BUTTON_ACTIONS)  # Bolt treats a compiled pattern as a regex; a plain string must match exactly
     def on_button(ack, body, say):
         ack()
         handle_button(service, body, say)

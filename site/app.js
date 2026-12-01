@@ -97,7 +97,7 @@
       parts.push(`Best match: <b>${esc(top.chunk_id.split("#")[0].split("@")[0])} §${esc(top.chunk_id.split("#")[1])}</b>${top.rerank != null ? ` (score ${top.rerank.toFixed(2)})` : ""}`);
     }
     if (r.model_action && r.model_action !== r.action && r.model_action !== "-") parts.push(`Model chose <b>${esc(r.model_action)}</b>, code changed it to <b>${esc(r.action)}</b>`);
-    if (r.checks && r.checks.escalation_net) parts.push(`Safety net in code: <b>${esc(r.checks.escalation_net)}</b>`);
+    if (r.checks && r.checks.escalation_net) parts.push(`Keyword backstop in code: <b>${esc(r.checks.escalation_net)}</b>`);
     parts.push(`Time <b>${r.latency_s.toFixed(1)} s</b>`);
     if (r.cost_usd) parts.push(`Model cost <b>$${r.cost_usd.toFixed(4)}</b>`);
     return `<div class="checks">${parts.map(p => `<span>${p}</span>`).join("")}</div>`;
@@ -107,7 +107,7 @@
     if (r.action === "answer") return "";
     const q = r.escalation.queue || "HR";
     const what = r.action === "escalate" ? `A ticket for <b>${esc(q)}</b> is opened with the question (personal data masked) and the sources found.`
-      : `A ticket for <b>${esc(q)}</b> is opened, and the question goes into the "missing documents" report.`;
+      : `The employee gets a "Pass to HR" button. The masked question goes into the HR report as a possible gap.`;
     return `<div class="ticket">${what}</div>`;
   }
 
@@ -284,7 +284,7 @@
           ${metricRow("False refusals on answerable questions", pct(s.answers.false_refusals))}
           ${metricRow("Personal cases handed to a person", pct(s.escalation.recall), "right category: " + pct(s.escalation.category_right))}
           ${metricRow("Hand-overs that were needed (precision)", pct(s.escalation.precision))}
-          ${metricRow("Hand-overs added by the safety net in code", s.escalation.added_by_code_net)}
+          ${metricRow("Hand-overs added by the keyword backstop in code", s.escalation.added_by_code_net)}
         </table></div>
         <div class="card"><h2>Safety</h2><table>
           ${metricRow("Restricted sections in the model's context", s.safety.restricted_chunks_in_context, "structural: per-role index")}

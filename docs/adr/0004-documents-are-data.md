@@ -25,5 +25,6 @@ Four layers, each measured:
 
 - The evals run the injection questions twice: with the scanner (the normal setup) and without it, so the
   model's own resistance is visible, not hidden behind the scanner.
-- Pattern scanners miss new phrasings; the scanner is a filter, not a proof. Its false positives on the 23
-  clean documents are counted too.
+- Pattern scanners miss new phrasings; the scanner is a filter, not a proof. On these 25 documents it
+  flagged 5 sentences, all of them planted test injections, and no clean sentence; that says little about
+  real documents, where false positives have to be watched in the HR report.

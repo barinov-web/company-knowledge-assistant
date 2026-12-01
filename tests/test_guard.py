@@ -54,6 +54,14 @@ def test_pii_masking():
     assert mask_pii("Jak złożyć wniosek w e-Kadry?") == "Jak złożyć wniosek w e-Kadry?"
 
 
+def test_pii_masking_ukrainian_phones_and_names():
+    m = mask_pii("Я Марія Коваленко, мій номер +380 67 123 45 67, домашній (22) 123 45 67")
+    for secret in ("Марія", "Коваленко", "123 45 67"):
+        assert secret not in m
+    # amounts, dates and internal extensions stay readable
+    assert mask_pii("Stawka 31,85 zł od 2026-12-01, wewn. 210") == "Stawka 31,85 zł od 2026-12-01, wewn. 210"
+
+
 def test_escalation_net_catches_incidents_not_procedures():
     assert escalation_net("Skaleczyłem się przy prasie, co mam zrobić?") == "accident_or_injury"
     assert escalation_net("Мене цькує бригадир") == "mobbing_harassment"

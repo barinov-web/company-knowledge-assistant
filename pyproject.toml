@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "company-knowledge-assistant"
+version = "0.1.0"
+description = "AI assistant that answers employees' questions from internal company documents, in Polish, Ukrainian and English, with checked citations, role-based access, honest 'I don't know' and hand-over to HR."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Dmytro Barinov" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+api = ["anthropic>=0.70"]
+local = ["sentence-transformers>=3"]   # live embeddings and reranking for new questions (BGE-M3, bge-reranker-v2-m3)
+
+[project.scripts]
+cka = "cka.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cka = ["prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

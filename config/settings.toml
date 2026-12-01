@@ -1,0 +1,30 @@
+# company-knowledge-assistant settings. Values are examples for the demo scenario (fictional company).
+
+[model]
+name = "claude-sonnet-5-5"     # default model for --brain api (ANTHROPIC_API_KEY) and --brain cli (Claude Code login)
+
+[retrieval]
+mode = "hybrid_rerank"         # bm25 | dense | hybrid | hybrid_rerank
+pool = 20                      # candidates passed to the reranker
+top_k = 5                      # chunks given to the model
+min_rerank_score = 0.10        # below this the assistant says "I don't know" without calling the model
+                               # (tuned on the calibration questions only, see results/evals/calib-*.json)
+
+[privacy]
+mask_logs = true               # PESEL, phone, e-mail, IBAN and first names are masked in logs and tickets
+log_retention_days = 30        # question logs are deleted after 30 days (`cka purge`)
+ticket_retention_days = 365    # HR tickets follow the HR case retention
+
+[escalation]
+# who gets the hand-over for each category (the demo writes tickets to work/tickets/)
+individual_calculation = "HR"
+pay_dispute = "HR"
+foreigner_legal_status = "HR"
+accident_or_injury = "BHP"
+disciplinary = "HR"
+health_medical = "HR"
+mobbing_harassment = "HR"
+legal_advice = "HR"
+document_conflict = "document owner"
+other = "HR"
+no_answer = "HR"

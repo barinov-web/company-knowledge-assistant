@@ -1,11 +1,14 @@
-PY ?= python3
+# the first Python 3.11+ found (macOS ships 3.9 as python3)
+PY ?= $(shell for p in python3.13 python3.12 python3.11 python3; do command -v $$p >/dev/null 2>&1 && $$p -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null && echo $$p && break; done)
 VENV = .venv
 BIN = $(VENV)/bin
 
 .PHONY: setup test eval demo site serve check-questions clean
 
 setup:            ## create .venv and install the package with test tools (no models, no keys)
+	@test -n "$(PY)" || { echo "Python 3.11 or newer is needed (python3 --version)"; exit 1; }
 	$(PY) -m venv $(VENV)
+	$(BIN)/pip install -q --upgrade pip
 	$(BIN)/pip install -q -e ".[dev]"
 
 test:             ## offline unit tests

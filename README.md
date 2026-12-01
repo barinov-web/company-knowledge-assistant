@@ -132,7 +132,7 @@ The search vectors and reranker scores are cached in `data/index/`. So the tests
 
 ## Quick start
 
-You need Python 3.11+. This takes about 2 minutes and needs no keys.
+You need Python 3.11+ (`make setup` finds it even if `python3` is older). This takes about 2 minutes and needs no keys.
 
 ```bash
 git clone https://github.com/barinov-web/company-knowledge-assistant.git

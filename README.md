@@ -2,8 +2,6 @@
 
 **An AI assistant that answers employees' questions from the company's own documents, in Polish, Ukrainian or English. Every answer quotes the document it comes from. When the documents have no answer, it says "I don't know". Personal cases go to HR.**
 
-A learning project on a fictional Polish manufacturer, with synthetic documents and questions.
-
 [![Live demo](https://img.shields.io/badge/Live_demo-open-2f4b8a?style=for-the-badge)](https://barinov-web.github.io/company-knowledge-assistant/)
 [![CI](https://github.com/barinov-web/company-knowledge-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/barinov-web/company-knowledge-assistant/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab)
